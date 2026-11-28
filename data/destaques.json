@@ -1,5 +1,51 @@
 [
  {
+  "id": "ae072e8bbe",
+  "grupo": "e072e8bbe06b",
+  "e": "I",
+  "img": "cmb-copa",
+  "iso": "2026-11-28T13:38:00+00:00",
+  "date": "28 nov 2026",
+  "h": "Ônibus SP Por Todas leva rede de proteção às mulheres à Avenida Paulista neste domingo (29)",
+  "t": "Notícia publicada por Agência SP em 28 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/sp-por-todas-av-pa/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T18:15:12.709956+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "af07b65003",
+  "grupo": "f07b6500395e",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-11-28T11:01:13+00:00",
+  "date": "28 nov 2026",
+  "h": "Piauí zera feminicídios entre mulheres acompanhadas pela Patrulha Maria da Penha em 2026",
+  "t": "Notícia publicada por Governo do Piauí – Notícias em 28 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Piauí – Notícias",
+    "https://www.pi.gov.br/piaui-zera-feminicidios-entre-mulheres-acompanhadas-pela-patrulha-maria-da-penha-em-2026/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T18:15:12.709956+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
   "id": "a09cc923dc",
   "grupo": "09cc923dcfd1",
   "e": "A",
@@ -112,6 +158,33 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-27T19:28:40.095863+00:00"
+ },
+ {
+  "id": "a75862bcce",
+  "grupo": "75862bcced8e",
+  "e": "E",
+  "img": "r-norte",
+  "iso": "2026-11-27T15:52:18+00:00",
+  "date": "27 nov 2026",
+  "h": "Acre registra aumento de 1.034 casos de trabalho infantil em 2025, aponta Ministério",
+  "t": "Notícia publicada por ac24horas em 27 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha BV",
+    "https://www.folhabv.com.br/cotidiano/roraima-registra-aumento-de-894-casos-de-trabalho-infantil-em-2025/"
+   ],
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/11/27/acre-registra-aumento-de-1-034-casos-de-trabalho-infantil-em-2025-aponta-ministerio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T18:15:12.709956+00:00",
+  "uf": [
+   "AC"
+  ]
  },
  {
   "id": "a21c49002f",
