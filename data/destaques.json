@@ -1,5 +1,51 @@
 [
  {
+  "id": "ad082452ba",
+  "grupo": "d082452ba12e",
+  "e": "A",
+  "img": "escola-entrada",
+  "iso": "2026-11-28T23:30:05+00:00",
+  "date": "28 nov 2026",
+  "h": "Criança de 4 anos vítima de tortura em Grajaú é transferida para hospital em São Luís",
+  "t": "Notícia publicada por g1 em 28 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/ma/maranhao/noticia/2026/11/28/crianca-de-4-anos-vitima-de-tortura-em-grajau-e-transferida-para-hospital-em-sao-luis.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T23:42:26.065698+00:00",
+  "uf": [
+   "MA"
+  ]
+ },
+ {
+  "id": "ae0ecc3738",
+  "grupo": "e0ecc37385b3",
+  "e": "N",
+  "img": "f-metro-vila-mariana",
+  "iso": "2026-11-28T22:29:44+00:00",
+  "date": "28 nov 2026",
+  "h": "Homem é preso em Angra dos Reis suspeito de integrar rede de comercialização de imagens de abuso sexual",
+  "t": "Notícia publicada por g1 em 28 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/28/homem-e-preso-em-angra-dos-reis-suspeito-de-integrar-rede-de-comercializacao-de-imagens-de-abuso-sexual.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T23:42:26.065698+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
   "id": "ae072e8bbe",
   "grupo": "e072e8bbe06b",
   "e": "I",
@@ -88,6 +134,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-28T02:41:24.792471+00:00"
+ },
+ {
+  "id": "a5ef6adca5",
+  "grupo": "5ef6adca5122",
+  "e": "A",
+  "img": "conselho-tutelar-casarao",
+  "iso": "2026-11-27T21:18:43+00:00",
+  "date": "27 nov 2026",
+  "h": "Conanda realiza assembleia descentralizada no Recife para debater políticas de proteção à infância e à adolescência",
+  "t": "Notícia publicada por MDHC – Notícias (Disque 100, crianças e adolescentes) em 27 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MDHC – Notícias (Disque 100, crianças e adolescentes)",
+    "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/conanda-realiza-assembleia-descentralizada-no-recife-para-debater-politicas-de-protecao-a-infancia-e-a-adolescencia"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-28T23:42:26.065698+00:00",
+  "uf": [
+   "PE"
+  ]
  },
  {
   "id": "a8ff60cc15",
@@ -8947,29 +9016,6 @@
   "criado_em": "2026-10-18T13:42:44.811002+00:00",
   "uf": [
    "RO"
-  ]
- },
- {
-  "id": "a2aabf6dad",
-  "grupo": "2aabf6dad7e5",
-  "e": "A",
-  "img": "conselho-tutelar-casarao",
-  "iso": "2026-10-14T22:12:24+00:00",
-  "date": "14 out 2026",
-  "h": "Além do Silêncio: escola no bairro Granja Lisboa recebe projeto do TJCE para combater a violência contra crianças e adolescentes",
-  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 14 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJCE – Tribunal de Justiça do Ceará",
-    "https://www.tjce.jus.br/noticias/alem-do-silencio-escola-no-bairro-granja-lisboa-recebe-projeto-do-tjce-para-combater-a-violencia-contra-criancas-e-adolescentes/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "CE"
   ]
  }
 ]
