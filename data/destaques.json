@@ -1,5 +1,28 @@
 [
  {
+  "id": "a705c72c2d",
+  "grupo": "705c72c2dbd6",
+  "e": "N",
+  "img": "r-co",
+  "iso": "2026-11-29T00:17:14+00:00",
+  "date": "28 nov 2026",
+  "h": "Conselhos Tutelares passam a funcionar em novo endereço em Cuiabá",
+  "t": "Notícia publicada por O Documento em 28 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Documento",
+    "https://odocumento.com.br/conselhos-tutelares-passam-a-funcionar-em-novo-endereco-em-cuiaba/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T07:25:22.168025+00:00",
+  "uf": [
+   "MT"
+  ]
+ },
+ {
   "id": "ad082452ba",
   "grupo": "d082452ba12e",
   "e": "A",
@@ -159,6 +182,29 @@
   ]
  },
  {
+  "id": "a9ce89f47a",
+  "grupo": "9ce89f47a270",
+  "e": "A",
+  "img": "creche-sala-atividades",
+  "iso": "2026-11-27T20:25:15+00:00",
+  "date": "27 nov 2026",
+  "h": "Encontro Nacional do Programa de Proteção a Crianças e Adolescentes Ameaçados de Morte reuniu gestores e instituições em Fortaleza",
+  "t": "Notícia publicada por Governo do Ceará – Notícias em 27 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Ceará – Notícias",
+    "https://www.ce.gov.br/2026/11/27/encontro-nacional-do-programa-de-protecao-a-criancas-e-adolescentes-ameacados-de-morte-reuniu-gestores-e-instituicoes-em-fortaleza/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T07:25:22.168025+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
   "id": "a8ff60cc15",
   "grupo": "8ff60cc15fff",
   "e": "P",
@@ -177,6 +223,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-28T02:41:24.792471+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
+  "id": "a0e44cc577",
+  "grupo": "0e44cc5777ca",
+  "e": "I",
+  "img": "r-sul",
+  "iso": "2026-11-27T18:31:00+00:00",
+  "date": "27 nov 2026",
+  "h": "Ceasa Paraná conquista Selo Ouro da ABNT por boas práticas no combate à violência contra a mulher",
+  "t": "Notícia publicada por Agência Estadual de Notícias – PR em 27 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Estadual de Notícias – PR",
+    "https://www.parana.pr.gov.br/aen/Noticia/Ceasa-Parana-conquista-Selo-Ouro-da-ABNT-por-boas-praticas-no-combate-violencia-contra"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T07:25:22.168025+00:00",
   "uf": [
    "PR"
   ]
