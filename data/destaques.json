@@ -1,5 +1,75 @@
 [
  {
+  "id": "a3eb79a7f7",
+  "grupo": "3eb79a7f73dc",
+  "e": "S",
+  "img": "r-nordeste",
+  "iso": "2026-11-29T18:30:26+00:00",
+  "date": "29 nov 2026",
+  "h": "Romaria da Penha 2026 mobiliza fiéis em procissão de 14 km por João Pessoa",
+  "t": "Notícia publicada por ClickPB em 29 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ClickPB",
+    "https://www.clickpb.com.br/paraiba/romaria-penha-2026-joao-mobiliza.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T18:42:20.370013+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
+  "id": "a03cf22ec5",
+  "grupo": "03cf22ec56da",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-11-29T16:06:49+00:00",
+  "date": "29 nov 2026",
+  "h": "Mulher é morta com golpe de terçado pelo próprio primo na zona rural de Porto Acre",
+  "t": "Notícia publicada por ac24horas em 29 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta do Acre",
+    "https://agazetadoacre.com/2026/11/destaques/5o-destaque/mulher-e-morta-a-golpe-de-tercado-pelo-proprio-primo-em-zona-rural-do-acre/"
+   ],
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/11/29/mulher-e-morta-com-golpe-de-tercado-pelo-proprio-primo-na-zona-rural-de-porto-acre/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T18:42:20.370013+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "ac9b2a0955",
+  "grupo": "c9b2a0955401",
+  "e": "T",
+  "img": "f-servidores-cern",
+  "iso": "2026-11-29T13:17:37+00:00",
+  "date": "29 nov 2026",
+  "h": "Sabrina Sato homenageia Zoe em aniversário: ‘Me fez uma mulher mais acolhedora e corajosa’",
+  "t": "Notícia publicada por Marie Claire em 29 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Marie Claire",
+    "https://revistamarieclaire.globo.com/celebridades/noticia/2026/11/sabrina-sato-homenageia-zoe-em-aniversario-me-fez-uma-mulher-mais-acolhedora-e-corajosa.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-29T18:42:20.370013+00:00"
+ },
+ {
   "id": "a705c72c2d",
   "grupo": "705c72c2dbd6",
   "e": "N",
@@ -9062,29 +9132,6 @@
   "criado_em": "2026-10-18T13:42:44.811002+00:00",
   "uf": [
    "PR"
-  ]
- },
- {
-  "id": "a3f30a4232",
-  "grupo": "3f30a4232226",
-  "e": "S",
-  "img": "r-norte",
-  "iso": "2026-10-15T10:11:11+00:00",
-  "date": "15 out 2026",
-  "h": "‘Escolhi não continuar em silêncio’: relato de uma mulher leva mais de 10 vítimas a denunciarem pastor e psicólogo por crimes sexuais em RO",
-  "t": "Notícia publicada por Revista Fórum em 15 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Revista Fórum",
-    "https://revistaforum.com.br/politica/pastor-e-psicologo-12-denuncias/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "RO"
   ]
  }
 ]
