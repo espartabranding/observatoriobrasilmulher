@@ -1,5 +1,75 @@
 [
  {
+  "id": "a5f001a094",
+  "grupo": "5f001a0949c7",
+  "e": "H",
+  "img": "f-uti-leitos",
+  "iso": "2026-11-30T00:47:16+00:00",
+  "date": "29 nov 2026",
+  "h": "Partos de tailandesas no RJ levam polícia a investigar rede de tráfico de pessoas",
+  "t": "Notícia publicada por g1 em 29 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/fantastico/noticia/2026/11/29/partos-de-tailandesas-no-rj-levam-policia-a-investigar-rede-de-trafico-de-pessoas.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T01:20:50.870668+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
+  "id": "af20c1f680",
+  "grupo": "f20c1f68048a",
+  "e": "N",
+  "img": "deam-viatura-df",
+  "iso": "2026-11-29T19:42:51+00:00",
+  "date": "29 nov 2026",
+  "h": "Homem que matou companheira a facadas vai à delegacia, confessa crime e indica onde deixou o corpo em Monte Alegre, no Pará",
+  "t": "Notícia publicada por g1 em 29 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/29/homem-que-matou-companheira-a-facadas-vai-a-delegacia-confessa-crime-e-indica-onde-deixou-o-corpo-em-monte-alegre-no-para.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T01:20:50.870668+00:00",
+  "uf": [
+   "MA",
+   "PA"
+  ]
+ },
+ {
+  "id": "adb0ba9791",
+  "grupo": "db0ba9791a2b",
+  "e": "A",
+  "img": "creche-refeitorio",
+  "iso": "2026-11-29T19:25:06+00:00",
+  "date": "29 nov 2026",
+  "h": "Adolescentes são investigados após ameaça de massacre em uma escola",
+  "t": "Notícia publicada por A Tarde em 29 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/policia/adolescentes-sao-investigados-apos-ameaca-de-massacre-em-uma-escola-1411075"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T01:20:50.870668+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "a3eb79a7f7",
   "grupo": "3eb79a7f73dc",
   "e": "S",
@@ -9102,29 +9172,6 @@
    [
     "MPPR – Ministério Público Paraná",
     "https://mppr.mp.br/Noticia/Ministerio-Publico-do-Parana-denuncia-quatro-profissionais-de-saude-pela-morte-de-crianca"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "PR"
-  ]
- },
- {
-  "id": "a208685683",
-  "grupo": "208685683320",
-  "e": "N",
-  "img": "congresso",
-  "iso": "2026-10-15T20:56:05+00:00",
-  "date": "15 out 2026",
-  "h": "Ministério Público denuncia por feminicídio homem que matou mulher a facadas na frente de casa e na presença da filha de seis anos do casal em Francisco Beltrão",
-  "t": "Notícia publicada por MPPR – Ministério Público Paraná em 15 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPR – Ministério Público Paraná",
-    "https://mppr.mp.br/Noticia/Ministerio-Publico-denuncia-por-feminicidio-homem-que-matou-mulher-facadas-na-frente-de"
    ]
   ],
   "auto": 1,

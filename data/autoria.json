@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-11-29T18:44:02.926416+00:00",
+"gerado_em": "2026-11-30T01:22:31.837580+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -28834,7 +28834,7 @@
 "principal": [
 220548
 ],
-"lido_em": "2026-11-21"
+"lido_em": "2026-11-30"
 },
 "2617673": {
 "sigla": "PL 1926/2026",
@@ -29922,8 +29922,8 @@
 "sigla": "PL 5770/2026",
 "ementa": "Institui a Lei do Nexo Protetivo Previdenciário da Mulher e acrescenta dispositivos à Lei nº 8.213, de 24 de julho de 1991, para reconhecer, para fins de dispensa de carência dos benefícios por incapacidade, a violência doméstica e familiar contra a mulher como acidente de qualquer natureza ou causa quando dela decorrer incapacidade física ou mental, estabelecer critérios para a comprovação do nexo causal ou concausal, assegurar avaliação médico-pericial livre de estereótipos e de revitimização, proteger dados pessoais sensíveis da segurada e disciplinar a articulação com a ação regressiva previdenciária contra o responsável pela violência.",
 "apresentacao": "2026-11-04",
-"situacao": "Aguardando Autorização do Despacho",
-"data_situacao": "2026-11-04",
+"situacao": "",
+"data_situacao": "2026-11-25",
 "orgao": "MESA",
 "lei": false,
 "tema": "mulheres",
@@ -29933,7 +29933,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-22"
+"lido_em": "2026-11-30"
 },
 "2651340": {
 "sigla": "PL 5793/2026",
