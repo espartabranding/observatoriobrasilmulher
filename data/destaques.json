@@ -1,5 +1,74 @@
 [
  {
+  "id": "a99248d091",
+  "grupo": "99248d0918de",
+  "e": "I",
+  "img": "cmb-alojamento",
+  "iso": "2026-11-30T23:24:42.731982+00:00",
+  "date": "30 nov 2026",
+  "h": "Secretaria de Políticas para Mulheres (SPM) inaugura a 26ª Sala Elas à Frente em Boninal e amplia rede de proteção às mulheres no estado",
+  "t": "Notícia publicada por Secretaria de Políticas para as Mulheres – BA em 30 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Secretaria de Políticas para as Mulheres – BA",
+    "http://www.ba.gov.br/mulheres/noticias/2026-11/7763/secretaria-de-politicas-para-mulheres-spm-inaugura-26a-sala-elas-frente-em"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T23:24:44.191876+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "a416d07b26",
+  "grupo": "416d07b260bb",
+  "e": "L",
+  "img": "leis",
+  "iso": "2026-11-30T19:14:48+00:00",
+  "date": "30 nov 2026",
+  "h": "NEVID/MPES reúne gestores da rede de enfrentamento à violência contra as mulheres em Guarapari",
+  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 30 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPES – Ministério Público Espírito Santo",
+    "https://mpes.mp.br/noticias/2026/11/30/nevid-mpes-reune-gestores-da-rede-de-enfrentamento-a-violencia-contra-as-mulheres-em-guarapari/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T23:24:44.191876+00:00",
+  "uf": [
+   "ES"
+  ]
+ },
+ {
+  "id": "ac9ab0a88a",
+  "grupo": "c9ab0a88af53",
+  "e": "A",
+  "img": "creche-brinquedos",
+  "iso": "2026-11-30T17:53:00+00:00",
+  "date": "30 nov 2026",
+  "h": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
+  "t": "Notícia publicada por Agência Câmara de Notícias em 30 nov 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Câmara de Notícias",
+    "https://www.camara.leg.br/noticias/1323193-cancelado-debate-sobre-aumento-da-violencia-sexual-contra-criancas-e-adolescentes"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-11-30T23:24:44.191876+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
   "id": "a5f001a094",
   "grupo": "5f001a0949c7",
   "e": "H",
@@ -9069,116 +9138,6 @@
   "criado_em": "2026-10-18T13:42:44.811002+00:00",
   "uf": [
    "RN"
-  ]
- },
- {
-  "id": "ac4e423246",
-  "grupo": "c4e423246004",
-  "e": "H",
-  "img": "hmib-maternidade",
-  "iso": "2026-10-16T20:03:19+00:00",
-  "date": "16 out 2026",
-  "h": "OMS aprova proposta do Brasil para incluir feminicídios no código internacional de doenças",
-  "t": "Notícia publicada por Agência Patrícia Galvão em 16 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Patrícia Galvão",
-    "https://agenciapatriciagalvao.org.br/violencia/feminicidio/oms-aprova-proposta-do-brasil-para-incluir-feminicidios-no-codigo-internacional-de-doencas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "ac133f38e9",
-  "grupo": "c133f38e97be",
-  "e": "G",
-  "img": "aldeia-aerea",
-  "iso": "2026-10-16T20:00:24+00:00",
-  "date": "16 out 2026",
-  "h": "Das armas às big techs: quais são as agendas dos parlamentares que atacam direitos das mulheres",
-  "t": "Notícia publicada por Agência Patrícia Galvão em 16 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Patrícia Galvão",
-    "https://agenciapatriciagalvao.org.br/destaques/das-armas-as-big-techs-quais-sao-as-agendas-dos-parlamentares-que-atacam-direitos-das-mulheres/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "a4c4e200e4",
-  "grupo": "4c4e200e41a1",
-  "e": "P",
-  "img": "esplanada-ministerio-bloco",
-  "iso": "2026-10-16T18:59:24+00:00",
-  "date": "16 out 2026",
-  "h": "Flávio Bolsonaro defendeu PM que atirou em criança, votou por armas a agressores de mulheres e condecorou milicianos; relembre histórico",
-  "t": "Notícia publicada por Brasil de Fato em 16 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Brasil de Fato",
-    "https://www.brasildefato.com.br/2026/10/16/e-flavio-bolsonaro-defendeu-pm-que-atirou-em-crianca-votou-por-armas-a-agressores-de-mulheres-e-condecorou-milicianos-relembre-historico/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a3941172e4",
-  "grupo": "3941172e41b1",
-  "e": "L",
-  "img": "leis",
-  "iso": "2026-10-16T18:56:12+00:00",
-  "date": "16 out 2026",
-  "h": "Tribunal do Júri condena dois homens denunciados pelo MPPR por morte de mulher atingida por um tiro durante perseguição em Boa Vista da Aparecida",
-  "t": "Notícia publicada por MPPR – Ministério Público Paraná em 16 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPR – Ministério Público Paraná",
-    "https://mppr.mp.br/Noticia/Tribunal-do-Juri-condena-dois-homens-denunciados-pelo-MPPR-por-morte-de-mulher-atingida-por"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "PR",
-   "RR"
-  ]
- },
- {
-  "id": "ad0c3119b5",
-  "grupo": "d0c3119b5440",
-  "e": "L",
-  "img": "uti",
-  "iso": "2026-10-16T11:30:00+00:00",
-  "date": "16 out 2026",
-  "h": "Ministério Público do Paraná denuncia quatro profissionais de saúde pela morte de criança de quatro anos ocorrida em junho em hospital de Joaquim Távora",
-  "t": "Notícia publicada por MPPR – Ministério Público Paraná em 16 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPR – Ministério Público Paraná",
-    "https://mppr.mp.br/Noticia/Ministerio-Publico-do-Parana-denuncia-quatro-profissionais-de-saude-pela-morte-de-crianca"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "PR"
   ]
  }
 ]
