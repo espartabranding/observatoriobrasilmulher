@@ -1,5 +1,51 @@
 [
  {
+  "id": "afeab46d36",
+  "grupo": "feab46d367ce",
+  "e": "H",
+  "img": "uti",
+  "iso": "2026-12-01T15:54:47+00:00",
+  "date": "1 dez 2026",
+  "h": "Seminário debate direitos, acolhimento e acesso à saúde para mulheres em Rondônia",
+  "t": "Notícia publicada por Governo de RO – Notícias em 1 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo de RO – Notícias",
+    "https://rondonia.ro.gov.br/seminario-debate-direitos-acolhimento-e-acesso-a-saude-para-mulheres-em-rondonia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-01T16:03:39.570876+00:00",
+  "uf": [
+   "RO"
+  ]
+ },
+ {
+  "id": "a7292eaaea",
+  "grupo": "7292eaaea6ee",
+  "e": "N",
+  "img": "viaturas-policia-civil",
+  "iso": "2026-12-01T15:28:49+00:00",
+  "date": "1 dez 2026",
+  "h": "Tentativas de feminicídio aumentam 20% em cidades de MG fora da área de atuação de força-tarefa, diz MP",
+  "t": "Notícia publicada por g1 em 1 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/01/tentativas-de-feminicidio-aumentam-20percent-em-cidades-de-mg-apesar-de-queda-nos-casos-consumados-diz-mp.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-01T16:03:39.570876+00:00",
+  "uf": [
+   "MG"
+  ]
+ },
+ {
   "id": "a99248d091",
   "grupo": "99248d0918de",
   "e": "I",
@@ -89,6 +135,33 @@
   "criado_em": "2026-11-30T01:20:50.870668+00:00",
   "uf": [
    "RJ"
+  ]
+ },
+ {
+  "id": "a3e261b7ff",
+  "grupo": "3e261b7ff83d",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-11-29T21:43:56+00:00",
+  "date": "29 nov 2026",
+  "h": "Mulher é encontrada morta em lagoa de Feira de Santana",
+  "t": "Notícia publicada por g1 em 29 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/feira-de-santana/mulher-encontrada-morta-em-lagoa-de-feira-de-santana-e-identificada-1411161"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/11/29/mulher-e-encontrada-morta.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-01T16:03:39.570876+00:00",
+  "uf": [
+   "BA"
   ]
  },
  {
@@ -9096,48 +9169,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "ab0362dbeb",
-  "grupo": "b0362dbebad6",
-  "e": "T",
-  "img": "cabo-fibra-monitor",
-  "iso": "2026-10-17T11:16:25+00:00",
-  "date": "17 out 2026",
-  "h": "Esposa de Endrick, Gabriely Miranda denuncia uso indevido de sua imagem com IA: 'Tomando as medidas cabíveis'",
-  "t": "Notícia publicada por Marie Claire em 17 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Marie Claire",
-    "https://revistamarieclaire.globo.com/celebridades/noticia/2026/10/esposa-de-endrick-gabriely-miranda-denuncia-uso-indevido-de-sua-imagem-com-ia-tomando-as-medidas-cabiveis.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "acdb5f24e6",
-  "grupo": "cdb5f24e6cc7",
-  "e": "S",
-  "img": "biblioteca-mario-andrade",
-  "iso": "2026-10-17T03:25:46+00:00",
-  "date": "17 out 2026",
-  "h": "Assembleia lança campanha que convoca homens a prevenir violência contra a mulher",
-  "t": "Notícia publicada por Agora RN em 17 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/servicos/assembleia-lanca-campanha-que-convoca-homens-a-prevenir-violencia-contra-a-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "RN"
-  ]
  }
 ]
