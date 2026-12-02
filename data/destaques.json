@@ -1,5 +1,75 @@
 [
  {
+  "id": "a799d2837f",
+  "grupo": "799d2837f3a4",
+  "e": "P",
+  "img": "esplanada-ministerio-bloco",
+  "iso": "2026-12-02T13:42:25+00:00",
+  "date": "2 dez 2026",
+  "h": "Punição por violência de gênero e raça no Senado vai a Plenário",
+  "t": "Notícia publicada por Agência Senado em 2 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/02/punicao-por-violencia-de-genero-e-raca-no-senado-vai-a-plenario"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-02T13:53:38.503160+00:00"
+ },
+ {
+  "id": "a7a423d873",
+  "grupo": "7a423d8732ed",
+  "e": "I",
+  "img": "r-norte",
+  "iso": "2026-12-02T13:21:37+00:00",
+  "date": "2 dez 2026",
+  "h": "Governo de RO institui normativa para fortalecer acolhimento e proteção às mulheres vítimas de violência",
+  "t": "Notícia publicada por Governo de RO – Notícias em 2 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo de RO – Notícias",
+    "https://rondonia.ro.gov.br/governo-de-ro-institui-normativa-para-fortalecer-acolhimento-e-protecao-as-mulheres-vitimas-de-violencia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-02T13:53:38.503160+00:00",
+  "uf": [
+   "RO"
+  ]
+ },
+ {
+  "id": "a76b0c5142",
+  "grupo": "76b0c5142b5e",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-02T10:30:53+00:00",
+  "date": "2 dez 2026",
+  "h": "Suspeito de maus-tratos contra cadela e filhotes é preso em flagrante em Campina Grande",
+  "t": "Notícia publicada por Jornal da Paraíba em 2 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/02/homem-e-preso-suspeito-de-maus-tratos-contra-cadela-e-filhotes-em-campina-grande.ghtml"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/suspeito-de-maus-tratos-contra-cadela-e-filhotes-e-preso-em-flagrante-em-campina-grande"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-02T13:53:38.503160+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
   "id": "afeab46d36",
   "grupo": "feab46d367ce",
   "e": "H",
@@ -8951,223 +9021,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-19T16:59:53.720541+00:00"
- },
- {
-  "id": "a4469fd712",
-  "grupo": "4469fd712374",
-  "e": "L",
-  "img": "stf",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "STJ Notícias: discussão sobre tráfico de drogas em presídios e decisão sobre violência doméstica",
-  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "STJ – Superior Tribunal de Justiça",
-    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06102026-STJ-Noticias-discussao-sobre-trafico-de-drogas-em-presidios-e-decisao-sobre-violencia-domestica-.aspx"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "a5af571d8a",
-  "grupo": "5af571d8a212",
-  "e": "H",
-  "img": "cmb-fachada-df",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "Outubro Rosa: SPM leva serviços de acolhimento e cuidado para mulheres à Feira da Saúde na Arena Fonte Nova nesta sexta e sábado",
-  "t": "Notícia publicada por Secretaria de Políticas para as Mulheres – BA em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secretaria de Políticas para as Mulheres – BA",
-    "http://www.ba.gov.br/mulheres/noticias/2026-09/7732/outubro-rosa-spm-leva-servicos-de-acolhimento-e-cuidado-para-mulheres-feira"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a52b7f911b",
-  "grupo": "52b7f911b546",
-  "e": "I",
-  "img": "r-nordeste",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "Tenda Lilás no 2 de Julho em Salvador mobiliza população no enfrentamento à violência contra as mulheres",
-  "t": "Notícia publicada por Secretaria de Políticas para as Mulheres – BA em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secretaria de Políticas para as Mulheres – BA",
-    "http://www.ba.gov.br/mulheres/noticias/2026-07/7718/tenda-lilas-no-2-de-julho-em-salvador-mobiliza-populacao-no-enfrentamento"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a187d37631",
-  "grupo": "187d3763109b",
-  "e": "P",
-  "img": "f-escola-estadual",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "Professora Cecília Sardenberg recebe Medalha da Ordem 2 de Julho por sua trajetória em defesa dos direitos das mulheres",
-  "t": "Notícia publicada por Secretaria de Políticas para as Mulheres – BA em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secretaria de Políticas para as Mulheres – BA",
-    "http://www.ba.gov.br/mulheres/noticias/2026-07/7717/professora-cecilia-sardenberg-recebe-medalha-da-ordem-2-de-julho-por-sua"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a451626b3b",
-  "grupo": "451626b3bba9",
-  "e": "I",
-  "img": "cmb-recepcao",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "Tenda Lilás Mulher chega ao Pelourinho no 2 de Julho com ações de acolhimento, informação e enfrentamento à violência contra as mulheres",
-  "t": "Notícia publicada por Secretaria de Políticas para as Mulheres – BA em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secretaria de Políticas para as Mulheres – BA",
-    "http://www.ba.gov.br/mulheres/noticias/2026-07/7716/tenda-lilas-mulher-chega-ao-pelourinho-no-2-de-julho-com-acoes-de-acolhimento"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a038051de0",
-  "grupo": "038051de0c6b",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-10-18T13:41:40.444096+00:00",
-  "date": "18 out 2026",
-  "h": "Rádio Decidendi explica repetitivo que admite aumento de pena por homicídio se a vítima deixa filho menor de idade",
-  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "STJ – Superior Tribunal de Justiça",
-    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/24092026-Radio-Decidendi-explica-repetitivo-que-admite-aumento-de-pena-por-homicidio-se-a-vitima-deixa-filho-menor-de-idade.aspx"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "abfab4eb11",
-  "grupo": "bfab4eb115a7",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-10-18T13:25:12+00:00",
-  "date": "18 out 2026",
-  "h": "Polícia Civil prende homem por descumprimento de medida protetiva em Natal",
-  "t": "Notícia publicada por Tribuna do Norte (RN) em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Tribuna do Norte (RN)",
-    "https://tribunadonorte.com.br/policia/policia-civil-prende-homem-por-descumprimento-de-medida-protetiva-em-natal-2/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "RN"
-  ]
- },
- {
-  "id": "a2503a2323",
-  "grupo": "2503a2323dc7",
-  "e": "A",
-  "img": "cmb-brinquedoteca",
-  "iso": "2026-10-18T12:49:32+00:00",
-  "date": "18 out 2026",
-  "h": "Ex-nadadora Joanna Maranhão critica piada sobre denúncia de abuso sexual contra ex-treinador",
-  "t": "Notícia publicada por Marie Claire em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Marie Claire",
-    "https://revistamarieclaire.globo.com/violencia-de-genero/noticia/2026/10/ex-nadadora-joanna-maranhao-denuncia-piada-sobre-abuso.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "aae74d2f84",
-  "grupo": "ae74d2f84c3b",
-  "e": "T",
-  "img": "teclado-ctrl",
-  "iso": "2026-10-18T12:20:00+00:00",
-  "date": "18 out 2026",
-  "h": "‘Machosfera’ ameaça direitos das mulheres no debate político",
-  "t": "Notícia publicada por Diário do Grande ABC em 18 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Grande ABC",
-    "https://www.dgabc.com.br/Noticia/4353384/-machosfera-ameaca-direitos-das-mulheres-no-debate-politico"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
- },
- {
-  "id": "ac938e7240",
-  "grupo": "c938e72405a7",
-  "e": "H",
-  "img": "hospital-da-mulher-sbc",
-  "iso": "2026-10-17T22:15:37+00:00",
-  "date": "17 out 2026",
-  "h": "Hospital se manifesta sobre atendimento de mulher morta por atropelamento em Lages",
-  "t": "Notícia publicada por SCC10 em 17 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "SCC10",
-    "https://scc10.com.br/radioclube/hospital-se-manifesta-sobre-atendimento-de-mulher-de-75-anos/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-18T13:42:44.811002+00:00"
  }
 ]
