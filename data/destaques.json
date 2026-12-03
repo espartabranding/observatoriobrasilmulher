@@ -1,5 +1,75 @@
 [
  {
+  "id": "a5932695bc",
+  "grupo": "5932695bc558",
+  "e": "I",
+  "img": "cmb-fachada-df",
+  "iso": "2026-12-03T15:36:39+00:00",
+  "date": "3 dez 2026",
+  "h": "Grande São Paulo registra queda de 27,5% nos feminicídios em dez meses",
+  "t": "Notícia publicada por Agência SP em 3 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/seguranca-publica/grande-sao-paulo-registra-queda-de-275-nos-feminicidios-em-dez-meses/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-03T16:34:03.023083+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "ae76d58cc6",
+  "grupo": "e76d58cc6fa2",
+  "e": "L",
+  "img": "stf",
+  "iso": "2026-12-03T01:20:03+00:00",
+  "date": "2 dez 2026",
+  "h": "Tribunal, Prefeitura e MPCE firmam acordo para reforçar a proteção de crianças e adolescentes vítimas de violência",
+  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 2 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TJCE – Tribunal de Justiça do Ceará",
+    "https://www.tjce.jus.br/noticias/tjce-prefeitura-de-fortaleza-e-mpce-firmam-cooperacao-para-reforcar-a-protecao-de-criancas-e-adolescentes-vitimas-de-violencia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-03T16:34:03.023083+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "ab4ed5ba59",
+  "grupo": "b4ed5ba59bc0",
+  "e": "I",
+  "img": "cmb-sala-audiencias",
+  "iso": "2026-12-03T00:31:00+00:00",
+  "date": "2 dez 2026",
+  "h": "Brasil e França anunciam parceria contra tráfico de pessoas",
+  "t": "Notícia publicada por Agência Brasil em 2 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas"
+   ],
+   [
+    "IstoÉ",
+    "https://istoe.com.br/brasil-franca-parceria-combate-trafico-pessoas-2026"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-03T16:34:03.023083+00:00"
+ },
+ {
   "id": "a799d2837f",
   "grupo": "799d2837f3a4",
   "e": "P",
@@ -8931,95 +9001,5 @@
   "uf": [
    "SP"
   ]
- },
- {
-  "id": "af1378d594",
-  "grupo": "f1378d59469f",
-  "e": "P",
-  "img": "esplanada-ministerio-letreiro",
-  "iso": "2026-10-19T16:13:03+00:00",
-  "date": "19 out 2026",
-  "h": "Soraya diz que Bolsonaro usou transição de gênero do filho para ameaçá-la",
-  "t": "Notícia publicada por Metrópoles em 19 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Terra – Nós",
-    "https://www.terra.com.br/nos/soraya-thronicke-afirma-que-jair-bolsonaro-usou-transicao-de-genero-do-filho-para-ameaca-la,5fba013db9e2b75903644c617e410ebb1xumdzqb.html"
-   ],
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/brasil/soraya-diz-que-bolsonaro-usou-transicao-de-genero-do-filho-para-ameaca-la"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T06:01:35.372884+00:00"
- },
- {
-  "id": "ae931cc8e2",
-  "grupo": "e931cc8e2c26",
-  "e": "L",
-  "img": "cmb-sala-audiencias",
-  "iso": "2026-10-19T15:29:45+00:00",
-  "date": "19 out 2026",
-  "h": "Após atuação do MP, bares e restaurantes de Fortaleza passam a contar com protocolo para acolher mulheres vítimas de violência",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/apos-atuacao-do-mp-bares-e-restaurantes-de-fortaleza-passam-a-contar-com-protocolo-para-acolher-mulheres-vitimas-de-violencia/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T16:59:53.720541+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "ab340d966d",
-  "grupo": "b340d966d7a1",
-  "e": "L",
-  "img": "tse",
-  "iso": "2026-10-19T14:57:36+00:00",
-  "date": "19 out 2026",
-  "h": "TSE mantém cassação de vereador eleito no Acre condenado por agressão contra ex-namorada",
-  "t": "Notícia publicada por A Gazeta do Acre em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/10/noticias/geral/tse-mantem-cassacao-de-vereador-eleito-no-acre-condenado-por-agressao-contra-ex-namorada/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T16:59:53.720541+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a0b433d52c",
-  "grupo": "0b433d52ced4",
-  "e": "P",
-  "img": "parquinho-praca",
-  "iso": "2026-10-19T12:28:00+00:00",
-  "date": "19 out 2026",
-  "h": "Projeto obriga integração da rede de atendimento a crianças vítimas de violência sexual",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1306360-projeto-obriga-integracao-da-rede-de-atendimento-a-criancas-vitimas-de-violencia-sexual"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T16:59:53.720541+00:00"
  }
 ]

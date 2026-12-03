@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-02T13:55:08.868789+00:00",
+"gerado_em": "2026-12-03T16:35:41.570398+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -29632,7 +29632,7 @@
 "sigla": "PL 5552/2026",
 "ementa": "Altera a Lei nº 5.768, de 20 de dezembro de 1971, para proibir a utilização de animais vivos como prêmio em rifas, sorteios, concursos, promoções e operações assemelhadas, inclusive em ambientes digitais, e estabelece medidas de fiscalização e sanções.",
 "apresentacao": "2026-10-13",
-"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"situacao": "Aguardando Chancela e Publicação do Despacho",
 "data_situacao": "2026-10-13",
 "orgao": "MESA",
 "lei": false,
@@ -29643,7 +29643,7 @@
 "principal": [
 220703
 ],
-"lido_em": "2026-11-24"
+"lido_em": "2026-12-03"
 },
 "2647588": {
 "sigla": "PL 5558/2026",
@@ -29939,8 +29939,8 @@
 "sigla": "PL 5793/2026",
 "ementa": "Dispõe sobre os recursos cabíveis contra as decisões judiciais que concedem, indeferem ou reveem as medidas protetivas de urgência previstas na Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",
 "apresentacao": "2026-11-06",
-"situacao": "Aguardando Chancela e Publicação do Despacho",
-"data_situacao": "2026-11-06",
+"situacao": "",
+"data_situacao": "2026-11-25",
 "orgao": "MESA",
 "lei": false,
 "tema": "mulheres",
@@ -29950,13 +29950,13 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-25"
+"lido_em": "2026-12-03"
 },
 "2651272": {
 "sigla": "PL 5787/2026",
 "ementa": "Institui a Lei do Silêncio Inclusivo e da Proteção Sensorial Imediata, estabelece medidas protetivas de urgência e mecanismos de intervenção policial destinados à preservação do sossego, da saúde e da integridade física, psíquica e sensorial de pessoas com vulnerabilidade comprovada a estímulos sonoros, especialmente crianças e pessoas idosas, confere ao delegado de polícia competência para determinar medidas emergenciais de cessação de perturbações abusivas, prevê responsabilização pelo descumprimento de determinações protetivas e altera o Decreto-Lei nº 3.688, de 3 de outubro de 1941 (Lei das Contravenções Penais).",
 "apresentacao": "2026-11-06",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Chancela e Publicação do Despacho",
 "data_situacao": "2026-11-06",
 "orgao": "MESA",
 "lei": false,
@@ -29967,7 +29967,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-25"
+"lido_em": "2026-12-03"
 },
 "2651933": {
 "sigla": "PL 5802/2026",
@@ -30190,7 +30190,7 @@
 "sigla": "PL 5961/2026",
 "ementa": "Altera a Lei nº 15.516, de 22 de setembro de 2026, para assegurar, nas unidades de saúde, acolhimento em sala reservada e informação sobre direitos às vítimas de violência psicológica, moral, patrimonial e de outras formas de violência diversas do estupro e da violência física.",
 "apresentacao": "2026-11-25",
-"situacao": "",
+"situacao": "Aguardando Autorização do Despacho",
 "data_situacao": "2026-11-25",
 "orgao": "MESA",
 "lei": false,
@@ -30201,7 +30201,7 @@
 "principal": [
 220622
 ],
-"lido_em": "2026-11-25"
+"lido_em": "2026-12-03"
 },
 "2660028": {
 "sigla": "PL 5980/2026",
@@ -30287,6 +30287,57 @@
 220623
 ],
 "lido_em": "2026-12-02"
+},
+"2660934": {
+"sigla": "PL 6038/2026",
+"ementa": "Institui a Lei de Combate ao Extremismo e de Defesa da Dignidade e da Liberdade da Mulher, reafirma a supremacia da Constituição Federal diante de práticas religiosas, doutrinárias ou culturais que violem direitos fundamentais, estabelece mecanismos de enfrentamento à imposição coercitiva de vestimentas, disciplina a utilização da burca, do niqab e de outras vestimentas que impeçam a identificação facial e dá outras providências.",
+"apresentacao": "2026-12-01",
+"situacao": "",
+"data_situacao": "2026-12-01",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+179000
+],
+"principal": [
+179000
+],
+"lido_em": "2026-12-03"
+},
+"2661171": {
+"sigla": "PL 6058/2026",
+"ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para instituir regime prescricional especial para os crimes de feminicídio e de vicaricídio",
+"apresentacao": "2026-12-02",
+"situacao": "",
+"data_situacao": "2026-12-02",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220588
+],
+"principal": [
+220588
+],
+"lido_em": "2026-12-03"
+},
+"2660945": {
+"sigla": "PL 6039/2026",
+"ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
+"apresentacao": "2026-12-01",
+"situacao": "",
+"data_situacao": "2026-12-01",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+179000
+],
+"principal": [
+179000
+],
+"lido_em": "2026-12-03"
 }
 },
 "deputados": {
