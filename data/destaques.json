@@ -1,5 +1,78 @@
 [
  {
+  "id": "a4ef384217",
+  "grupo": "4ef384217b1b",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-04T14:30:44+00:00",
+  "date": "4 dez 2026",
+  "h": "Mulher é assassinada a tiros na madrugada em Mulungu, no Brejo da Paraíba",
+  "t": "Notícia publicada por Jornal da Paraíba em 4 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/04/mulher-e-assassinada-a-tiros-em-mulungu-na-paraiba.ghtml"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/mulher-e-assassinada-a-tiros-na-madrugada-em-mulungu-no-brejo-da-paraiba"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T19:03:35.789893+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
+  "id": "a2606ff262",
+  "grupo": "2606ff262840",
+  "e": "L",
+  "img": "mpmg-sede",
+  "iso": "2026-12-04T12:49:52+00:00",
+  "date": "4 dez 2026",
+  "h": "PEC proíbe que agressor de mulher assuma cargo público",
+  "t": "Notícia publicada por Agência Senado em 4 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/04/pec-proibe-que-agressor-de-mulher-assuma-cargo-publico"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T19:03:35.789893+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
+  "id": "af174ff56c",
+  "grupo": "f174ff56c2ad",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-12-04T11:32:26+00:00",
+  "date": "4 dez 2026",
+  "h": "Áudio: CDH aprova uso de tecnologia para acelerar medidas protetivas",
+  "t": "Notícia publicada por Agência Senado em 4 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-uso-de-tecnologia-para-acelerar-medidas-protetivas"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T19:03:35.789893+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
   "id": "af1734508d",
   "grupo": "f1734508dfed",
   "e": "E",
@@ -8759,103 +8832,6 @@
   "criado_em": "2026-10-20T22:21:23.546455+00:00",
   "uf": [
    "DF"
-  ]
- },
- {
-  "id": "a1af9b5319",
-  "grupo": "1af9b5319e83",
-  "e": "A",
-  "img": "balanco-ninho",
-  "iso": "2026-10-20T18:07:15+00:00",
-  "date": "20 out 2026",
-  "h": "PF identifica 677 pagamentos ligados à venda de material de abuso sexual infantil na Grande Natal",
-  "t": "Notícia publicada por g1 em 20 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/pf-identifica-pagamentos-venda-material/"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/10/20/pf-identifica-677-pagamentos-ligados-a-venda-de-material-de-abuso-sexual-infantil-na-grande-natal.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T22:21:23.546455+00:00"
- },
- {
-  "id": "a466195bf7",
-  "grupo": "466195bf7384",
-  "e": "L",
-  "img": "r-norte",
-  "iso": "2026-10-20T18:00:15+00:00",
-  "date": "20 out 2026",
-  "h": "Após relatos de negligência, MP fiscaliza atendimento a vítimas de violência sexual no interior do Acre",
-  "t": "Notícia publicada por A Gazeta do Acre em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/10/noticias/geral/apos-relatos-de-negligencia-mp-fiscaliza-atendimento-a-vitimas-de-violencia-sexual-no-interior-do-acre/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T19:17:04.842692+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a07da52535",
-  "grupo": "07da52535e63",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-10-20T14:35:47+00:00",
-  "date": "20 out 2026",
-  "h": "Casal suspeito de executar homem e mulher em Alagoas é preso em Paraty; vítima estava com bebê no colo",
-  "t": "Notícia publicada por O Globo em 20 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Extra",
-    "https://extra.globo.com/rio/casos-de-policia/noticia/2026/10/policia-prende-em-paraty-casal-suspeito-de-executar-homem-e-mulher-em-alagoas-vitima-estava-com-bebe-no-colo.ghtml"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/rio/noticia/2026/10/20/casal-suspeito-de-executar-homem-e-mulher-em-alagoas-e-preso-em-paraty-vitima-estava-com-bebe-no-colo.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T19:17:04.842692+00:00",
-  "uf": [
-   "AL"
-  ]
- },
- {
-  "id": "a8688bb31c",
-  "grupo": "8688bb31cccc",
-  "e": "T",
-  "img": "dados-rede",
-  "iso": "2026-10-20T12:23:00+00:00",
-  "date": "20 out 2026",
-  "h": "PF faz operação de combate ao abuso sexual infantojuvenil na internet",
-  "t": "Notícia publicada por Agência Gov em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Gov",
-    "https://agenciagov.ebc.com.br/noticias/202610/pf-faz-operacao-de-combate-ao-abuso-sexual-infantojuvenil-na-internet"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T19:17:04.842692+00:00",
-  "uf": [
-   "MG"
   ]
  }
 ]
