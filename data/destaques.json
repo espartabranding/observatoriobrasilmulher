@@ -1,5 +1,48 @@
 [
  {
+  "id": "af1734508d",
+  "grupo": "f1734508dfed",
+  "e": "E",
+  "img": "f-paulista-edificio",
+  "iso": "2026-12-03T23:35:00+00:00",
+  "date": "3 dez 2026",
+  "h": "Acordo com Ministério das Mulheres estimula a equidade de gênero no mundo do trabalho",
+  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 3 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPT – Ministério Público do Trabalho",
+    "https://mpt.mp.br/pgt/noticias/acordo-com-ministerio-das-mulheres-estimula-a-equidade-de-genero-no-mundo-do-trabalho"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T09:10:41.736740+00:00"
+ },
+ {
+  "id": "ab8c25ac9d",
+  "grupo": "b8c25ac9db06",
+  "e": "L",
+  "img": "forum-sao-carlos",
+  "iso": "2026-12-03T18:28:01+00:00",
+  "date": "3 dez 2026",
+  "h": "MPES atua para fortalecer a rede de proteção às mulheres em São Gabriel da Palha e São Mateus",
+  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 3 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPES – Ministério Público Espírito Santo",
+    "https://mpes.mp.br/noticias/2026/12/03/mpes-atua-para-fortalecer-a-rede-de-protecao-as-mulheres-em-sao-gabriel-da-palha-e-sao-mateus/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T09:10:41.736740+00:00",
+  "uf": [
+   "ES"
+  ]
+ },
+ {
   "id": "a5932695bc",
   "grupo": "5932695bc558",
   "e": "I",
@@ -68,6 +111,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-03T16:34:03.023083+00:00"
+ },
+ {
+  "id": "a898e697b8",
+  "grupo": "898e697b8b65",
+  "e": "A",
+  "img": "cidade",
+  "iso": "2026-12-02T20:25:24+00:00",
+  "date": "2 dez 2026",
+  "h": "MP do Ceará, TJCE e Prefeitura de Fortaleza firmam termo de cooperação para fortalecer atendimento a crianças e adolescentes vítimas de violência",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 2 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/mp-do-ceara-tjce-e-prefeitura-de-fortaleza-firmam-termo-de-cooperacao-para-fortalecer-atendimento-a-criancas-e-adolescentes-vitimas-de-violencia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-04T09:10:41.736740+00:00",
+  "uf": [
+   "CE"
+  ]
  },
  {
   "id": "a799d2837f",
@@ -8790,216 +8856,6 @@
   "criado_em": "2026-10-20T19:17:04.842692+00:00",
   "uf": [
    "MG"
-  ]
- },
- {
-  "id": "af50046be6",
-  "grupo": "f50046be6d78",
-  "e": "L",
-  "img": "forum-sao-carlos",
-  "iso": "2026-10-19T22:10:24+00:00",
-  "date": "19 out 2026",
-  "h": "Cooperação: MPPB e PC assinam termo que fortalece o combate à violência psicológica contra a mulher em CG",
-  "t": "Notícia publicada por MPPB – Ministério Público Paraíba em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPB – Ministério Público Paraíba",
-    "http://www.mppb.mp.br/index.php?view=article&id=27882"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T01:06:38.122271+00:00",
-  "uf": [
-   "PB"
-  ]
- },
- {
-  "id": "a9d795d1ce",
-  "grupo": "9d795d1cef70",
-  "e": "A",
-  "img": "r-nordeste",
-  "iso": "2026-10-19T19:50:00+00:00",
-  "date": "19 out 2026",
-  "h": "Com apoio do MPT, município de Arapiraca (AL) realiza corrida pela proteção de crianças e adolescentes",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/com-apoio-do-mpt-municipio-de-arapiraca-al-realiza-corrida-pela-protecao-de-criancas-e-adolescentes-1"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T21:33:05.351286+00:00",
-  "uf": [
-   "AL"
-  ]
- },
- {
-  "id": "ad42d5d00d",
-  "grupo": "d42d5d00de67",
-  "e": "I",
-  "img": "cmb-copa",
-  "iso": "2026-10-19T19:17:46+00:00",
-  "date": "19 out 2026",
-  "h": "MDHC capacita profissionais do Disque 100 para acolher denúncias de violações de direitos humanos relacionadas ao meio ambiente",
-  "t": "Notícia publicada por MDHC – Notícias (Disque 100, crianças e adolescentes) em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MDHC – Notícias (Disque 100, crianças e adolescentes)",
-    "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/defeso-eleitoral/outubro/mdhc-capacita-profissionais-do-disque-100-para-acolher-denuncias-de-violacoes-de-direitos-humanos-sobre-questoes-relacionadas-ao-meio-ambiente"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T01:06:38.122271+00:00"
- },
- {
-  "id": "a871b3b3af",
-  "grupo": "871b3b3af9a2",
-  "e": "S",
-  "img": "cidade",
-  "iso": "2026-10-19T19:10:03+00:00",
-  "date": "19 out 2026",
-  "h": "Quando circular pela cidade se torna um risco: mobilidade, violência e o direito das mulheres ao território do Distrito Federal",
-  "t": "Notícia publicada por CFEMEA – Centro Feminista de Estudos e Assessoria em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CFEMEA – Centro Feminista de Estudos e Assessoria",
-    "https://www.cfemea.org.br/pt/?view=article&id=11807:risco-mobilidade-mulheres&catid=562"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T06:01:35.372884+00:00",
-  "uf": [
-   "DF"
-  ]
- },
- {
-  "id": "a39152edf2",
-  "grupo": "39152edf2c0e",
-  "e": "N",
-  "img": "stf",
-  "iso": "2026-10-19T18:36:00+00:00",
-  "date": "19 out 2026",
-  "h": "Operação Mulher Segura, do Ministério da Justiça, prende mais de 57 mil agressores em 141 dias",
-  "t": "Notícia publicada por Agência Gov em 19 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Brasil",
-    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/operacao-mulher-segura-prende-mais-de-57-mil-agressores-em-141-dias"
-   ],
-   [
-    "Agência Gov",
-    "https://agenciagov.ebc.com.br/noticias/202610/operacao-mulher-segura-prende-mais-de-57-mil-agressores-em-141-dias"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T22:21:23.546455+00:00"
- },
- {
-  "id": "a5ecc84c29",
-  "grupo": "5ecc84c29528",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-10-19T17:37:05+00:00",
-  "date": "19 out 2026",
-  "h": "Menina resgatada de sequestro em São Paulo agradece policial: ‘única pessoa que me entendeu’",
-  "t": "Notícia publicada por Agência SP em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/seguranca-publica/em-carta-menina-resgatada-de-sequestro-agradece-policial-unica-pessoa-que-me-entendeu/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T06:01:35.372884+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "ad2689fdb7",
-  "grupo": "d2689fdb793d",
-  "e": "A",
-  "img": "f-paulista-edificio",
-  "iso": "2026-10-19T17:35:00+00:00",
-  "date": "19 out 2026",
-  "h": "MPT-MT marca presença no Festival de Pipas em ação de combate ao trabalho infantil",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/mpt-mt-marca-presenca-no-festival-de-pipas-em-acao-de-combate-ao-trabalho-infantil"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T21:33:05.351286+00:00",
-  "uf": [
-   "MT"
-  ]
- },
- {
-  "id": "a4f4646e3c",
-  "grupo": "4f4646e3cc60",
-  "e": "A",
-  "img": "conselho-tutelar-sede",
-  "iso": "2026-10-19T17:30:00+00:00",
-  "date": "19 out 2026",
-  "h": "Seminário em Itabaiana (SE) discute estratégias de combate ao trabalho infantil",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 19 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/seminario-em-itabaiana-se-discute-estrategias-de-combate-ao-trabalho-infantil"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T01:06:38.122271+00:00",
-  "uf": [
-   "BA",
-   "SE"
-  ]
- },
- {
-  "id": "aa1195ea69",
-  "grupo": "a1195ea69bc1",
-  "e": "N",
-  "img": "uti",
-  "iso": "2026-10-19T16:46:25+00:00",
-  "date": "19 out 2026",
-  "h": "Médico morre em troca de tiros com a polícia após ameaçar esposa no interior de São Paulo",
-  "t": "Notícia publicada por O Globo em 19 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/sao-paulo/apos-ameacar-esposa-medico-e-morto-em-troca-de-tiros-com-a-policia"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/brasil/noticia/2026/10/19/medico-morre-em-troca-de-tiros-com-a-policia-apos-ameacar-esposa-no-interior-de-sao-paulo.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-19T21:33:05.351286+00:00",
-  "uf": [
-   "SP"
   ]
  }
 ]
