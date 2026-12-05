@@ -1,5 +1,55 @@
 [
  {
+  "id": "aa37b79dea",
+  "grupo": "a37b79dea3c3",
+  "e": "N",
+  "img": "delegacia-predio",
+  "iso": "2026-12-04T23:05:00+00:00",
+  "date": "4 dez 2026",
+  "h": "TRE-CE mantém Ciro Gomes inelegível por cometer violência política de gênero",
+  "t": "Notícia publicada por Diário do Grande ABC em 4 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Amazonas Atual",
+    "https://amazonasatual.com.br/tre-ce-mantem-ciro-gomes-inelegivel-por-violencia-politica-de-genero/"
+   ],
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4372541/tre-ce-mantem-ciro-gomes-inelegivel-por-cometer-violencia-politica-de-genero"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-05T01:48:19.078131+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "ab611ea799",
+  "grupo": "b611ea79953f",
+  "e": "E",
+  "img": "bovespa",
+  "iso": "2026-12-04T22:35:08+00:00",
+  "date": "4 dez 2026",
+  "h": "Sempi oferta 35 bolsas integrais de pós-graduação para mulheres gestoras e técnicas da rede de proteção do Piauí",
+  "t": "Notícia publicada por Governo do Piauí – Notícias em 4 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Piauí – Notícias",
+    "https://www.pi.gov.br/sempi-oferta-35-bolsas-integrais-de-pos-graduacao-para-mulheres-gestoras-e-tecnicas-da-rede-de-protecao-do-piaui/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-05T01:48:19.078131+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
   "id": "a4ef384217",
   "grupo": "4ef384217b1b",
   "e": "N",
@@ -24,6 +74,29 @@
   "criado_em": "2026-12-04T19:03:35.789893+00:00",
   "uf": [
    "PB"
+  ]
+ },
+ {
+  "id": "a894878fc8",
+  "grupo": "894878fc8df7",
+  "e": "L",
+  "img": "r-co",
+  "iso": "2026-12-04T13:15:31+00:00",
+  "date": "4 dez 2026",
+  "h": "Projeto que agiliza proteção às mulheres de MS ganha prêmio nacional",
+  "t": "Notícia publicada por Agência de Notícias MS em 4 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência de Notícias MS",
+    "https://agenciadenoticias.ms.gov.br/projeto-que-agiliza-protecao-as-mulheres-em-ms-ganha-premio-nacional/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-05T01:48:19.078131+00:00",
+  "uf": [
+   "MS"
   ]
  },
  {
@@ -8717,121 +8790,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-21T15:14:59.145031+00:00"
- },
- {
-  "id": "a1ebdc3cf2",
-  "grupo": "1ebdc3cf2453",
-  "e": "N",
-  "img": "r-sul",
-  "iso": "2026-10-20T22:48:26+00:00",
-  "date": "20 out 2026",
-  "h": "Mãe de dois filhos: quem era a mulher morta pelo ex-companheiro menos de uma hora após acionar botão do pânico em SC",
-  "t": "Notícia publicada por NSC Total (SC) em 20 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "SCC10",
-    "https://scc10.com.br/cotidiano/seguranca/daiana-muller-morta-ex-ipira-sc-medida-protetiva/"
-   ],
-   [
-    "NSC Total (SC)",
-    "https://www.nsctotal.com.br/seguranca/mae-de-dois-filhos-quem-era-a-mulher-morta-pelo-ex-companheiro-menos-de-uma-hora-apos-acionar-botao-do-panico-em-sc"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-21T15:14:59.145031+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a7c144f62f",
-  "grupo": "7c144f62f5ed",
-  "e": "P",
-  "img": "planalto-arcos",
-  "iso": "2026-10-20T21:20:00+00:00",
-  "date": "20 out 2026",
-  "h": "Lindbergh pede à PF proteção para mulher suspeita de ser laranja de Willer Tomaz, ligado a Flávio Bolsonaro",
-  "t": "Notícia publicada por Revista Fórum em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Revista Fórum",
-    "https://revistaforum.com.br/politica/pf-protecao-mulher-laranja-willer-tomaz-flavio-bolsonaro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-21T01:36:09.151226+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a43d1942f3",
-  "grupo": "43d1942f3ea7",
-  "e": "P",
-  "img": "politica",
-  "iso": "2026-10-20T21:10:00+00:00",
-  "date": "20 out 2026",
-  "h": "Projeto prevê apoio a parente que acolher criança afastada dos pais",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1304642-projeto-preve-apoio-a-parente-que-acolher-crianca-afastada-dos-pais"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-21T01:36:09.151226+00:00"
- },
- {
-  "id": "a7ef026577",
-  "grupo": "7ef026577f0d",
-  "e": "H",
-  "img": "hmib-placa",
-  "iso": "2026-10-20T21:02:18+00:00",
-  "date": "20 out 2026",
-  "h": "Crianças, natureza e clima: a proteção das presentes e futuras gerações ganha novos contornos no Brasil",
-  "t": "Notícia publicada por Jornal da USP em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal da USP",
-    "https://jornal.usp.br/artigos/criancas-natureza-e-clima-a-protecao-das-presentes-e-futuras-geracoes-ganha-novos-contornos-no-brasil/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-21T01:36:09.151226+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a13e49bc1e",
-  "grupo": "13e49bc1e085",
-  "e": "I",
-  "img": "r-co",
-  "iso": "2026-10-20T21:01:51+00:00",
-  "date": "20 out 2026",
-  "h": "Violência doméstica: MPDFT e Espaço Acolher discutem atendimento a vítimas",
-  "t": "Notícia publicada por MPDFT – Ministério Público Distrito Federal em 20 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPDFT – Ministério Público Distrito Federal",
-    "https://www.mpdft.mp.br/portal/index.php/comunicacao-menu/sala-de-imprensa/noticias/noticias-2026/18297-violencia-domestica-mpdft-e-espaco-acolher-discutem-atendimento-a-vitimas"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-20T22:21:23.546455+00:00",
-  "uf": [
-   "DF"
-  ]
  }
 ]
