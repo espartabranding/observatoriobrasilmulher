@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-05T18:49:29.290002+00:00",
+"gerado_em": "2026-12-06T01:00:45.490224+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -1362,7 +1362,7 @@
 "principal": [
 220660
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2630755": {
 "sigla": "PL 2970/2026",
@@ -4801,7 +4801,7 @@
 "principal": [
 220594
 ],
-"lido_em": "2026-11-27"
+"lido_em": "2026-12-06"
 },
 "2600604": {
 "sigla": "PL 207/2026",
@@ -5609,7 +5609,7 @@
 "principal": [
 220625
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2572257": {
 "sigla": "PL 116/2020",
@@ -5656,7 +5656,7 @@
 "principal": [
 80815
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2565810": {
 "sigla": "PL 4864/2025",
@@ -5974,7 +5974,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2541307": {
 "sigla": "PL 3808/2025",
@@ -6210,7 +6210,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2514935": {
 "sigla": "PL 2443/2025",
@@ -6619,7 +6619,7 @@
 "principal": [
 218086
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485259": {
 "sigla": "PL 653/2025",
@@ -6666,7 +6666,7 @@
 "principal": [
 220527
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2483360": {
 "sigla": "PL 346/2025",
@@ -7433,7 +7433,7 @@
 "principal": [
 220618
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2427465": {
 "sigla": "PL 1302/2024",
@@ -7672,7 +7672,7 @@
 "principal": [
 220703
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2420241": {
 "sigla": "PL 699/2024",
@@ -8192,7 +8192,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-11-27"
+"lido_em": "2026-12-06"
 },
 "2368374": {
 "sigla": "PL 2990/2023",
@@ -8237,14 +8237,9 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [
-220704,
-224333
-],
-"principal": [
-220704
-],
-"lido_em": "2026-11-27"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-06"
 },
 "2366264": {
 "sigla": "PL 2859/2023",
@@ -8923,7 +8918,7 @@
 "principal": [
 220641
 ],
-"lido_em": "2026-11-27"
+"lido_em": "2026-12-06"
 },
 "2641724": {
 "sigla": "PL 4829/2026",
@@ -9290,7 +9285,7 @@
 "principal": [
 220599
 ],
-"lido_em": "2026-11-27"
+"lido_em": "2026-12-06"
 },
 "2600077": {
 "sigla": "PL 34/2026",
@@ -10507,7 +10502,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2408181": {
 "sigla": "PL 5777/2023",
@@ -10524,7 +10519,7 @@
 "principal": [
 73701
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406516": {
 "sigla": "PL 5695/2023",
@@ -10541,7 +10536,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406249": {
 "sigla": "PL 5672/2023",
@@ -10558,7 +10553,7 @@
 "principal": [
 220574
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406076": {
 "sigla": "PL 5658/2023",
@@ -10575,7 +10570,7 @@
 "principal": [
 160621
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2404663": {
 "sigla": "PL 5577/2023",
@@ -10592,7 +10587,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2404069": {
 "sigla": "PL 1713/2022",
@@ -10605,7 +10600,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2403523": {
 "sigla": "PL 5472/2023",
@@ -10622,7 +10617,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2403507": {
 "sigla": "PL 5467/2023",
@@ -10639,7 +10634,7 @@
 "principal": [
 220548
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2403026": {
 "sigla": "PL 5432/2023",
@@ -10656,7 +10651,7 @@
 "principal": [
 204456
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2402981": {
 "sigla": "PL 5427/2023",
@@ -10690,7 +10685,7 @@
 "principal": [
 220671
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2400050": {
 "sigla": "PL 5253/2023",
@@ -10707,7 +10702,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2399305": {
 "sigla": "PL 5178/2023",
@@ -10741,7 +10736,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2397055": {
 "sigla": "PL 5037/2023",
@@ -10758,7 +10753,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2387361": {
 "sigla": "PL 4442/2023",
@@ -10775,14 +10770,14 @@
 "principal": [
 204571
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2384512": {
 "sigla": "PL 4230/2023",
 "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para incentivar a geração de empregos e contratação de mulheres vítimas de violência doméstica.",
 "apresentacao": "2023-08-30",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2025-09-25",
+"data_situacao": "2026-12-02",
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
@@ -10792,7 +10787,7 @@
 "principal": [
 226410
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2384376": {
 "sigla": "PL 4226/2023",
@@ -10809,7 +10804,7 @@
 "principal": [
 220671
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2382366": {
 "sigla": "PL 4100/2023",
@@ -10826,7 +10821,7 @@
 "principal": [
 218086
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2381185": {
 "sigla": "PL 4043/2023",
@@ -10843,7 +10838,7 @@
 "principal": [
 204488
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2376954": {
 "sigla": "PL 3828/2023",
@@ -10860,14 +10855,14 @@
 "principal": [
 74371
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2376432": {
 "sigla": "PL 3802/2023",
 "ementa": "Acrescenta a alínea \"d\" ao inciso III do Art. 22 da Lei Maria da Penha.",
 "apresentacao": "2023-08-08",
 "situacao": "Pronta para Pauta",
-"data_situacao": "2026-07-01",
+"data_situacao": "2026-12-02",
 "orgao": "CMULHER",
 "lei": false,
 "tema": "mulheres",
@@ -10877,7 +10872,7 @@
 "principal": [
 220567
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2376101": {
 "sigla": "PL 3767/2023",
@@ -10894,7 +10889,7 @@
 "principal": [
 221148
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2376094": {
 "sigla": "PL 3764/2023",
@@ -10911,7 +10906,7 @@
 "principal": [
 220634
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2375991": {
 "sigla": "PL 3753/2023",
@@ -10928,7 +10923,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2375350": {
 "sigla": "PL 3700/2023",
@@ -10945,7 +10940,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2375232": {
 "sigla": "PL 3689/2023",
@@ -10979,7 +10974,7 @@
 "principal": [
 220674
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2369900": {
 "sigla": "PL 3112/2023",
@@ -11013,7 +11008,7 @@
 "principal": [
 225730
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2369520": {
 "sigla": "PL 3097/2023",
@@ -11030,7 +11025,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2368830": {
 "sigla": "PL 5609/2019",
@@ -11060,7 +11055,7 @@
 "principal": [
 220640
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2366248": {
 "sigla": "PL 2856/2023",
@@ -11077,7 +11072,7 @@
 "principal": [
 160548
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2366007": {
 "sigla": "PL 2837/2023",
@@ -11094,7 +11089,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2364471": {
 "sigla": "PL 3257/2019",
@@ -11124,7 +11119,7 @@
 "principal": [
 178843
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2364287": {
 "sigla": "PL 2736/2023",
@@ -11141,7 +11136,7 @@
 "principal": [
 141480
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2363315": {
 "sigla": "PL 2757/2019",
@@ -11171,7 +11166,7 @@
 "principal": [
 109429
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2362120": {
 "sigla": "PL 2552/2023",
@@ -11188,7 +11183,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2361404": {
 "sigla": "PL 2454/2023",
@@ -11205,7 +11200,7 @@
 "principal": [
 220712
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2361174": {
 "sigla": "PL 2437/2023",
@@ -11222,7 +11217,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2359492": {
 "sigla": "PL 2298/2023",
@@ -11239,7 +11234,7 @@
 "principal": [
 141555
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2358697": {
 "sigla": "PL 2199/2023",
@@ -11256,7 +11251,7 @@
 "principal": [
 204356
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2358564": {
 "sigla": "PL 2164/2023",
@@ -11273,7 +11268,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2357634": {
 "sigla": "PL 2054/2023",
@@ -11290,7 +11285,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2353945": {
 "sigla": "PL 1479/2023",
@@ -11307,7 +11302,7 @@
 "principal": [
 220660
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2353856": {
 "sigla": "PL 1466/2023",
@@ -11324,7 +11319,7 @@
 "principal": [
 73806
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2351955": {
 "sigla": "PL 1244/2023",
@@ -11341,7 +11336,7 @@
 "principal": [
 220556
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2351103": {
 "sigla": "PL 1056/2023",
@@ -11358,7 +11353,7 @@
 "principal": [
 220681
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350562": {
 "sigla": "PL 1006/2023",
@@ -11375,7 +11370,7 @@
 "principal": [
 220608
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350543": {
 "sigla": "PL 1005/2023",
@@ -11392,7 +11387,7 @@
 "principal": [
 204488
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350502": {
 "sigla": "PL 988/2023",
@@ -11409,7 +11404,7 @@
 "principal": [
 220640
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350480": {
 "sigla": "PL 982/2023",
@@ -11426,7 +11421,7 @@
 "principal": [
 220652
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350451": {
 "sigla": "PL 970/2023",
@@ -11443,7 +11438,7 @@
 "principal": [
 74158
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350412": {
 "sigla": "PL 950/2023",
@@ -11460,7 +11455,7 @@
 "principal": [
 220645
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350392": {
 "sigla": "PL 943/2023",
@@ -11477,7 +11472,7 @@
 "principal": [
 221338
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350315": {
 "sigla": "PL 923/2023",
@@ -11494,7 +11489,7 @@
 "principal": [
 178876
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350291": {
 "sigla": "PL 918/2023",
@@ -11514,7 +11509,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2349528": {
 "sigla": "PL 725/2023",
@@ -11525,9 +11520,13 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220704
+],
+"principal": [
+220704
+],
+"lido_em": "2026-12-06"
 },
 "2349401": {
 "sigla": "PL 691/2023",
@@ -11544,7 +11543,7 @@
 "principal": [
 80815
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2348391": {
 "sigla": "PL 460/2023",
@@ -11561,7 +11560,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2348308": {
 "sigla": "PL 422/2023",
@@ -11578,7 +11577,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2348306": {
 "sigla": "PL 421/2023",
@@ -11612,7 +11611,7 @@
 "principal": [
 178843
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2347201": {
 "sigla": "PL 341/2023",
@@ -11629,7 +11628,7 @@
 "principal": [
 178989
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2347135": {
 "sigla": "PL 311/2023",
@@ -11646,7 +11645,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2644737": {
 "sigla": "PL 5203/2026",
@@ -11663,7 +11662,7 @@
 "principal": [
 220543
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2635683": {
 "sigla": "PL 3361/2026",
@@ -11680,7 +11679,7 @@
 "principal": [
 220538
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2630816": {
 "sigla": "PL 2981/2026",
@@ -11697,7 +11696,7 @@
 "principal": [
 160640
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2621651": {
 "sigla": "PL 2196/2026",
@@ -11714,14 +11713,14 @@
 "principal": [
 220641
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2620128": {
 "sigla": "PL 2091/2026",
 "ementa": "Altera o Código Penal e a Lei nº 8.072, de 25 de julho de 1990, para tornar imprescritível o crime de feminicídio e estabelecer proteção penal permanente à vida da mulher em razão de sua condição de sexo feminino.",
 "apresentacao": "2026-04-29",
-"situacao": "Aguardando Parecer",
-"data_situacao": "2026-07-17",
+"situacao": "Pronta para Pauta",
+"data_situacao": "2026-12-01",
 "orgao": "CMULHER",
 "lei": false,
 "tema": "mulheres",
@@ -11731,7 +11730,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2618047": {
 "sigla": "PL 1944/2026",
@@ -11748,7 +11747,7 @@
 "principal": [
 141516
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2617460": {
 "sigla": "PL 1906/2026",
@@ -11765,7 +11764,7 @@
 "principal": [
 220597
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2617240": {
 "sigla": "PL 1889/2026",
@@ -11782,7 +11781,7 @@
 "principal": [
 220564
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2614740": {
 "sigla": "PL 1712/2026",
@@ -11793,17 +11792,21 @@
 "orgao": "CMULHER",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220615
+],
+"principal": [
+220615
+],
+"lido_em": "2026-12-06"
 },
 "2613514": {
 "sigla": "PL 1610/2026",
 "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para vedar a progressão de regime e a remição nos casos de condenação pelos crimes que especifica.",
 "apresentacao": "2026-04-06",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2026-11-13",
-"orgao": "MESA",
+"data_situacao": "2026-12-02",
+"orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -11812,7 +11815,7 @@
 "principal": [
 226837
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2607582": {
 "sigla": "PL 1042/2026",
@@ -11870,15 +11873,15 @@
 "principal": [
 74398
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2605328": {
 "sigla": "PL 808/2026",
 "ementa": "Altera o Decreto-Lei n.º 2.848/1940 (Código Penal) e a Lei n.º 7.210/1984 (Lei de Execução de Execução Penal) para elevar a pena e aumentar o limite máximo de cumprimento das penas privativas de liberdade, nos crimes de feminicídio.",
 "apresentacao": "2026-02-27",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2026-11-27",
-"orgao": "CMULHER",
+"data_situacao": "2026-12-02",
+"orgao": "PLEN",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -11887,7 +11890,7 @@
 "principal": [
 220652
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2604967": {
 "sigla": "PL 785/2026",
@@ -11898,16 +11901,20 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+74084
+],
+"principal": [
+74084
+],
+"lido_em": "2026-12-06"
 },
 "2604747": {
 "sigla": "PL 758/2026",
 "ementa": "Acrescenta o parágrafo único ao art. 447 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a fim de especificar regra sobre composição do Conselho de Sentença.",
 "apresentacao": "2026-02-25",
-"situacao": "Aguardando Designação de Relator(a)",
-"data_situacao": "2026-11-13",
+"situacao": "Aguardando Parecer",
+"data_situacao": "2026-12-03",
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
@@ -11917,7 +11924,7 @@
 "principal": [
 220629
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2604277": {
 "sigla": "PL 723/2026",
@@ -11935,7 +11942,7 @@
 "principal": [
 220594
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2604105": {
 "sigla": "PL 691/2026",
@@ -11952,7 +11959,7 @@
 "principal": [
 204485
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2602381": {
 "sigla": "PL 468/2026",
@@ -11969,7 +11976,7 @@
 "principal": [
 220549
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2600551": {
 "sigla": "PL 200/2026",
@@ -11986,7 +11993,7 @@
 "principal": [
 73486
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2600497": {
 "sigla": "PL 195/2026",
@@ -12003,7 +12010,7 @@
 "principal": [
 220612
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2596663": {
 "sigla": "PL 6415/2025",
@@ -12020,7 +12027,7 @@
 "principal": [
 178946
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2594220": {
 "sigla": "PL 6244/2025",
@@ -12037,7 +12044,7 @@
 "principal": [
 73486
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2591064": {
 "sigla": "PL 6097/2025",
@@ -12054,15 +12061,15 @@
 "principal": [
 178972
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2589797": {
 "sigla": "PL 6052/2025",
 "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para elevar a pena, restringir benefícios e estabelecer regime de cumprimento para o crime de feminicídio, com vistas ao reforço do combate à violência de gênero.",
 "apresentacao": "2025-12-01",
-"situacao": "Aguardando Parecer",
-"data_situacao": "2026-11-27",
-"orgao": "CMULHER",
+"situacao": "Pronta para Pauta",
+"data_situacao": "2026-12-02",
+"orgao": "PLEN",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -12071,7 +12078,7 @@
 "principal": [
 153423
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2578602": {
 "sigla": "PL 5472/2025",
@@ -12088,7 +12095,7 @@
 "principal": [
 220588
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2576119": {
 "sigla": "PL 5413/2025",
@@ -12105,7 +12112,7 @@
 "principal": [
 178946
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2566608": {
 "sigla": "PL 4916/2025",
@@ -12122,7 +12129,7 @@
 "principal": [
 218086
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2564315": {
 "sigla": "PL 4753/2025",
@@ -12139,7 +12146,7 @@
 "principal": [
 220588
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2564284": {
 "sigla": "PL 4751/2025",
@@ -12156,7 +12163,7 @@
 "principal": [
 220547
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2561331": {
 "sigla": "PL 4603/2025",
@@ -12173,7 +12180,7 @@
 "principal": [
 220554
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2555324": {
 "sigla": "PLP 183/2025",
@@ -12190,7 +12197,7 @@
 "principal": [
 204407
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2551642": {
 "sigla": "PL 4185/2025",
@@ -12207,7 +12214,7 @@
 "principal": [
 143632
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2532509": {
 "sigla": "PL 3271/2025",
@@ -12218,9 +12225,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+204494
+],
+"principal": [
+204494
+],
+"lido_em": "2026-12-06"
 },
 "2529248": {
 "sigla": "PL 3127/2025",
@@ -12237,7 +12248,7 @@
 "principal": [
 220547
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2511189": {
 "sigla": "PL 2376/2025",
@@ -12254,7 +12265,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2507120": {
 "sigla": "PL 2219/2025",
@@ -12271,13 +12282,13 @@
 "principal": [
 204488
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2502883": {
 "sigla": "PL 1972/2025",
 "ementa": "Institui a Rede Nacional de Apoio a Filhos de Mulheres Vítimas de Feminicídio, denominada Programa \"Amparo à Vida\", com a finalidade de assegurar a proteção integral, o atendimento psicossocial, a inclusão social e a prioridade educacional a crianças e adolescentes órfãos em decorrência de crimes de feminicídio.",
 "apresentacao": "2025-04-29",
-"situacao": "Pronta para Pauta",
+"situacao": "Aguardando Deliberação",
 "data_situacao": "2026-05-14",
 "orgao": "CPASF",
 "lei": false,
@@ -12288,7 +12299,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2498404": {
 "sigla": "PL 1753/2025",
@@ -12322,7 +12333,7 @@
 "principal": [
 160599
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2498314": {
 "sigla": "PL 1744/2025",
@@ -12333,9 +12344,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+160599
+],
+"principal": [
+160599
+],
+"lido_em": "2026-12-06"
 },
 "2490401": {
 "sigla": "PL 1270/2025",
@@ -12352,7 +12367,7 @@
 "principal": [
 204388
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2486181": {
 "sigla": "PL 818/2025",
@@ -12369,7 +12384,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2486156": {
 "sigla": "PL 809/2025",
@@ -12386,7 +12401,7 @@
 "principal": [
 220607
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485917": {
 "sigla": "PL 758/2025",
@@ -12403,7 +12418,7 @@
 "principal": [
 220625
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2483803": {
 "sigla": "PL 403/2025",
@@ -12420,15 +12435,15 @@
 "principal": [
 220577
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2462935": {
 "sigla": "PL 3983/2024",
 "ementa": "Altera o art. 121 e o art. 226 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para prever o lesbocídio como circunstância qualificadora do crime de homicídio e o estupro corretivo lesbofóbico como majorante do crime de estupro.",
 "apresentacao": "2024-10-16",
-"situacao": "Aguardando Encaminhamento",
-"data_situacao": "2026-10-28",
-"orgao": "CDHMIR",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-04",
+"orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -12439,7 +12454,7 @@
 "principal": [
 229106
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2456482": {
 "sigla": "PL 3440/2024",
@@ -12456,7 +12471,7 @@
 "principal": [
 228797
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2455825": {
 "sigla": "PL 3361/2024",
@@ -12474,7 +12489,7 @@
 "principal": [
 220648
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2450426": {
 "sigla": "PL 2992/2024",
@@ -12491,7 +12506,7 @@
 "principal": [
 204449
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2428318": {
 "sigla": "PL 935/2022",
@@ -12521,7 +12536,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2420762": {
 "sigla": "PL 737/2024",
@@ -12538,15 +12553,15 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418344": {
 "sigla": "PL 364/2024",
 "ementa": "Dispõe sobre o Protocolo Nacional de Investigação e Perícias nos Crimes de Feminicídio.",
 "apresentacao": "2024-02-21",
 "situacao": "Aguardando Designação de Relator(a)",
-"data_situacao": "2026-11-13",
-"orgao": "CCJC",
+"data_situacao": "2026-12-03",
+"orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -12555,7 +12570,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418298": {
 "sigla": "PL 343/2024",
@@ -12572,7 +12587,7 @@
 "principal": [
 220595
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2416731": {
 "sigla": "PL 6234/2023",
@@ -12585,7 +12600,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2411736": {
 "sigla": "PL 5919/2023",
@@ -12602,7 +12617,7 @@
 "principal": [
 220583
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2408158": {
 "sigla": "PL 1185/2022",
@@ -12615,7 +12630,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2403930": {
 "sigla": "PL 5513/2023",
@@ -12632,7 +12647,7 @@
 "principal": [
 220543
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2403503": {
 "sigla": "PL 5466/2023",
@@ -12649,7 +12664,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2395762": {
 "sigla": "PL 4972/2023",
@@ -12666,7 +12681,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2378893": {
 "sigla": "PL 3896/2023",
@@ -12683,7 +12698,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2377320": {
 "sigla": "PL 3856/2023",
@@ -12700,7 +12715,7 @@
 "principal": [
 220587
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2371451": {
 "sigla": "PL 3251/2023",
@@ -12717,7 +12732,7 @@
 "principal": [
 220660
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2358143": {
 "sigla": "PL 2128/2023",
@@ -12734,7 +12749,7 @@
 "principal": [
 178829
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350323": {
 "sigla": "PL 929/2023",
@@ -12751,7 +12766,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350082": {
 "sigla": "PL 875/2023",
@@ -12768,7 +12783,7 @@
 "principal": [
 220656
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2349767": {
 "sigla": "PL 779/2023",
@@ -12785,7 +12800,7 @@
 "principal": [
 220548
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2349305": {
 "sigla": "PL 657/2023",
@@ -12802,7 +12817,7 @@
 "principal": [
 204496
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2348290": {
 "sigla": "PL 410/2023",
@@ -12819,7 +12834,7 @@
 "principal": [
 220564
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2347134": {
 "sigla": "PL 310/2023",
@@ -12836,7 +12851,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2346799": {
 "sigla": "PL 112/2023",
@@ -12853,7 +12868,7 @@
 "principal": [
 204535
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2647192": {
 "sigla": "PL 5486/2026",
@@ -12887,7 +12902,7 @@
 "principal": [
 220543
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2642209": {
 "sigla": "PL 4935/2026",
@@ -12904,7 +12919,7 @@
 "principal": [
 220644
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2642131": {
 "sigla": "PL 4913/2026",
@@ -12921,14 +12936,14 @@
 "principal": [
 198197
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2642095": {
 "sigla": "PL 4909/2026",
 "ementa": "Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.",
 "apresentacao": "2026-08-05",
-"situacao": "Pronta para Pauta",
-"data_situacao": "2026-11-17",
+"situacao": "Aguardando Envio ao Senado Federal",
+"data_situacao": "2026-12-02",
 "orgao": "PLEN",
 "lei": false,
 "tema": "mulheres",
@@ -12938,7 +12953,7 @@
 "principal": [
 178946
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2641737": {
 "sigla": "PL 4835/2026",
@@ -12955,7 +12970,7 @@
 "principal": [
 178829
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2641417": {
 "sigla": "PL 4722/2026",
@@ -12972,7 +12987,7 @@
 "principal": [
 213762
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640883": {
 "sigla": "PL 4203/2026",
@@ -12989,7 +13004,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640826": {
 "sigla": "PL 4147/2026",
@@ -13000,9 +13015,13 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-06"
 },
 "2640743": {
 "sigla": "PL 4067/2026",
@@ -13019,7 +13038,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640668": {
 "sigla": "PL 3993/2026",
@@ -13036,7 +13055,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640597": {
 "sigla": "PL 3922/2026",
@@ -13053,7 +13072,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640537": {
 "sigla": "PL 3862/2026",
@@ -13070,7 +13089,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640535": {
 "sigla": "PL 3860/2026",
@@ -13087,7 +13106,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640533": {
 "sigla": "PL 3858/2026",
@@ -13104,7 +13123,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640517": {
 "sigla": "PL 3842/2026",
@@ -13138,7 +13157,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640475": {
 "sigla": "PL 3802/2026",
@@ -13155,7 +13174,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2640474": {
 "sigla": "PL 3801/2026",
@@ -13172,15 +13191,15 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2638427": {
 "sigla": "PL 3601/2026",
 "ementa": "Estabelece o Programa de Proteção às Mulheres Vítimas e Ameaçadas pela Violência Doméstica e Familiar .",
 "apresentacao": "2026-07-08",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2026-11-13",
-"orgao": "MESA",
+"data_situacao": "2026-11-30",
+"orgao": "CSPCCO",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -13189,7 +13208,7 @@
 "principal": [
 220582
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2627198": {
 "sigla": "PL 670/2023",
@@ -13202,7 +13221,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2624822": {
 "sigla": "PL 2396/2026",
@@ -13219,7 +13238,7 @@
 "principal": [
 220696
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2614597": {
 "sigla": "PL 1692/2026",
@@ -13236,7 +13255,7 @@
 "principal": [
 204539
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2607665": {
 "sigla": "PL 1060/2026",
@@ -13254,7 +13273,7 @@
 "principal": [
 220673
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2607193": {
 "sigla": "PL 970/2026",
@@ -13273,13 +13292,13 @@
 "principal": [
 234788
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2606798": {
 "sigla": "PL 924/2026",
 "ementa": "Institui o Programa de Parentalidade Consciente, estabelece a obrigatoriedade de cursos de convivência parental em processos de divórcio e dissolução de união estável com filhos menores ou incapazes, e dá outras providências.",
 "apresentacao": "2026-03-04",
-"situacao": "Pronta para Pauta",
+"situacao": "Aguardando Deliberação",
 "data_situacao": "2026-06-03",
 "orgao": "CPASF",
 "lei": false,
@@ -13290,7 +13309,7 @@
 "principal": [
 178989
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2603138": {
 "sigla": "PL 574/2026",
@@ -13307,7 +13326,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2602388": {
 "sigla": "PL 469/2026",
@@ -13324,7 +13343,7 @@
 "principal": [
 204482
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2600665": {
 "sigla": "PL 232/2026",
@@ -13341,7 +13360,7 @@
 "principal": [
 220533
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2599812": {
 "sigla": "PL 7203/2025",
@@ -13358,7 +13377,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2599811": {
 "sigla": "PL 7202/2025",
@@ -13369,9 +13388,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-06"
 },
 "2599642": {
 "sigla": "PL 7038/2025",
@@ -13388,13 +13411,13 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2599488": {
 "sigla": "PL 6885/2025",
 "ementa": "Dispõe sobre a obrigatoriedade de divulgação e compartilhamento dos canais oficiais de denúncia de crimes de violência doméstica e familiar em todos os sítios eletrônicos administrados pelo Poder Público.",
 "apresentacao": "2025-12-22",
-"situacao": "Pronta para Pauta",
+"situacao": "Aguardando Deliberação",
 "data_situacao": "2026-05-12",
 "orgao": "CPASF",
 "lei": false,
@@ -13405,7 +13428,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2596665": {
 "sigla": "PL 6416/2025",
@@ -13423,7 +13446,7 @@
 "principal": [
 204407
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2596465": {
 "sigla": "PL 6402/2025",
@@ -13440,7 +13463,7 @@
 "principal": [
 160599
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2591822": {
 "sigla": "PL 6126/2025",
@@ -13457,7 +13480,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2586545": {
 "sigla": "PL 5899/2025",
@@ -13474,7 +13497,7 @@
 "principal": [
 178946
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2582052": {
 "sigla": "PL 5695/2025",
@@ -13491,7 +13514,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2581638": {
 "sigla": "PL 5667/2025",
@@ -13508,7 +13531,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2574133": {
 "sigla": "PL 5329/2025",
@@ -13525,7 +13548,7 @@
 "principal": [
 204472
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2570215": {
 "sigla": "PL 5055/2025",
@@ -13542,7 +13565,7 @@
 "principal": [
 218086
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2562604": {
 "sigla": "PL 4684/2025",
@@ -13559,7 +13582,7 @@
 "principal": [
 204407
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2560965": {
 "sigla": "PL 4576/2025",
@@ -13576,7 +13599,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2557407": {
 "sigla": "PL 4457/2025",
@@ -13593,7 +13616,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2553556": {
 "sigla": "PL 4248/2025",
@@ -13610,7 +13633,7 @@
 "principal": [
 214694
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2545295": {
 "sigla": "PL 3990/2025",
@@ -13627,7 +13650,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2543173": {
 "sigla": "PL 3964/2025",
@@ -13644,7 +13667,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2539156": {
 "sigla": "PL 3658/2025",
@@ -13661,7 +13684,7 @@
 "principal": [
 204450
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2539065": {
 "sigla": "PL 3656/2025",
@@ -13679,7 +13702,7 @@
 "principal": [
 220552
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2538938": {
 "sigla": "PL 3634/2025",
@@ -13696,7 +13719,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2528002": {
 "sigla": "PL 3038/2025",
@@ -13713,7 +13736,7 @@
 "principal": [
 204488
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2526991": {
 "sigla": "PL 2977/2025",
@@ -13730,7 +13753,7 @@
 "principal": [
 107970
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2525013": {
 "sigla": "PL 2834/2025",
@@ -13768,7 +13791,7 @@
 "principal": [
 74398
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2519726": {
 "sigla": "PL 2666/2025",
@@ -13779,9 +13802,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+204404
+],
+"principal": [
+204404
+],
+"lido_em": "2026-12-06"
 },
 "2518122": {
 "sigla": "PL 2624/2025",
@@ -13798,7 +13825,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2509454": {
 "sigla": "PL 2334/2025",
@@ -13815,7 +13842,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2508499": {
 "sigla": "PL 2284/2025",
@@ -13832,7 +13859,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2504642": {
 "sigla": "PL 2126/2025",
@@ -13849,7 +13876,7 @@
 "principal": [
 224117
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2503094": {
 "sigla": "PL 2004/2025",
@@ -13866,7 +13893,7 @@
 "principal": [
 178871
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2497758": {
 "sigla": "PL 1689/2025",
@@ -13883,7 +13910,7 @@
 "principal": [
 178972
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2495726": {
 "sigla": "PL 2083/2022",
@@ -13913,7 +13940,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2488216": {
 "sigla": "PL 1158/2025",
@@ -13933,7 +13960,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2486223": {
 "sigla": "PL 829/2025",
@@ -13950,7 +13977,7 @@
 "principal": [
 109429
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2486168": {
 "sigla": "PL 814/2025",
@@ -13967,7 +13994,7 @@
 "principal": [
 220530
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485501": {
 "sigla": "PL 692/2025",
@@ -13984,7 +14011,7 @@
 "principal": [
 204372
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485321": {
 "sigla": "PL 669/2025",
@@ -14001,7 +14028,7 @@
 "principal": [
 204560
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485256": {
 "sigla": "PL 651/2025",
@@ -14018,7 +14045,7 @@
 "principal": [
 220589
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2485099": {
 "sigla": "PL 611/2025",
@@ -14035,7 +14062,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2482887": {
 "sigla": "PL 264/2025",
@@ -14053,7 +14080,7 @@
 "principal": [
 220609
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2482671": {
 "sigla": "PL 211/2025",
@@ -14070,7 +14097,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2482633": {
 "sigla": "PL 185/2025",
@@ -14081,13 +14108,9 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [
-74856
-],
-"principal": [
-74856
-],
-"lido_em": "2026-11-28"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-06"
 },
 "2482500": {
 "sigla": "PL 140/2025",
@@ -14104,7 +14127,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2482215": {
 "sigla": "PL 42/2025",
@@ -14121,7 +14144,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2481247": {
 "sigla": "PL 4983/2024",
@@ -14138,7 +14161,7 @@
 "principal": [
 204464
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2481175": {
 "sigla": "PL 4980/2024",
@@ -14172,7 +14195,7 @@
 "principal": [
 226179
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2480904": {
 "sigla": "PL 4944/2024",
@@ -14189,7 +14212,7 @@
 "principal": [
 204412
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2480591": {
 "sigla": "PL 4928/2024",
@@ -14206,7 +14229,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2477341": {
 "sigla": "PL 3595/2019",
@@ -14219,7 +14242,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2467169": {
 "sigla": "PL 4264/2024",
@@ -14236,7 +14259,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2462055": {
 "sigla": "PL 3893/2024",
@@ -14253,7 +14276,7 @@
 "principal": [
 178989
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2455965": {
 "sigla": "PL 3379/2024",
@@ -14271,7 +14294,7 @@
 "principal": [
 220648
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2454674": {
 "sigla": "PL 3285/2024",
@@ -14288,7 +14311,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2454232": {
 "sigla": "PL 3244/2024",
@@ -14305,7 +14328,7 @@
 "principal": [
 220539
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2451936": {
 "sigla": "PL 3110/2024",
@@ -14322,7 +14345,7 @@
 "principal": [
 220667
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2449741": {
 "sigla": "PL 2942/2024",
@@ -14357,7 +14380,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2443766": {
 "sigla": "PL 2615/2024",
@@ -14374,7 +14397,7 @@
 "principal": [
 160512
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2442876": {
 "sigla": "PL 2538/2024",
@@ -14385,9 +14408,13 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220619
+],
+"principal": [
+220619
+],
+"lido_em": "2026-12-06"
 },
 "2440657": {
 "sigla": "PL 2378/2024",
@@ -14404,7 +14431,7 @@
 "principal": [
 220582
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2439782": {
 "sigla": "PL 3324/2023",
@@ -14417,7 +14444,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2438817": {
 "sigla": "PL 2238/2024",
@@ -14434,7 +14461,7 @@
 "principal": [
 226708
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2437739": {
 "sigla": "PL 2166/2024",
@@ -14451,7 +14478,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2423168": {
 "sigla": "PL 945/2024",
@@ -14468,7 +14495,7 @@
 "principal": [
 220642
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2421893": {
 "sigla": "PL 851/2024",
@@ -14485,7 +14512,7 @@
 "principal": [
 182146
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2420230": {
 "sigla": "PL 697/2024",
@@ -14502,14 +14529,14 @@
 "principal": [
 220606
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2419931": {
 "sigla": "PL 658/2024",
 "ementa": "Dispõe sobre a prioridade de mulheres vítimas de violência sexual, doméstica e familiar no processo seletivo do Sistema Nacional de Emprego – SINE, em todo o território nacional.",
 "apresentacao": "2024-03-08",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2025-09-25",
+"data_situacao": "2026-12-02",
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
@@ -14519,7 +14546,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2419847": {
 "sigla": "PL 640/2024",
@@ -14536,7 +14563,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2419509": {
 "sigla": "PL 590/2024",
@@ -14553,7 +14580,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2419064": {
 "sigla": "PL 523/2024",
@@ -14570,7 +14597,7 @@
 "principal": [
 220700
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418796": {
 "sigla": "PL 478/2024",
@@ -14587,7 +14614,7 @@
 "principal": [
 220713
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418723": {
 "sigla": "PL 450/2024",
@@ -14604,14 +14631,14 @@
 "principal": [
 178843
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418339": {
 "sigla": "PL 361/2024",
 "ementa": "Dispõe sobre o aumento de pena para os casos de exposição sexual de que saiba ou que deve saber estar contaminado, em eventos festivos, carnavalescos, ou assemelhado.",
 "apresentacao": "2024-02-21",
 "situacao": "Pronta para Pauta",
-"data_situacao": "2026-11-25",
+"data_situacao": "2026-12-02",
 "orgao": "CMULHER",
 "lei": false,
 "tema": "mulheres",
@@ -14621,7 +14648,7 @@
 "principal": [
 220656
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2418088": {
 "sigla": "PL 319/2024",
@@ -14638,7 +14665,7 @@
 "principal": [
 220648
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2417870": {
 "sigla": "PL 248/2024",
@@ -14655,7 +14682,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2416884": {
 "sigla": "PL 28/2024",
@@ -14672,7 +14699,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2415322": {
 "sigla": "PL 6112/2023",
@@ -14689,7 +14716,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2410467": {
 "sigla": "PL 5906/2023",
@@ -14706,7 +14733,7 @@
 "principal": [
 160548
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2409754": {
 "sigla": "PL 5878/2023",
@@ -14723,7 +14750,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406636": {
 "sigla": "PL 5698/2023",
@@ -14740,7 +14767,7 @@
 "principal": [
 156190
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406273": {
 "sigla": "PL 5674/2023",
@@ -14757,7 +14784,7 @@
 "principal": [
 220668
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2406131": {
 "sigla": "PL 5663/2023",
@@ -14774,20 +14801,24 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2404628": {
 "sigla": "PL 5573/2023",
 "ementa": "DISPÕE SOBRE A RESERVA DE VAGAS DE EMPREGOS ÀS MULHERES VÍTIMAS DE VIOLÊNCIA DOMÉSTICA E FAMILIAR NAS EMPRESAS PRESTADORAS DE SERVIÇOS, EM ORGÃOS PÚBLCOS E DÁ OUTRAS PROVIDÊNCIAS.",
 "apresentacao": "2023-11-20",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2025-09-25",
+"data_situacao": "2026-12-02",
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220565
+],
+"principal": [
+220565
+],
+"lido_em": "2026-12-06"
 },
 "2403758": {
 "sigla": "PL 5498/2023",
@@ -14804,7 +14835,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2401319": {
 "sigla": "PL 5360/2023",
@@ -14832,13 +14863,9 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "mulheres",
-"autores": [
-204572
-],
-"principal": [
-204572
-],
-"lido_em": "2026-11-28"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-06"
 },
 "2398550": {
 "sigla": "PL 5125/2023",
@@ -14855,7 +14882,7 @@
 "principal": [
 160512
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2395810": {
 "sigla": "PL 4986/2023",
@@ -14872,7 +14899,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2394488": {
 "sigla": "PL 4885/2023",
@@ -14889,7 +14916,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2389143": {
 "sigla": "PL 4578/2023",
@@ -14906,7 +14933,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2389142": {
 "sigla": "PL 4577/2023",
@@ -14923,7 +14950,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2388273": {
 "sigla": "PL 4520/2023",
@@ -14940,7 +14967,7 @@
 "principal": [
 220707
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2387996": {
 "sigla": "PL 4486/2023",
@@ -14957,7 +14984,7 @@
 "principal": [
 225727
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2387029": {
 "sigla": "PL 4424/2023",
@@ -14974,7 +15001,7 @@
 "principal": [
 89536
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2385873": {
 "sigla": "PL 4315/2023",
@@ -14992,7 +15019,7 @@
 "principal": [
 204394
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2382635": {
 "sigla": "PL 4125/2023",
@@ -15009,7 +15036,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2379395": {
 "sigla": "PL 3921/2023",
@@ -15022,7 +15049,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2377351": {
 "sigla": "PL 3858/2023",
@@ -15040,7 +15067,7 @@
 "principal": [
 220625
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2374899": {
 "sigla": "PL 3664/2023",
@@ -15057,7 +15084,7 @@
 "principal": [
 178931
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2372355": {
 "sigla": "PL 3363/2023",
@@ -15074,7 +15101,7 @@
 "principal": [
 220629
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2371586": {
 "sigla": "PL 3271/2023",
@@ -15091,7 +15118,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2370928": {
 "sigla": "PL 3201/2023",
@@ -15108,7 +15135,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2370913": {
 "sigla": "PL 3200/2023",
@@ -15125,7 +15152,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2369464": {
 "sigla": "PL 3094/2023",
@@ -15136,13 +15163,9 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [
-220695
-],
-"principal": [
-220695
-],
-"lido_em": "2026-11-28"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-06"
 },
 "2365150": {
 "sigla": "PL 2791/2023",
@@ -15159,7 +15182,7 @@
 "principal": [
 204570
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2361906": {
 "sigla": "PL 2521/2023",
@@ -15170,20 +15193,16 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
-"autores": [
-220713
-],
-"principal": [
-220713
-],
-"lido_em": "2026-11-28"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-06"
 },
 "2361020": {
 "sigla": "PL 2426/2023",
 "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal) e a Lei n. 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente – ECA) para obrigar o Conselho Tutelar e a autoridade policial a informar ao juiz competente indícios de violência doméstica ou familiar cometida contra criança ou adolescente (“Lei Sophia de Jesus”).",
 "apresentacao": "2023-05-09",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2024-03-19",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-02",
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
@@ -15193,7 +15212,7 @@
 "principal": [
 160512
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2360630": {
 "sigla": "PL 2396/2023",
@@ -15210,7 +15229,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2358686": {
 "sigla": "PL 2195/2023",
@@ -15238,9 +15257,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+178829
+],
+"principal": [
+178829
+],
+"lido_em": "2026-12-06"
 },
 "2357474": {
 "sigla": "PL 2024/2023",
@@ -15257,7 +15280,7 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2356142": {
 "sigla": "PL 1865/2023",
@@ -15274,7 +15297,7 @@
 "principal": [
 74585
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2355913": {
 "sigla": "PL 1839/2023",
@@ -15285,9 +15308,13 @@
 "orgao": "CE",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-11-28"
+"autores": [
+220569
+],
+"principal": [
+220569
+],
+"lido_em": "2026-12-06"
 },
 "2355599": {
 "sigla": "PL 2491/2019",
@@ -15317,7 +15344,7 @@
 "principal": [
 220556
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2355080": {
 "sigla": "PL 1653/2023",
@@ -15334,7 +15361,7 @@
 "principal": [
 220648
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2354243": {
 "sigla": "PL 1526/2023",
@@ -15351,7 +15378,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2354091": {
 "sigla": "PL 1500/2023",
@@ -15368,7 +15395,7 @@
 "principal": [
 220652
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2352443": {
 "sigla": "PL 1319/2023",
@@ -15385,7 +15412,7 @@
 "principal": [
 220566
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2352369": {
 "sigla": "PL 1304/2023",
@@ -15402,7 +15429,7 @@
 "principal": [
 178997
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2352339": {
 "sigla": "PL 1298/2023",
@@ -15419,7 +15446,7 @@
 "principal": [
 74262
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2351674": {
 "sigla": "PL 1196/2023",
@@ -15436,14 +15463,14 @@
 "principal": [
 220644
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2351503": {
 "sigla": "PL 1176/2023",
 "ementa": "Estabelece programa de incentivo à contratação de mulheres vítimas de violência doméstica",
 "apresentacao": "2023-03-15",
 "situacao": "Tramitando em Conjunto",
-"data_situacao": "2025-09-25",
+"data_situacao": "2026-12-02",
 "orgao": "CCJC",
 "lei": false,
 "tema": "mulheres",
@@ -15453,7 +15480,7 @@
 "principal": [
 220609
 ],
-"lido_em": "2026-11-28"
+"lido_em": "2026-12-06"
 },
 "2350875": {
 "sigla": "PL 1037/2023",
@@ -38070,8 +38097,10 @@
 "naturalidade": "Colatina - ES",
 "escolaridade": "Superior",
 "email": "dep.paulofolletto@camara.leg.br",
-"profissoes": [],
-"lido_em": "2026-11-05"
+"profissoes": [
+"Médico"
+],
+"lido_em": "2026-12-06"
 },
 "220662": {
 "nome": "Lucas Ramos",
@@ -38088,7 +38117,7 @@
 "profissoes": [
 "Administrador"
 ],
-"lido_em": "2026-11-05"
+"lido_em": "2026-12-06"
 }
 }
 }
