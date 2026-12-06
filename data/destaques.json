@@ -46,6 +46,29 @@
   ]
  },
  {
+  "id": "a2eded0ab1",
+  "grupo": "2eded0ab1b8b",
+  "e": "P",
+  "img": "r-norte",
+  "iso": "2026-12-05T23:47:50+00:00",
+  "date": "5 dez 2026",
+  "h": "Prefeito quer Secretaria Municipal da Mulher para reduzir feminicídio",
+  "t": "Notícia publicada por ac24horas em 5 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/05/prefeito-quer-secretaria-municipal-da-mulher-para-reduzir-indices-de-feminicidio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T08:52:12.610465+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
   "id": "ac1b0510a3",
   "grupo": "c1b0510a3bb8",
   "e": "N",
@@ -140,6 +163,30 @@
   ]
  },
  {
+  "id": "af2b9f5c51",
+  "grupo": "f2b9f5c513f9",
+  "e": "N",
+  "img": "delegacia-geral",
+  "iso": "2026-12-04T23:02:00+00:00",
+  "date": "4 dez 2026",
+  "h": "PEC proíbe agressores de mulheres de assumirem cargos públicos",
+  "t": "Notícia publicada por Diário do Grande ABC em 4 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/politica/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos/"
+   ],
+   [
+    "Diário do Grande ABC",
+    "https://www.dgabc.com.br/Noticia/4372540/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T08:52:12.610465+00:00"
+ },
+ {
   "id": "ab611ea799",
   "grupo": "b611ea79953f",
   "e": "E",
@@ -161,6 +208,30 @@
   "uf": [
    "PI"
   ]
+ },
+ {
+  "id": "a4712888bb",
+  "grupo": "4712888bbeb9",
+  "e": "N",
+  "img": "deam-viatura-df",
+  "iso": "2026-12-04T19:13:21+00:00",
+  "date": "4 dez 2026",
+  "h": "Fisiculturista desaparecido é achado morto e sem roupas em floresta na Tailândia após falar com a mãe sobre 'ameaças'",
+  "t": "Notícia publicada por Extra em 4 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TNH1",
+    "https://www.tnh1.com.br/noticia/nid/fisiculturista-desaparecido-e-achado-morto-e-sem-roupas-em-floresta-apos-falar-com-a-mae-sobre-ameacas/"
+   ],
+   [
+    "Extra",
+    "https://extra.globo.com/blogs/page-not-found/post/2026/12/fisiculturista-desaparecido-e-achado-morto-e-sem-roupas-em-floresta-na-tailandia-apos-falar-com-a-mae-sobre-ameacas.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T08:52:12.610465+00:00"
  },
  {
   "id": "a4ef384217",
@@ -8678,28 +8749,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-23T01:31:23.129024+00:00"
- },
- {
-  "id": "a37593bb44",
-  "grupo": "37593bb44ae6",
-  "e": "P",
-  "img": "congresso",
-  "iso": "2026-10-22T04:43:45.936221+00:00",
-  "date": "22 out 2026",
-  "h": "Governo da Bahia reforça a importância dos homens no combate à violência contra a mulher",
-  "t": "Notícia publicada por Secom Bahia em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secom Bahia",
-    "http://www.ba.gov.br/comunicacao/noticias/2026-10/384879/governo-da-bahia-reforca-importancia-dos-homens-no-combate-violencia-contra"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T04:43:46.343469+00:00",
-  "uf": [
-   "BA"
-  ]
  }
 ]
