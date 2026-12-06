@@ -1,5 +1,72 @@
 [
  {
+  "id": "a742f5ce07",
+  "grupo": "742f5ce077a0",
+  "e": "A",
+  "img": "cmb-brinquedoteca",
+  "iso": "2026-12-06T18:16:42+00:00",
+  "date": "6 dez 2026",
+  "h": "Motociclista avança sinal vermelho e bate em entregador e estudante em cruzamento de Boa Vista",
+  "t": "Notícia publicada por g1 em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/06/motociclista-avanca-sinal-vermelho-e-bate-em-entregador-e-estudante-em-cruzamento-de-boa-vista.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T18:44:28.737145+00:00",
+  "uf": [
+   "RR"
+  ]
+ },
+ {
+  "id": "af45b9b26d",
+  "grupo": "f45b9b26d166",
+  "e": "S",
+  "img": "f-escola-estadual",
+  "iso": "2026-12-06T12:09:34+00:00",
+  "date": "6 dez 2026",
+  "h": "Gkay chora e relata críticas de machismo e xenofobia após festa de aniversário",
+  "t": "Notícia publicada por O Sul em 6 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Cidade Verde (PI)",
+    "https://cidadeverde.com/entretenimento/467585/gkay-chora-e-atribui-criticas-a-festa-de-aniversario-a-machismo-e-xenofobia"
+   ],
+   [
+    "O Sul",
+    "https://www.osul.com.br/gkay-chora-e-acusa-criticas-de-machismo-e-xenofobia-apos-festa-de-aniversario/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T18:44:28.737145+00:00"
+ },
+ {
+  "id": "a62b6b56b4",
+  "grupo": "62b6b56b4f9f",
+  "e": "L",
+  "img": "forum-fachada-letreiro",
+  "iso": "2026-12-06T12:00:00+00:00",
+  "date": "6 dez 2026",
+  "h": "Tribunal do Júri de Ibirapuã condena réu a 24 anos e 9 meses de prisão por feminicídio",
+  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TJBA – Tribunal de Justiça do Bahia",
+    "https://www.tjba.jus.br/portal/tribunal-do-juri-de-ibirapua-condena-reu-a-24-anos-e-9-meses-de-prisao-por-feminicidio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-06T18:44:28.737145+00:00"
+ },
+ {
   "id": "aead10934f",
   "grupo": "ead10934f531",
   "e": "P",
@@ -8636,118 +8703,5 @@
   "uf": [
    "AC"
   ]
- },
- {
-  "id": "a9b961653a",
-  "grupo": "9b961653a151",
-  "e": "I",
-  "img": "r-norte",
-  "iso": "2026-10-22T16:38:40+00:00",
-  "date": "22 out 2026",
-  "h": "Cartilha da Ouvidoria da Mulher orienta acolhimento e atendimento humanizado em Rondônia",
-  "t": "Notícia publicada por Governo de RO – Notícias em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo de RO – Notícias",
-    "https://rondonia.ro.gov.br/cartilha-da-ouvidoria-da-mulher-orienta-acolhimento-e-atendimento-humanizado-em-rondonia/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T22:22:36.165971+00:00",
-  "uf": [
-   "RO"
-  ]
- },
- {
-  "id": "ac4f9b219c",
-  "grupo": "c4f9b219c76a",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-10-22T15:17:12.238076+00:00",
-  "date": "22 out 2026",
-  "h": "Prevenção e proteção marcam ações da Operação Mulher Segura em Salinas da Margarida",
-  "t": "Notícia publicada por Secom Bahia em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secom Bahia",
-    "http://www.ba.gov.br/comunicacao/noticias/2026-10/384880/prevencao-e-protecao-marcam-acoes-da-operacao-mulher-segura-em-salinas-da"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T15:17:12.695509+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "ae535029de",
-  "grupo": "e535029dee25",
-  "e": "A",
-  "img": "creche-sala-atividades",
-  "iso": "2026-10-22T15:03:57+00:00",
-  "date": "22 out 2026",
-  "h": "Defensoria com a Meninada leva crianças acolhidas ao cinema para falar sobre direitos",
-  "t": "Notícia publicada por Defensoria Pública – Espírito Santo em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Defensoria Pública – Espírito Santo",
-    "https://www.defensoria.es.def.br/defensoria-com-a-meninada-leva-criancas-acolhidas-ao-cinema-para-falar-sobre-direitos/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T15:17:12.695509+00:00"
- },
- {
-  "id": "acbefb0337",
-  "grupo": "cbefb0337f60",
-  "e": "I",
-  "img": "r-nordeste",
-  "iso": "2026-10-22T13:01:13+00:00",
-  "date": "22 out 2026",
-  "h": "Áudio: Rede de proteção a mulheres vítimas de violência doméstica pode ser ampliada",
-  "t": "Notícia publicada por Agência Senado em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/audios/2026/10/rede-de-protecao-a-mulheres-vitimas-de-violencia-domestica-pode-ser-ampliada"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T15:17:12.695509+00:00",
-  "uf": [
-   "AL"
-  ]
- },
- {
-  "id": "a11f0118a4",
-  "grupo": "11f0118a43e4",
-  "e": "A",
-  "img": "creche-refeitorio",
-  "iso": "2026-10-22T11:31:28+00:00",
-  "date": "22 out 2026",
-  "h": "Criança de 4 anos morre vítima de choque elétrico em Alhandra",
-  "t": "Notícia publicada por ClickPB em 22 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Portal Correio",
-    "https://portalcorreio.com.br/crianca-de-4-anos-morre-apos-ser-vitima-de-choque-eletrico-em-alhandra-na-grande-joao-pessoa/"
-   ],
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/policial/crianca-morre-choque-alhandra.html"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T01:31:23.129024+00:00"
  }
 ]
