@@ -1,5 +1,68 @@
 [
  {
+  "id": "a5b65fb253",
+  "grupo": "5b65fb25342b",
+  "e": "A",
+  "img": "dados-rede",
+  "iso": "2026-12-07T23:50:46.365235+00:00",
+  "date": "7 dez 2026",
+  "h": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
+  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 7 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "STJ – Superior Tribunal de Justiça",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T23:50:48.531066+00:00"
+ },
+ {
+  "id": "a02b9168f2",
+  "grupo": "02b9168f2250",
+  "e": "S",
+  "img": "biblioteca-mario-andrade",
+  "iso": "2026-12-07T21:42:07+00:00",
+  "date": "7 dez 2026",
+  "h": "Senado lança filme em realidade virtual sobre violência doméstica contra mulheres",
+  "t": "Notícia publicada por Agência Senado em 7 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-lanca-filme-em-realidade-virtual-sobre-violencia-domestica-contra-mulheres"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T23:50:48.531066+00:00"
+ },
+ {
+  "id": "ad2fef1baf",
+  "grupo": "d2fef1baf1ab",
+  "e": "P",
+  "img": "r-sul",
+  "iso": "2026-12-07T20:38:01+00:00",
+  "date": "7 dez 2026",
+  "h": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
+  "t": "Notícia publicada por Agência Senado em 7 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/07/violencia-contra-mulheres-e-cotas-foram-destaques-de-debate-sobre-direitos-humanos"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T23:50:48.531066+00:00",
+  "uf": [
+   "RS"
+  ]
+ },
+ {
   "id": "afe6c1f772",
   "grupo": "fe6c1f772735",
   "e": "N",
@@ -8501,188 +8564,5 @@
   "uf": [
    "RJ"
   ]
- },
- {
-  "id": "a48938c595",
-  "grupo": "48938c595738",
-  "e": "L",
-  "img": "r-co",
-  "iso": "2026-10-23T22:52:04+00:00",
-  "date": "23 out 2026",
-  "h": "TV Centro América ganha prêmio nacional por série sobre casos de feminicídio em MT",
-  "t": "Notícia publicada por g1 em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mt/mato-grosso/noticia/2026/10/23/tv-centro-america-ganha-premio-nacional-por-serie-sobre-casos-de-feminicidio-em-mt.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T00:42:03.491319+00:00",
-  "uf": [
-   "DF"
-  ]
- },
- {
-  "id": "a756d70dcb",
-  "grupo": "756d70dcb68f",
-  "e": "L",
-  "img": "f-stj-sede",
-  "iso": "2026-10-23T21:31:53+00:00",
-  "date": "23 out 2026",
-  "h": "Médico preso por feminicídio é denunciado por planejar atentado contra promotora de Justiça em MT",
-  "t": "Notícia publicada por g1 em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mt/mato-grosso/noticia/2026/10/23/medico-preso-por-feminicidio-e-denunciado-por-planejar-atentado-contra-promotora-de-justica-em-mt.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T06:08:19.937803+00:00",
-  "uf": [
-   "MT"
-  ]
- },
- {
-  "id": "a2e75b416f",
-  "grupo": "2e75b416f4d0",
-  "e": "L",
-  "img": "mpmg-sede",
-  "iso": "2026-10-23T17:20:05+00:00",
-  "date": "23 out 2026",
-  "h": "MP do Ceará orienta moradores de Martinópole sobre manejo adequado de equinos para evitar maus-tratos e proteger animais",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/mp-do-ceara-orienta-moradores-de-martinopole-sobre-manejo-adequado-de-equinos-para-evitar-maus-tratos-e-proteger-animais/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T00:42:03.491319+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "ac78cd655d",
-  "grupo": "c78cd655d223",
-  "e": "G",
-  "img": "paisagem-aldeia-arvore",
-  "iso": "2026-10-23T17:07:11+00:00",
-  "date": "23 out 2026",
-  "h": "‘Conectadas e Protegidas’: Geledés lançará guia de proteção digital para mulheres negras",
-  "t": "Notícia publicada por Geledés – Instituto da Mulher Negra em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Geledés – Instituto da Mulher Negra",
-    "https://www.geledes.org.br/conectadas-e-protegidas-geledes-lancara-guia-de-protecao-digital-para-mulheres-negras/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T00:42:03.491319+00:00"
- },
- {
-  "id": "a05a8e44f6",
-  "grupo": "05a8e44f632f",
-  "e": "A",
-  "img": "r-norte",
-  "iso": "2026-10-23T14:37:35+00:00",
-  "date": "23 out 2026",
-  "h": "Pai de menina de 2 anos morta após ser esquecida em carro ficou em estado de choque, diz PM",
-  "t": "Notícia publicada por g1 em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/rr/roraima/noticia/2026/10/23/pai-de-menina-de-2-anos-morta-apos-ser-esquecida-em-carro-ficou-em-estado-de-choque-diz-pm.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T15:04:31.570337+00:00",
-  "uf": [
-   "RR"
-  ]
- },
- {
-  "id": "a76149c8f4",
-  "grupo": "76149c8f4292",
-  "e": "E",
-  "img": "r-nordeste",
-  "iso": "2026-10-23T14:05:00+00:00",
-  "date": "23 out 2026",
-  "h": "MPT-SE capacita Rede de Atendimento às Vítimas do Trabalho Escravo e Tráfico de Pessoas no sertão sergipano",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/mpt-se-capacita-rede-de-atendimento-as-vitimas-do-trabalho-escravo-e-trafico-de-pessoas-no-sertao-sergipano"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T15:04:31.570337+00:00",
-  "uf": [
-   "SE"
-  ]
- },
- {
-  "id": "a351258a4d",
-  "grupo": "351258a4d021",
-  "e": "P",
-  "img": "f-ministerios-fachadas",
-  "iso": "2026-10-23T13:53:32+00:00",
-  "date": "23 out 2026",
-  "h": "Pai de Meghan Markle é investigado por imagens de abuso sexual infantil",
-  "t": "Notícia publicada por CNN Brasil em 23 out 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mundo/noticia/2026/10/23/pai-de-meghan-markle-e-investigado-por-guardar-imagens-de-abuso-sexual-infantil.ghtml"
-   ],
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/celebridades/pai-meghan-markle-investigado-abuso.html"
-   ],
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/internacional/pai-de-meghan-markle-e-investigado-por-imagens-de-abuso-sexual-infantil/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T19:13:38.529305+00:00"
- },
- {
-  "id": "a2d06adc4c",
-  "grupo": "2d06adc4c79d",
-  "e": "P",
-  "img": "f-planalto-2020",
-  "iso": "2026-10-23T12:36:00+00:00",
-  "date": "23 out 2026",
-  "h": "Famílias relatam dificuldades nas investigações sobre crianças desaparecidas",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1313398-familias-relatam-dificuldades-nas-investigacoes-sobre-criancas-desaparecidas"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T19:13:38.529305+00:00"
  }
 ]

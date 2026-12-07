@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-07T09:51:50.973785+00:00",
+"gerado_em": "2026-12-07T23:52:32.361623+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30261,6 +30261,58 @@
 179000
 ],
 "lido_em": "2026-12-03"
+},
+"2662330": {
+"sigla": "PLP 334/2026",
+"ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
+"apresentacao": "2026-12-04",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"data_situacao": "2026-12-04",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+204407,
+204535
+],
+"principal": [
+204535
+],
+"lido_em": "2026-12-07"
+},
+"2662086": {
+"sigla": "PL 6095/2026",
+"ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer aumento de pena na lesão corporal cometida no âmbito de violência doméstica ou por razões da condição do sexo feminino e no homicídio doloso, quando praticados na presença física ou virtual de descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da vítima, ou de pessoa menor de 14 (quatorze) anos, e para uniformizar, no mesmo sentido, causa de aumento de pena aplicável ao crime de feminicídio.",
+"apresentacao": "2026-12-03",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"data_situacao": "2026-12-03",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+220569
+],
+"principal": [
+220569
+],
+"lido_em": "2026-12-07"
+},
+"2661871": {
+"sigla": "PL 6089/2026",
+"ementa": "Institui o Dia Nacional de Proteção das Mulheres contra a Violência Praticada em Nome da Sharia.",
+"apresentacao": "2026-12-03",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"data_situacao": "2026-12-03",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+226075
+],
+"principal": [
+226075
+],
+"lido_em": "2026-12-07"
 }
 },
 "deputados": {

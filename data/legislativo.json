@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T09:51:09.024557+00:00",
+ "gerado_em": "2026-12-07T23:51:53.183375+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -49,6 +49,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616611",
    "enquete": "https://www.camara.leg.br/enquetes/2616611",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3113971"
+  },
+  {
+   "id": 2600319,
+   "sigla": "PL 139/2026",
+   "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
+   "apresentacao": "2026-02-02",
+   "situacao": "Pronta para Pauta",
+   "orgao": "CCJC",
+   "data_situacao": "2026-12-04",
+   "andamento": "Parecer da Relatora, Dep. Maria do Rosário (PT-RS), pela constitucionalidade, juridicidade e técnica legislativa do PL 139/2026 e, no mérito, pela aprovação.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Pronto para votação na comissão",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600319",
+   "enquete": "https://www.camara.leg.br/enquetes/2600319",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077553"
   },
   {
    "id": 2534565,
@@ -131,22 +147,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2864379"
   },
   {
-   "id": 2459320,
-   "sigla": "PL 3724/2024",
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, de forma a vedar que crianças e adolescentes divulguem em plataforma online de compartilhamento de vídeos, ou outro meio audiovisual, produtos que lhe sejam proibidos o consumo",
-   "apresentacao": "2024-09-26",
-   "situacao": "Pronta para Pauta",
-   "orgao": "CCJC",
-   "data_situacao": "2026-12-02",
-   "andamento": "Parecer da Relatora, Dep. Sâmia Bomfim (PSOL-SP), pela constitucionalidade, juridicidade e técnica legislativa deste e do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459320",
-   "enquete": "https://www.camara.leg.br/enquetes/2459320",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479950"
-  },
-  {
    "id": 2319143,
    "sigla": "PL 807/2022",
    "ementa": "Estabelece medidas de prevenção e combate ao trabalho infantil em empresas de aplicativos de entregas ou transporte e dá outras providências.",
@@ -161,22 +161,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319143",
    "enquete": "https://www.camara.leg.br/enquetes/2319143",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2154928"
-  },
-  {
-   "id": 2576298,
-   "sigla": "PL 5424/2025",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), a fim de instituir o Prontuário Único Nacional de Violência Doméstica.",
-   "apresentacao": "2025-10-27",
-   "situacao": "Pronta para Pauta",
-   "orgao": "CFT",
-   "data_situacao": "2026-11-30",
-   "andamento": "Parecer da Relatora, Dep. Laura Carneiro (PSD-RJ), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576298",
-   "enquete": "https://www.camara.leg.br/enquetes/2576298",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3030005"
   },
   {
    "id": 2416460,
@@ -675,20 +659,148 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080382"
   },
   {
+   "id": 2184275,
+   "sigla": "PL 10877/2018",
+   "ementa": "Estabelece causa de aumento de pena para a prática de pedofilia encontrando-se a vítima dormindo.",
+   "apresentacao": "2018-10-16",
+   "situacao": "Pronta para Pauta",
+   "orgao": "CCJC",
+   "data_situacao": "2026-08-12",
+   "andamento": "Retirado de pauta, de ofício, a pedido da Relatora.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Pronto para votação na comissão",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2184275",
+   "enquete": "https://www.camara.leg.br/enquetes/2184275",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1686866"
+  },
+  {
    "id": 2651340,
    "sigla": "PL 5793/2026",
    "ementa": "Dispõe sobre os recursos cabíveis contra as decisões judiciais que concedem, indeferem ou reveem as medidas protetivas de urgência previstas na Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha).",
    "apresentacao": "2026-11-06",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-04",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026.",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CMULHER",
+   "data_situacao": "2026-12-07",
+   "andamento": "Recebimento pelo(a) CMULHER.",
    "regime": "Ordinário (Art. 151, III, RICD)",
    "etapa": "Em análise nas comissões",
    "tema": "mulheres",
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651340",
    "enquete": "https://www.camara.leg.br/enquetes/2651340",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3191322"
+  },
+  {
+   "id": 2647323,
+   "sigla": "PL 5534/2026",
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para prever a notificação de atos processuais ao cônjuge, companheiro, ascendente, descendente ou irmão da ofendida na impossibilidade de sua notificação pessoal.",
+   "apresentacao": "2026-10-07",
+   "situacao": "Tramitando em Conjunto",
+   "orgao": "CSPCCO",
+   "data_situacao": "2026-12-07",
+   "andamento": "Apensação desta proposição ao PL 1920/2026.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647323",
+   "enquete": "https://www.camara.leg.br/enquetes/2647323",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183055"
+  },
+  {
+   "id": 2625877,
+   "sigla": "PL 2471/2026",
+   "ementa": "Altera o art. 92 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar efeito da condenação, nos crimes praticados com violência contra a mulher, a suspensão da inscrição em conselho profissional.",
+   "apresentacao": "2026-05-19",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-07",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Defesa dos Direitos da Mulher Publicado em avulso e no DCD de 08/12/2026, Letra A.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625877",
+   "enquete": "https://www.camara.leg.br/enquetes/2625877",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132515"
+  },
+  {
+   "id": 2615027,
+   "sigla": "PL 1739/2026",
+   "ementa": "Altera o Código Penal para dispor sobre a inaplicabilidade da exclusão de punibilidade em crimes patrimoniais praticados em contexto de violência doméstica e familiar contra a mulher.",
+   "apresentacao": "2026-04-09",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-07",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Defesa dos Direitos da Mulher Publicado em avulso e no DCD de 08/12/2026, Letra A.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615027",
+   "enquete": "https://www.camara.leg.br/enquetes/2615027",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3111390"
+  },
+  {
+   "id": 2611305,
+   "sigla": "PL 1336/2026",
+   "ementa": "Dispõe sobre o enfrentamento do feminicídio como política pública de Estado e positiva, em lei, a existência, as competências, a composição, o funcionamento e a manutenção em caráter permanente do Comitê Interinstitucional de Gestão do Pacto Brasil entre os Três Poderes para Enfrentamento do Feminicídio, instituído pelo Decreto Federal nº 12.839, de 4 de fevereiro de 2026.",
+   "apresentacao": "2026-03-23",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-07",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Defesa dos Direitos da Mulher Publicado em avulso e no DCD de 08/12/2026, Letra A.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611305",
+   "enquete": "https://www.camara.leg.br/enquetes/2611305",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102840"
+  },
+  {
+   "id": 2602562,
+   "sigla": "PL 485/2026",
+   "ementa": "Altera a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a ampliação gradual da instalação e do funcionamento de Delegacias Especializadas de Atendimento à Mulher (Deam).",
+   "apresentacao": "2026-02-11",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-07",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Defesa dos Direitos da Mulher Publicado em avulso e no DCD de 08/12/2026, Letra B.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602562",
+   "enquete": "https://www.camara.leg.br/enquetes/2602562",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081849"
+  },
+  {
+   "id": 2576298,
+   "sigla": "PL 5424/2025",
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), a fim de instituir o Prontuário Único Nacional de Violência Doméstica.",
+   "apresentacao": "2025-10-27",
+   "situacao": "Aguardando Deliberação",
+   "orgao": "CFT",
+   "data_situacao": "2026-12-07",
+   "andamento": "Informativo Conof",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2576298",
+   "enquete": "https://www.camara.leg.br/enquetes/2576298",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3030005"
+  },
+  {
+   "id": 2491063,
+   "sigla": "PL 1318/2025",
+   "ementa": "Institui o Estatuto da Pessoa Intersexo (Lei Jacob Cristopher) e dá outras providências.",
+   "apresentacao": "2025-03-31",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CFT",
+   "data_situacao": "2026-12-07",
+   "andamento": "Recebimento pelo(a) CFT.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491063",
+   "enquete": "https://www.camara.leg.br/enquetes/2491063",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2875300"
   },
   {
    "id": 2651219,
@@ -705,86 +817,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651219",
    "enquete": "https://www.camara.leg.br/enquetes/2651219",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190646"
-  },
-  {
-   "id": 2651096,
-   "sigla": "PL 5774/2026",
-   "ementa": "Altera a Lei nº 15.409, de 20 de maio de 2026, para assegurar à mulher o direito de consultar o Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher (CNVM).",
-   "apresentacao": "2026-11-05",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CSPCCO",
-   "data_situacao": "2026-12-04",
-   "andamento": "Recebimento pelo(a) CSPCCO.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651096",
-   "enquete": "https://www.camara.leg.br/enquetes/2651096",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190350"
-  },
-  {
-   "id": 2647323,
-   "sigla": "PL 5534/2026",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para prever a notificação de atos processuais ao cônjuge, companheiro, ascendente, descendente ou irmão da ofendida na impossibilidade de sua notificação pessoal.",
-   "apresentacao": "2026-10-07",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-04",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647323",
-   "enquete": "https://www.camara.leg.br/enquetes/2647323",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183055"
-  },
-  {
-   "id": 2625877,
-   "sigla": "PL 2471/2026",
-   "ementa": "Altera o art. 92 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar efeito da condenação, nos crimes praticados com violência contra a mulher, a suspensão da inscrição em conselho profissional.",
-   "apresentacao": "2026-05-19",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-12-04",
-   "andamento": "Recebimento pelo(a) CCJC.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625877",
-   "enquete": "https://www.camara.leg.br/enquetes/2625877",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132515"
-  },
-  {
-   "id": 2615027,
-   "sigla": "PL 1739/2026",
-   "ementa": "Altera o Código Penal para dispor sobre a inaplicabilidade da exclusão de punibilidade em crimes patrimoniais praticados em contexto de violência doméstica e familiar contra a mulher.",
-   "apresentacao": "2026-04-09",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-12-04",
-   "andamento": "Recebimento pelo(a) CCJC.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615027",
-   "enquete": "https://www.camara.leg.br/enquetes/2615027",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3111390"
-  },
-  {
-   "id": 2611305,
-   "sigla": "PL 1336/2026",
-   "ementa": "Dispõe sobre o enfrentamento do feminicídio como política pública de Estado e positiva, em lei, a existência, as competências, a composição, o funcionamento e a manutenção em caráter permanente do Comitê Interinstitucional de Gestão do Pacto Brasil entre os Três Poderes para Enfrentamento do Feminicídio, instituído pelo Decreto Federal nº 12.839, de 4 de fevereiro de 2026.",
-   "apresentacao": "2026-03-23",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-12-04",
-   "andamento": "Recebimento pelo(a) CCJC.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611305",
-   "enquete": "https://www.camara.leg.br/enquetes/2611305",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102840"
   },
   {
    "id": 2577814,
@@ -883,36 +915,20 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188172"
   },
   {
-   "id": 2600319,
-   "sigla": "PL 139/2026",
-   "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
-   "apresentacao": "2026-02-02",
-   "situacao": "Aguardando Análise de Parecer",
-   "orgao": "CCJC",
+   "id": 2532029,
+   "sigla": "PL 3256/2025",
+   "ementa": "Dispõe sobre o fortalecimento das políticas públicas de proteção integral e universal de crianças e adolescentes em orfandade no Sistema de Garantia de Direitos da Criança e do Adolescente",
+   "apresentacao": "2025-07-04",
+   "situacao": "Aguardando Deliberação",
+   "orgao": "CFT",
    "data_situacao": "2026-12-04",
-   "andamento": "Apresentação do PRL n. 1 CCJC (Parecer do Relator), pela Deputada Maria do Rosário (PT/RS -Fdr PT-PCdoB-PV).",
+   "andamento": "Parecer da Relatora, Dep. Ana Pimentel (PT-MG), pela não implicação da matéria em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária do PL 3256/25 e das Emendas 1, 2 e 3 da Comissão de Previdência, Assistência Social, Infâ",
    "regime": "Ordinário (Art. 151, III, RICD)",
    "etapa": "Em análise nas comissões",
    "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600319",
-   "enquete": "https://www.camara.leg.br/enquetes/2600319",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077553"
-  },
-  {
-   "id": 2650686,
-   "sigla": "PL 5758/2026",
-   "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 – Código Eleitoral, para assegurar transferência temporária de seção eleitoral às mulheres vítimas de violência doméstica e familiar que estejam sob medida protetiva de urgência vigente.",
-   "apresentacao": "2026-11-04",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-03",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026.",
-   "regime": "Prioridade (Art. 151, II, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2650686",
-   "enquete": "https://www.camara.leg.br/enquetes/2650686",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3189467"
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532029",
+   "enquete": "https://www.camara.leg.br/enquetes/2532029",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949274"
   },
   {
    "id": 2649652,
@@ -929,22 +945,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649652",
    "enquete": "https://www.camara.leg.br/enquetes/2649652",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187867"
-  },
-  {
-   "id": 2649650,
-   "sigla": "PL 5709/2026",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para determinar a busca e apreensão de armas do agressor, inclusive as de fabricação artesanal, na concessão de medidas protetivas de urgência, dispor sobre a comunicação imediata da decisão aos órgãos de segurança pública e aumentar a pena do descumprimento de medida protetiva praticado com emprego de arma.",
-   "apresentacao": "2026-10-30",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CSPCCO",
-   "data_situacao": "2026-12-03",
-   "andamento": "Recebimento pelo(a) CSPCCO.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649650",
-   "enquete": "https://www.camara.leg.br/enquetes/2649650",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187865"
   },
   {
    "id": 2649524,
@@ -1027,6 +1027,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099438"
   },
   {
+   "id": 2648939,
+   "sigla": "PL 5663/2026",
+   "ementa": "Dispõe sobre medidas de proteção à mulher em situação de violência doméstica e familiar no âmbito das instituições financeiras e de pagamento, e altera a Lei nº 11.340, de 7 de agosto de 2006 - Lei Maria da Penha, para prever novas medidas protetivas de natureza patrimonial.",
+   "apresentacao": "2026-10-27",
+   "situacao": "Aguardando Encaminhamento",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-03",
+   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648939",
+   "enquete": "https://www.camara.leg.br/enquetes/2648939",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186209"
+  },
+  {
    "id": 2604747,
    "sigla": "PL 758/2026",
    "ementa": "Acrescenta o parágrafo único ao art. 447 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, a fim de especificar regra sobre composição do Conselho de Sentença.",
@@ -1041,6 +1057,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604747",
    "enquete": "https://www.camara.leg.br/enquetes/2604747",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088113"
+  },
+  {
+   "id": 2418344,
+   "sigla": "PL 364/2024",
+   "ementa": "Dispõe sobre o Protocolo Nacional de Investigação e Perícias nos Crimes de Feminicídio.",
+   "apresentacao": "2024-02-21",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-03",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Segurança Pública e Combate ao Crime Organizado  publicado em avulso e no DCD de 04/12/2026, Letra B.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418344",
+   "enquete": "https://www.camara.leg.br/enquetes/2418344",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2388349"
   },
   {
    "id": 2648942,
@@ -1153,22 +1185,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627971",
    "enquete": "https://www.camara.leg.br/enquetes/2627971",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137531"
-  },
-  {
-   "id": 2602562,
-   "sigla": "PL 485/2026",
-   "ementa": "Altera a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a ampliação gradual da instalação e do funcionamento de Delegacias Especializadas de Atendimento à Mulher (Deam).",
-   "apresentacao": "2026-02-11",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-12-02",
-   "andamento": "Aprovado o Parecer.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602562",
-   "enquete": "https://www.camara.leg.br/enquetes/2602562",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081849"
   },
   {
    "id": 2640685,
@@ -1425,22 +1441,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646865",
    "enquete": "https://www.camara.leg.br/enquetes/2646865",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181424"
-  },
-  {
-   "id": 2646258,
-   "sigla": "PL 5323/2026",
-   "ementa": "Altera o artigo 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas aplicáveis às lesões corporais praticadas no âmbito de violência doméstica e familiar contra a mulher e estabelecer causas específicas de aumento de pena em circunstâncias de maior gravidade e risco de escalada da violência.",
-   "apresentacao": "2026-09-09",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CCP",
-   "data_situacao": "2026-11-30",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 01/12/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646258",
-   "enquete": "https://www.camara.leg.br/enquetes/2646258",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179234"
   },
   {
    "id": 2644652,
@@ -1715,22 +1715,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169928"
   },
   {
-   "id": 2642052,
-   "sigla": "PL 4900/2026",
-   "ementa": "Dispõe sobre normas de prevenção, proteção e responsabilização em casos de violência contra a mulher em ambiente digital.",
-   "apresentacao": "2026-08-05",
-   "situacao": "Tramitando em Conjunto",
-   "orgao": "CE",
-   "data_situacao": "2026-11-27",
-   "andamento": "Apensação desta proposição ao PL 2273/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642052",
-   "enquete": "https://www.camara.leg.br/enquetes/2642052",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168839"
-  },
-  {
    "id": 2640650,
    "sigla": "PL 3975/2026",
    "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para instituir diretrizes de atendimento interseccional e de fomento à capilaridade da rede de proteção em municípios de pequeno porte, e dá outras providências.",
@@ -1793,6 +1777,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636544",
    "enquete": "https://www.camara.leg.br/enquetes/2636544",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3155566"
+  },
+  {
+   "id": 2640668,
+   "sigla": "PL 3993/2026",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir como circunstância agravante a prática de crime contra a mulher por motivação fundada em sentimento de posse, dominação, controle ou ciúme, em contexto de violência de gênero.",
+   "apresentacao": "2026-07-17",
+   "situacao": "Aguardando Parecer",
+   "orgao": "CMULHER",
+   "data_situacao": "2026-11-27",
+   "andamento": "Designada Relatora, Dep. Socorro Neri (PP-AC).",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640668",
+   "enquete": "https://www.camara.leg.br/enquetes/2640668",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164422"
   },
   {
    "id": 2641918,
@@ -1875,10 +1875,10 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3178924"
   },
   {
-   "id": 2643431,
-   "sigla": "PL 5053/2026",
-   "ementa": "Dispõe sobre o “Programa Sentinela de Si - Portão Fechado”, que institui uma rede de prevenção primária, conscientização, proteção e enfretamento da violência doméstica e familiar contra a mulher.",
-   "apresentacao": "2026-08-12",
+   "id": 2642693,
+   "sigla": "PL 4994/2026",
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para vedar a condução conjunta da vítima e do agressor na mesma viatura policial ou em outro veículo utilizado pelos órgãos de segurança pública.",
+   "apresentacao": "2026-08-11",
    "situacao": "Aguardando Designação de Relator(a)",
    "orgao": "CSPCCO",
    "data_situacao": "2026-11-26",
@@ -1886,9 +1886,9 @@
    "regime": "Ordinário (Art. 151, III, RICD)",
    "etapa": "Em análise nas comissões",
    "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643431",
-   "enquete": "https://www.camara.leg.br/enquetes/2643431",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171696"
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642693",
+   "enquete": "https://www.camara.leg.br/enquetes/2642693",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170372"
   },
   {
    "id": 2641740,
@@ -1969,22 +1969,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642209",
    "enquete": "https://www.camara.leg.br/enquetes/2642209",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169236"
-  },
-  {
-   "id": 2646423,
-   "sigla": "PL 5369/2026",
-   "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para dispor sobre os requisitos técnicos mínimos do equipamento e do sistema de monitoração eletrônica.",
-   "apresentacao": "2026-09-14",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-11-26",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 27/11/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646423",
-   "enquete": "https://www.camara.leg.br/enquetes/2646423",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180274"
   },
   {
    "id": 2642306,
@@ -2435,22 +2419,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175446"
   },
   {
-   "id": 2620753,
-   "sigla": "PL 2136/2026",
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre causa de aumento de pena e sobre a caracterização da ascendência funcional nos crimes contra a dignidade sexual praticados em contexto de autoridade, guarda, vigilância, supervisão, orientação, cuidado ou ascendência sobre a vítima.",
-   "apresentacao": "2026-05-04",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-11-23",
-   "andamento": "Apensação do PL 4309/2026 a esta proposição.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620753",
-   "enquete": "https://www.camara.leg.br/enquetes/2620753",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122030"
-  },
-  {
    "id": 2642694,
    "sigla": "PL 4995/2026",
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a forma de formalização das autorizações de viagem de crianças e adolescentes.",
@@ -2593,22 +2561,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641429",
    "enquete": "https://www.camara.leg.br/enquetes/2641429",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165355"
-  },
-  {
-   "id": 2646318,
-   "sigla": "PL 5333/2026",
-   "ementa": "Institui a Política Nacional de Continuidade da Proteção à Mulher em Situação de Violência Doméstica e Familiar e estabelece diretrizes para a continuidade integrada da proteção e do atendimento.",
-   "apresentacao": "2026-09-10",
-   "situacao": "",
-   "orgao": "CCP",
-   "data_situacao": "2026-11-18",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 19/11/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646318",
-   "enquete": "https://www.camara.leg.br/enquetes/2646318",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179532"
   },
   {
    "id": 2641417,
@@ -3025,22 +2977,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594593",
    "enquete": "https://www.camara.leg.br/enquetes/2594593",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3064019"
-  },
-  {
-   "id": 2641733,
-   "sigla": "PL 4831/2026",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o monitoramento e o rastreamento não consentido de pessoa, por meio de aplicativo, programa ou dispositivo instalado em equipamento de sua titularidade ou uso, como forma de violência doméstica e familiar contra a mulher; para estabelecer obrigações a provedores de aplicação e a prestadoras de serviço de telecomunicações para a prevenção e coibição dessas condutas; e dá outras providências.",
-   "apresentacao": "2026-07-30",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCOM",
-   "data_situacao": "2026-11-12",
-   "andamento": "Recebimento pelo(a) CCOM, com a proposição PL-4863/2026 apensada.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641733",
-   "enquete": "https://www.camara.leg.br/enquetes/2641733",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167350"
   },
   {
    "id": 2640924,
@@ -3539,6 +3475,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971672"
   },
   {
+   "id": 2291147,
+   "sigla": "PL 2556/2021",
+   "ementa": "Cria mecanismos para impedir que pessoas que estejam sob medidas cautelares ou condenadas por crimes de violência doméstica, contra  crianças e adolescentes e contra idosos não possam tomar posse em cargos públicos, nem contratar com a Administração Pública Direta e Indireta.",
+   "apresentacao": "2021-07-14",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-11-10",
+   "andamento": "Encaminhada à publicação. Parecer da Comissão de Finanças e Tributação Publicado em avulso e no DCD de 11/11/2026, Letra B.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291147",
+   "enquete": "https://www.camara.leg.br/enquetes/2291147",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2044940"
+  },
+  {
    "id": 2640813,
    "sigla": "PL 4134/2026",
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para instituir diretrizes nacionais de valorização dos Conselheiros Tutelares, e dá outras providências.",
@@ -3681,38 +3633,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640756",
    "enquete": "https://www.camara.leg.br/enquetes/2640756",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164510"
-  },
-  {
-   "id": 2599038,
-   "sigla": "PL 6661/2025",
-   "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para instituir a transparência e a equidade no financiamento de campanhas de candidaturas de mulheres negras.",
-   "apresentacao": "2025-12-22",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-11-09",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Direitos Humanos, Minorias e Igualdade Racial Publicado em avulso e no DCD de 10/11/2026, Letra A.",
-   "regime": "Prioridade (Art. 151, II, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599038",
-   "enquete": "https://www.camara.leg.br/enquetes/2599038",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071687"
-  },
-  {
-   "id": 2640678,
-   "sigla": "PL 4003/2026",
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para estabelecer critérios rigorosos para a decretação de prisão preventiva em contextos de violência doméstica e reiteração de ameaças.",
-   "apresentacao": "2026-07-17",
-   "situacao": "Tramitando em Conjunto",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-11-06",
-   "andamento": "Apensação desta proposição ao PL 5940/2025.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640678",
-   "enquete": "https://www.camara.leg.br/enquetes/2640678",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164432"
   },
   {
    "id": 2587107,
@@ -3889,22 +3809,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640660",
    "enquete": "https://www.camara.leg.br/enquetes/2640660",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164414"
-  },
-  {
-   "id": 2640612,
-   "sigla": "PL 3937/2026",
-   "ementa": "Altera a Lei nº 13.718, de 24 de setembro de 2018, para estabelecer diretrizes nacionais para a criação de protocolos de prevenção e combate à importunação sexual em pontos turísticos e locais de alta frequentação pública, e dá outras providências.",
-   "apresentacao": "2026-07-17",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-11-05",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 06/11/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640612",
-   "enquete": "https://www.camara.leg.br/enquetes/2640612",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164366"
   },
   {
    "id": 2640587,
@@ -4129,22 +4033,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640567",
    "enquete": "https://www.camara.leg.br/enquetes/2640567",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164321"
-  },
-  {
-   "id": 2640560,
-   "sigla": "PL 3885/2026",
-   "ementa": "Institui o Programa Nacional de Acompanhamento Psicológico Continuado para Mulheres Vítimas de Violência Doméstica com Sequelas Físicas Permanentes, garantindo atendimento especializado e interdisciplinar.",
-   "apresentacao": "2026-07-17",
-   "situacao": "Tramitando em Conjunto",
-   "orgao": "CSAUDE",
-   "data_situacao": "2026-11-04",
-   "andamento": "Apensação desta proposição ao PL 920/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640560",
-   "enquete": "https://www.camara.leg.br/enquetes/2640560",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164314"
   },
   {
    "id": 2640555,
@@ -4611,6 +4499,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164287"
   },
   {
+   "id": 2640491,
+   "sigla": "PL 3816/2026",
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar o direito ao livre brincar como componente essencial do desenvolvimento integral.",
+   "apresentacao": "2026-07-17",
+   "situacao": "Aguardando Encaminhamento",
+   "orgao": "CCP",
+   "data_situacao": "2026-11-03",
+   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/11/2026.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640491",
+   "enquete": "https://www.camara.leg.br/enquetes/2640491",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164245"
+  },
+  {
    "id": 2640473,
    "sigla": "PL 3800/2026",
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar o direito à proteção especial contra os impactos da crise climática, da degradação ambiental e de desastres naturais, inserindo a perspectiva de sustentabilidade ecológica no princípio da prioridade absoluta.",
@@ -4883,22 +4787,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3148440"
   },
   {
-   "id": 2491063,
-   "sigla": "PL 1318/2025",
-   "ementa": "Institui o Estatuto da Pessoa Intersexo (Lei Jacob Cristopher) e dá outras providências.",
-   "apresentacao": "2025-03-31",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CDHMIR",
-   "data_situacao": "2026-10-28",
-   "andamento": "Aprovado o Parecer.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491063",
-   "enquete": "https://www.camara.leg.br/enquetes/2491063",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2875300"
-  },
-  {
    "id": 2397055,
    "sigla": "PL 5037/2023",
    "ementa": "Dispõe sobre o dano moral causado pela infração perpetrada no contexto de violência doméstica e familiar contra a mulher e sua reparação.",
@@ -4945,22 +4833,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636140",
    "enquete": "https://www.camara.leg.br/enquetes/2636140",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154894"
-  },
-  {
-   "id": 2253315,
-   "sigla": "PL 2787/2020",
-   "ementa": "Altera o inciso I do § 2º do art. 218-B do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), dando-lhe nova redação, a fim de estender os efeitos da norma para quando o crime de que trata o artigo for cometido contra pessoa de idade igual a 14 (quatorze) anos.",
-   "apresentacao": "2020-05-20",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "MESA",
-   "data_situacao": "2026-10-26",
-   "andamento": "Apensação da proposição PL 4763/2026 à proposição PL 5203/2023.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253315",
-   "enquete": "https://www.camara.leg.br/enquetes/2253315",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1895975"
   },
   {
    "id": 2333777,
@@ -5251,6 +5123,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3155147"
   },
   {
+   "id": 2639655,
+   "sigla": "PL 3709/2026",
+   "ementa": "Altera as Leis nºs 13.675, de 11 de junho de 2018, e 13.756, de 12 de dezembro de 2018, para instituir o Painel Nacional de Violência e Importunação no Transporte Público, estabelecer mecanismos de integração entre segurança pública e mobilidade urbana e criar o Selo Transporte Seguro para Mulheres.",
+   "apresentacao": "2026-07-15",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CDU",
+   "data_situacao": "2026-09-04",
+   "andamento": "Recebimento pelo(a) CDU.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639655",
+   "enquete": "https://www.camara.leg.br/enquetes/2639655",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162695"
+  },
+  {
    "id": 2632824,
    "sigla": "PL 3146/2026",
    "ementa": "Altera a Lei 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer critérios objetivos para determinação de uso de monitoração eletrônica obrigatória e imediata de agressores, e dá outras providências.",
@@ -5539,20 +5427,20 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151181"
   },
   {
-   "id": 2631800,
-   "sigla": "PL 3064/2026",
-   "ementa": "Dispõe sobre a prevenção, detecção, preservação, comunicação, transparência e responsabilização de provedores e plataformas digitais em casos de exploração sexual de crianças e adolescentes no ambiente digital; altera a Lei nº 12.965, de 23 de abril de 2014, a Lei nº 8.069, de 13 de julho de 1990, e a Lei nº 15.211, de 17 de setembro de 2025; e dá outras providências",
-   "apresentacao": "2026-06-11",
-   "situacao": "Tramitando em Conjunto",
-   "orgao": "CCP",
+   "id": 2483518,
+   "sigla": "PL 369/2025",
+   "ementa": "Institui mecanismos para a prevenção e o enfrentamento da violência, abuso ou exploração sexual contra a criança e o adolescente no ambiente digital, e dá outras providências.",
+   "apresentacao": "2025-02-11",
+   "situacao": "Aguardando Parecer",
+   "orgao": "CPASF",
    "data_situacao": "2026-09-03",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/09/2026.",
+   "andamento": "Apensação do PL 3064/2026 a esta proposição.",
    "regime": "Ordinário (Art. 151, III, RICD)",
    "etapa": "Em análise nas comissões",
    "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631800",
-   "enquete": "https://www.camara.leg.br/enquetes/2631800",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145294"
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483518",
+   "enquete": "https://www.camara.leg.br/enquetes/2483518",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2853478"
   },
   {
    "id": 2630532,
@@ -5681,22 +5569,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616797",
    "enquete": "https://www.camara.leg.br/enquetes/2616797",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3114477"
-  },
-  {
-   "id": 2611232,
-   "sigla": "PL 1326/2026",
-   "ementa": "Dispõe sobre padrões mínimos de atendimento especializado às mulheres em situação de violência doméstica e familiar, bem como diretrizes para o funcionamento e a expansão das Delegacias Especializadas de Atendimento à Mulher - DEAM",
-   "apresentacao": "2026-03-23",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-09-01",
-   "andamento": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 20/07/2026 a 01/09/2026). Foi apresentada uma emenda.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611232",
-   "enquete": "https://www.camara.leg.br/enquetes/2611232",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102659"
   },
   {
    "id": 2608947,
@@ -5857,22 +5729,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614784",
    "enquete": "https://www.camara.leg.br/enquetes/2614784",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3110818"
-  },
-  {
-   "id": 2532029,
-   "sigla": "PL 3256/2025",
-   "ementa": "Dispõe sobre o fortalecimento das políticas públicas de proteção integral e universal de crianças e adolescentes em orfandade no Sistema de Garantia de Direitos da Criança e do Adolescente",
-   "apresentacao": "2025-07-04",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CFT",
-   "data_situacao": "2026-09-01",
-   "andamento": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 21/07/2026 a 01/09/2026). Não foram apresentadas emendas.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532029",
-   "enquete": "https://www.camara.leg.br/enquetes/2532029",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949274"
   },
   {
    "id": 2514871,
@@ -6097,6 +5953,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519984",
    "enquete": "https://www.camara.leg.br/enquetes/2519984",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2924648"
+  },
+  {
+   "id": 2538304,
+   "sigla": "PL 3596/2025",
+   "ementa": "Estabelece medidas de enfrentamento à violência sexual contra crianças e adolescentes em contexto de exploração por insegurança alimentar e vulnerabilidade extrema, institui protocolos de denúncia, cria mecanismos emergenciais de assistência às vítimas e dá outras providências.",
+   "apresentacao": "2025-07-18",
+   "situacao": "Aguardando Deliberação",
+   "orgao": "CPASF",
+   "data_situacao": "2026-08-20",
+   "andamento": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação, com substitutivo.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538304",
+   "enquete": "https://www.camara.leg.br/enquetes/2538304",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2960953"
   },
   {
    "id": 2632589,
@@ -6579,6 +6451,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102105"
   },
   {
+   "id": 2605370,
+   "sigla": "PL 812/2026",
+   "ementa": "Institui o Sistema Nacional de Monitoramento Eletrônico Preventivo com Alerta de Proximidade em Situações de Violência Doméstica e Familiar contra a Mulher – SINAMEP, estabelece normas gerais para a imposição, execução, fiscalização, governança, interoperabilidade e financiamento do monitoramento eletrônico preventivo, com vinculação obrigatória aos sistemas de segurança pública e mecanismo de alerta à vítima, e dá outras providências.",
+   "apresentacao": "2026-02-27",
+   "situacao": "Tramitando em Conjunto",
+   "orgao": "MESA",
+   "data_situacao": "2026-11-13",
+   "andamento": "Apensação da proposição PL 5090/2026 à proposição PL 3152/2026.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em tramitação",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605370",
+   "enquete": "https://www.camara.leg.br/enquetes/2605370",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3089707"
+  },
+  {
    "id": 2196022,
    "sigla": "PL 1883/2019",
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para prever o ingresso compulsório de pais ou responsáveis, autores de violência contra criança ou adolescente, em programas de prevenção da violência contra criança ou adolescente.",
@@ -6819,22 +6707,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2435470"
   },
   {
-   "id": 2647523,
-   "sigla": "PL 5552/2026",
-   "ementa": "Altera a Lei nº 5.768, de 20 de dezembro de 1971, para proibir a utilização de animais vivos como prêmio em rifas, sorteios, concursos, promoções e operações assemelhadas, inclusive em ambientes digitais, e estabelece medidas de fiscalização e sanções.",
-   "apresentacao": "2026-10-13",
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
-   "orgao": "MESA",
-   "data_situacao": "2026-10-13",
-   "andamento": "Apresentação do PL n. 5552/2026 (Projeto de Lei), pelo Deputado Neto Carletto (AVANTE/BA), que \"Altera a Lei nº 5.768, de 20 de dezembro de 1971, para proibir a utilização de animais vivos como prêmio em rifas, sorteios, concursos, promoções e operações assemelhadas, inclusive em ambientes digitais,",
-   "regime": ".",
-   "etapa": "Em tramitação",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647523",
-   "enquete": "https://www.camara.leg.br/enquetes/2647523",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183646"
-  },
-  {
    "id": 2123640,
    "sigla": "PL 6897/2017",
    "ementa": "Altera o art. 10 da Lei n° 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para obrigar que maternidades de referência mantenham banco de leite humano.",
@@ -6899,6 +6771,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2147690"
   },
   {
+   "id": 2230530,
+   "sigla": "PL 6137/2019",
+   "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990, acrescentando o inciso IX ao artigo 1º e o artigo 1º-A.",
+   "apresentacao": "2019-11-26",
+   "situacao": "Tramitando em Conjunto",
+   "orgao": "MESA",
+   "data_situacao": "2026-09-01",
+   "andamento": "Apensação da proposição PL 2953/2026 à proposição PL 29/2024.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em tramitação",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230530",
+   "enquete": "https://www.camara.leg.br/enquetes/2230530",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1837230"
+  },
+  {
    "id": 2355883,
    "sigla": "PL 1828/2023",
    "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
@@ -6929,6 +6817,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643184",
    "enquete": "https://www.camara.leg.br/enquetes/2643184",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171256"
+  },
+  {
+   "id": 2643181,
+   "sigla": "PL 5031/2026",
+   "ementa": "Institui o Código de Conduta Brasil para Prevenção e Enfrentamento da Exploração Sexual de Crianças e Adolescentes no Turismo e estabelece diretrizes para sua observância nos meios de hospedagem.",
+   "apresentacao": "2026-08-12",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
+   "orgao": "MESA",
+   "data_situacao": "2026-08-12",
+   "andamento": "Apresentação do PL n. 5031/2026 (Projeto de Lei), pelo Deputado Celso Sabino (PDT/PA), que \"Institui o Código de Conduta Brasil para Prevenção e Enfrentamento da Exploração Sexual de Crianças e Adolescentes no Turismo e estabelece diretrizes para sua observância nos meios de hospedagem\".",
+   "regime": ".",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643181",
+   "enquete": "https://www.camara.leg.br/enquetes/2643181",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171252"
   }
  ]
 }
