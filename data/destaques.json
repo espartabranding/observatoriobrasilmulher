@@ -1,5 +1,51 @@
 [
  {
+  "id": "afe6c1f772",
+  "grupo": "fe6c1f772735",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-07T09:30:21+00:00",
+  "date": "7 dez 2026",
+  "h": "Mulher é presa suspeita de envolvimento em ataque a tiros que deixou dois mortos durante festa na Bahia",
+  "t": "Notícia publicada por g1 em 7 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/07/mulher-e-presa-na-bahia.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T09:50:05.030665+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "ad9719efc6",
+  "grupo": "d9719efc6c1e",
+  "e": "N",
+  "img": "f-paulista-noite",
+  "iso": "2026-12-07T03:01:09+00:00",
+  "date": "7 dez 2026",
+  "h": "Cartões vermelhos marcam ação pelo fim da violência contra a mulher em Porto Alegre",
+  "t": "Notícia publicada por O Sul em 7 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Sul",
+    "https://www.osul.com.br/cartoes-vermelhos-marcam-acao-pelo-fim-da-violencia-contra-a-mulher-em-porto-alegre/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T09:50:05.030665+00:00",
+  "uf": [
+   "RS"
+  ]
+ },
+ {
   "id": "a2c372eb39",
   "grupo": "2c372eb394f2",
   "e": "L",
@@ -20,6 +66,29 @@
   "criado_em": "2026-12-07T01:13:05.155554+00:00",
   "uf": [
    "CE"
+  ]
+ },
+ {
+  "id": "a25b5e6461",
+  "grupo": "25b5e646105f",
+  "e": "A",
+  "img": "conselho-tutelar-sede",
+  "iso": "2026-12-06T23:29:10+00:00",
+  "date": "6 dez 2026",
+  "h": "Grave acidente deixa três mortos, incluindo uma criança, no Pará",
+  "t": "Notícia publicada por Diário do Pará em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Diário do Pará",
+    "https://dol.com.br/noticias/para/970373/grave-acidente-deixa-tres-mortos-incluindo-uma-crianca-no-para"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T09:50:05.030665+00:00",
+  "uf": [
+   "PA"
   ]
  },
  {
