@@ -1,5 +1,51 @@
 [
  {
+  "id": "a2c372eb39",
+  "grupo": "2c372eb394f2",
+  "e": "L",
+  "img": "tjpr-sede",
+  "iso": "2026-12-06T23:52:38+00:00",
+  "date": "6 dez 2026",
+  "h": "A condenação do ex-ministro Ciro Gomes por violência política de gênero contra a então senadora e atual prefeita de Crateús, Janaína Farias",
+  "t": "Notícia publicada por O Sul em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Sul",
+    "https://www.osul.com.br/a-condenacao-do-ex-ministro-ciro-gomes-por-violencia-politica-de-genero-contra-a-entao-senadora-e-atual-prefeita-de-crateus-janaina-farias/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T01:13:05.155554+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "a7bf7f6954",
+  "grupo": "7bf7f69540c0",
+  "e": "P",
+  "img": "r-norte",
+  "iso": "2026-12-06T20:00:01+00:00",
+  "date": "6 dez 2026",
+  "h": "Ex-padre condenado: vítimas fazem apelo por resposta da Igreja Católica a casos de abuso sexual",
+  "t": "Notícia publicada por g1 em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/ac/acre/noticia/2026/12/06/ex-padre-condenado-vitimas-fazem-apelo-por-resposta-da-igreja-catolica-a-casos-de-abuso-sexual.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T01:13:05.155554+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
   "id": "a742f5ce07",
   "grupo": "742f5ce077a0",
   "e": "A",
@@ -20,6 +66,29 @@
   "criado_em": "2026-12-06T18:44:28.737145+00:00",
   "uf": [
    "RR"
+  ]
+ },
+ {
+  "id": "a7b18d6901",
+  "grupo": "7b18d6901ef8",
+  "e": "N",
+  "img": "r-sul",
+  "iso": "2026-12-06T14:54:38+00:00",
+  "date": "6 dez 2026",
+  "h": "Santa Catarina inicia novo monitoramento que alerta vítima e polícia em tempo real contra violência doméstica",
+  "t": "Notícia publicada por Governo de SC – Notícias em 6 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo de SC – Notícias",
+    "https://noticias.sc.gov.br/santa-catarina-inicia-novo-monitoramento-que-alerta-vitima-e-policia-em-tempo-real-contra-violencia-domestica/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-07T01:13:05.155554+00:00",
+  "uf": [
+   "SC"
   ]
  },
  {
@@ -8546,162 +8615,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-23T19:13:38.529305+00:00"
- },
- {
-  "id": "acbca1de4d",
-  "grupo": "cbca1de4d296",
-  "e": "N",
-  "img": "dados-rede",
-  "iso": "2026-10-22T23:16:46+00:00",
-  "date": "22 out 2026",
-  "h": "Polícia Civil apreende notebook e celulares de investigado por divulgar vídeos íntimos de ex-companheira",
-  "t": "Notícia publicada por g1 em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/bauru-marilia/noticia/2026/10/22/policia-civil-apreende-notebook-e-celulares-de-investigado-por-divulgar-videos-intimos-de-ex-companheira.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T01:31:23.129024+00:00",
-  "uf": [
-   "RN",
-   "SP"
-  ]
- },
- {
-  "id": "a91eb9b3ee",
-  "grupo": "91eb9b3eece8",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-10-22T22:59:32+00:00",
-  "date": "22 out 2026",
-  "h": "Homem é preso por importunação sexual contra agente de endemias em Salvador",
-  "t": "Notícia publicada por A Tarde em 22 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "BNews",
-    "https://www.bnews.com.br/noticias/policia/homem-e-preso-em-flagrante-por-importunacao-sexual-contra-agente-de-endemias-em-salvador.html"
-   ],
-   [
-    "A Tarde",
-    "https://atarde.com.br/policia/homem-e-preso-por-importunacao-sexual-contra-agente-de-endemias-em-salvador-1406759"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T01:31:23.129024+00:00"
- },
- {
-  "id": "ad923eb6d0",
-  "grupo": "d923eb6d0350",
-  "e": "L",
-  "img": "mpba-sede",
-  "iso": "2026-10-22T22:48:01+00:00",
-  "date": "22 out 2026",
-  "h": "PF pede a Fachin para investigar suposto tráfico de mulheres em festas de Vorcaro",
-  "t": "Notícia publicada por Valor Econômico em 22 out 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TNH1",
-    "https://www.tnh1.com.br/noticia/nid/pf-pede-a-fachin-para-investigar-suspeita-de-trafico-de-mulheres-em-festas-de-vorcaro/"
-   ],
-   [
-    "Cidade Verde (PI)",
-    "https://cidadeverde.com/ultimas/465164/pf-pede-para-investigar-suspeita-de-trafico-de-mulheres-em-festas-de-vorcaro"
-   ],
-   [
-    "Valor Econômico",
-    "https://valor.globo.com/politica/noticia/2026/10/22/pf-pede-a-fachin-para-investigar-suposto-trafico-de-mulheres-em-festas-de-vorcaro.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T15:04:31.570337+00:00"
- },
- {
-  "id": "a8038075c5",
-  "grupo": "8038075c5cd7",
-  "e": "L",
-  "img": "tjpr-sede",
-  "iso": "2026-10-22T21:45:03+00:00",
-  "date": "22 out 2026",
-  "h": "MP-AP obtém condenação de 44 anos por primeiro feminicídio registrado no Amapá em 2026",
-  "t": "Notícia publicada por Diário do Amapá em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Amapá",
-    "https://www.diariodoamapa.com.br/cadernos/policia/mp-ap-obtem-condenacao-de-44-anos-por-primeiro-feminicidio-registrado-no-amapa-em-2026/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T22:22:36.165971+00:00",
-  "uf": [
-   "AP"
-  ]
- },
- {
-  "id": "a583b94cd6",
-  "grupo": "583b94cd69f6",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-10-22T21:34:20+00:00",
-  "date": "22 out 2026",
-  "h": "Caso Isabelle Caracristi: Justiça determina arquivamento de investigação contra namorado por feminicídio e indução ao suicídio",
-  "t": "Notícia publicada por g1 em 22 out 2026 e repercutida por mais 6 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Terra – Nós",
-    "https://www.terra.com.br/noticias/brasil/cidades/caso-isabelle-caracristi-justica-decide-arquivar-investigacao-de-feminicidio-e-inducao-ao-suicidio,7ccb1c67aad21620778b4cf3ecba52e7jqpsny4g.html"
-   ],
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/distrito-federal/na-mira/caso-isabelle-justica-arquiva-investigacoes-de-feminicidio-e-suicidio"
-   ],
-   [
-    "O Dia (RJ)",
-    "https://odia.ig.com.br/brasil/2026/10/7315246-caso-isabelle-caracristi-justica-arquiva-investigacao-contra-namorado.html"
-   ],
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/justica-namorado-isabelle-caracristi/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-23T19:13:38.529305+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a90ad3846e",
-  "grupo": "90ad3846e8c0",
-  "e": "H",
-  "img": "hospital-materno-infantil-portao",
-  "iso": "2026-10-22T21:31:55+00:00",
-  "date": "22 out 2026",
-  "h": "MPAC apura falhas no atendimento a vítimas de violência sexual em Feijó",
-  "t": "Notícia publicada por ac24horas em 22 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ac24horas",
-    "https://ac24horas.com/2026/10/22/mpac-apura-falhas-no-atendimento-a-vitimas-de-violencia-sexual-em-feijo/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-22T22:22:36.165971+00:00",
-  "uf": [
-   "AC"
-  ]
  }
 ]
