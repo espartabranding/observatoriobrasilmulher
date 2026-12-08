@@ -63,6 +63,33 @@
   ]
  },
  {
+  "id": "a113ae1051",
+  "grupo": "113ae1051ff3",
+  "e": "N",
+  "img": "viaturas-policia-civil",
+  "iso": "2026-12-07T19:30:16+00:00",
+  "date": "7 dez 2026",
+  "h": "Motorista de app é banido após denúncia de estupro em João Pessoa; vítima foi encontrada morta",
+  "t": "Notícia publicada por Jornal da Paraíba em 7 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/07/motorista-de-aplicativo-e-banido-de-plataforma-apos-denuncia-de-estupro-em-corrida-em-joao-pessoa-vitima-foi-encontrada-morta.ghtml"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/motorista-de-app-e-banido-apos-denuncia-de-estupro-em-joao-pessoa-vitima-foi-encontrada-morta"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T10:55:58.293987+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
   "id": "afe6c1f772",
   "grupo": "fe6c1f772735",
   "e": "N",
@@ -155,6 +182,33 @@
   ]
  },
  {
+  "id": "ab60fec986",
+  "grupo": "b60fec986490",
+  "e": "N",
+  "img": "delegacia-predio",
+  "iso": "2026-12-06T20:26:09+00:00",
+  "date": "6 dez 2026",
+  "h": "Homem é preso por feminicídio após matar jovem a facadas em Jaboatão dos Guararapes",
+  "t": "Notícia publicada por g1 em 6 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/noticias/feminicidio-homem-e-preso-em-flagrante-apos-matar-jovem-de-29-anos-em/528256/"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/pe/pernambuco/noticia/2026/12/06/homem-e-preso-por-feminicidio-apos-matar-jovem-a-facadas-em-jaboatao-dos-guararapes.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T10:55:58.293987+00:00",
+  "uf": [
+   "PE"
+  ]
+ },
+ {
   "id": "a7bf7f6954",
   "grupo": "7bf7f69540c0",
   "e": "P",
@@ -221,6 +275,33 @@
   "criado_em": "2026-12-07T01:13:05.155554+00:00",
   "uf": [
    "SC"
+  ]
+ },
+ {
+  "id": "a7bd10fe89",
+  "grupo": "7bd10fe895ee",
+  "e": "N",
+  "img": "f-metro-vila-mariana",
+  "iso": "2026-12-06T13:59:16+00:00",
+  "date": "6 dez 2026",
+  "h": "Jovem que denunciou estupro em carro de aplicativo é encontrada morta; polícia investiga",
+  "t": "Notícia publicada por Jornal da Paraíba em 6 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Capricho",
+    "https://capricho.abril.com.br/sociedade/jovem-que-denunciou-estupro-em-corrida-por-aplicativo-e-encontrada-morta/"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/policia-apura-denuncia-de-estupro-durante-corrida-por-aplicativo-em-joao-pessoa"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T10:55:58.293987+00:00",
+  "uf": [
+   "PB"
   ]
  },
  {
@@ -8412,157 +8493,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-24T17:28:02.559767+00:00"
- },
- {
-  "id": "a4edc8323a",
-  "grupo": "4edc8323a75b",
-  "e": "P",
-  "img": "f-planalto-reflexo",
-  "iso": "2026-10-24T10:12:00+00:00",
-  "date": "24 out 2026",
-  "h": "Conheça o gesto silencioso que pode ajudar mulheres a pedir socorro em situações de violência",
-  "t": "Notícia publicada por Agência SP em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/mulher-socorro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T17:28:02.559767+00:00"
- },
- {
-  "id": "a58b17db1f",
-  "grupo": "58b17db1f353",
-  "e": "H",
-  "img": "hospital-leitos-novos",
-  "iso": "2026-10-24T09:16:48+00:00",
-  "date": "24 out 2026",
-  "h": "Mãe acusa negligência após dar à luz bebê natimorto em hospital do litoral de SP: 'Doendo demais'",
-  "t": "Notícia publicada por g1 em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/santos-regiao/noticia/2026/10/24/mae-acusa-negligencia-apos-dar-a-luz-bebe-natimorto-em-hospital-do-litoral-de-sp-doendo-demais.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T20:48:58.843152+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a07e0f0c53",
-  "grupo": "07e0f0c53f8d",
-  "e": "A",
-  "img": "creche-bercario",
-  "iso": "2026-10-24T09:16:43+00:00",
-  "date": "24 out 2026",
-  "h": "Mãe denuncia creche após menino de 2 anos aparecer com hematoma no rosto no litoral de SP",
-  "t": "Notícia publicada por g1 em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/santos-regiao/noticia/2026/10/24/mae-denuncia-creche-apos-menino-de-2-anos-aparecer-com-hematoma-no-rosto-no-litoral-de-sp.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T01:11:12.073958+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "af04138329",
-  "grupo": "f041383293e4",
-  "e": "P",
-  "img": "f-senado-plenario",
-  "iso": "2026-10-24T06:30:00+00:00",
-  "date": "24 out 2026",
-  "h": "'Pai do bebê', 'dá um Google', 'irmão do tigrinho': Lula aposta nas redes e explora linguagem jovem no debate da Globo",
-  "t": "Notícia publicada por O Globo em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/24/pai-do-bebe-da-um-google-irmao-do-tigrinho-lula-aposta-nas-redes-e-explora-linguagem-jovem-no-debate-da-globo.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T21:47:51.542737+00:00"
- },
- {
-  "id": "aad1e8977c",
-  "grupo": "ad1e8977c6e5",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-10-24T03:08:58+00:00",
-  "date": "24 out 2026",
-  "h": "'Ana Clara, quero falar para a senhora': Flávio chama mãe de menina morta por PM pelo nome da filha em debate da Globo",
-  "t": "Notícia publicada por O Globo em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/24/ana-clara-quero-falar-para-a-senhora-flavio-chama-mae-de-menina-morta-por-pm-pelo-nome-da-filha-em-debate-da-globo.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T05:53:02.591139+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a8b57b8a35",
-  "grupo": "8b57b8a35314",
-  "e": "I",
-  "img": "cmb-alojamento",
-  "iso": "2026-10-24T02:47:35+00:00",
-  "date": "23 out 2026",
-  "h": "Flávio Bolsonaro promete criar a Casa da Mulher Brasileira, que já existe",
-  "t": "Notícia publicada por CartaCapital em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CartaCapital",
-    "https://www.cartacapital.com.br/politica/flavio-bolsonaro-promete-criar-a-casa-da-mulher-brasileira-que-ja-existe/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T05:53:02.591139+00:00"
- },
- {
-  "id": "a537f61b8b",
-  "grupo": "537f61b8bef7",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-10-24T00:19:51+00:00",
-  "date": "23 out 2026",
-  "h": "Mãe de Ana Clara, morta por PM defendido por Flávio, vai ao debate da Globo",
-  "t": "Notícia publicada por Revista Fórum em 23 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Revista Fórum",
-    "https://revistaforum.com.br/politica/mae-de-ana-clara-morta-por-pm-defendido-por-flavio-vai-ao-debate-da-globo/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T05:53:02.591139+00:00",
-  "uf": [
-   "RJ"
-  ]
  }
 ]
