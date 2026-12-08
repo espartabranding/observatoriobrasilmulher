@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-08T10:57:27.673543+00:00",
+"gerado_em": "2026-12-08T22:26:24.096956+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30313,6 +30313,57 @@
 226075
 ],
 "lido_em": "2026-12-07"
+},
+"2663020": {
+"sigla": "PL 6187/2026",
+"ementa": "Institui o Programa Nacional de Proteção e Autoproteção da Mulher – PROTEGE MULHER, destinado à concessão gratuita de aerossóis de extratos vegetais para defesa pessoal a mulheres vítimas de violência doméstica e familiar em situação de vulnerabilidade econômica que possuam medida protetiva de urgência vigente, e altera a Lei nº 15.474, de 23 de julho de 2026.",
+"apresentacao": "2026-12-08",
+"situacao": "",
+"data_situacao": "2026-12-08",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+204351
+],
+"principal": [
+204351
+],
+"lido_em": "2026-12-08"
+},
+"2662518": {
+"sigla": "PL 6136/2026",
+"ementa": "Altera o art. 147-B do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena do crime de violência psicológica contra a mulher",
+"apresentacao": "2026-12-07",
+"situacao": "",
+"data_situacao": "2026-12-07",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220578
+],
+"principal": [
+220578
+],
+"lido_em": "2026-12-08"
+},
+"2662228": {
+"sigla": "PL 6116/2026",
+"ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+"apresentacao": "2026-12-04",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"data_situacao": "2026-12-04",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+178887
+],
+"principal": [
+178887
+],
+"lido_em": "2026-12-08"
 }
 },
 "deputados": {

@@ -1,5 +1,68 @@
 [
  {
+  "id": "a8ee1b2c00",
+  "grupo": "8ee1b2c006af",
+  "e": "P",
+  "img": "congresso",
+  "iso": "2026-12-08T17:59:00+00:00",
+  "date": "8 dez 2026",
+  "h": "Comissão debate implementação do Pacto Nacional de Prevenção aos Feminicídios",
+  "t": "Notícia publicada por Agência Câmara de Notícias em 8 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Câmara de Notícias",
+    "https://www.camara.leg.br/noticias/1326973-comissao-debate-implementacao-do-pacto-nacional-de-prevencao-aos-feminicidios"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T22:24:49.043637+00:00"
+ },
+ {
+  "id": "abcb69b8a7",
+  "grupo": "bcb69b8a7410",
+  "e": "A",
+  "img": "r-norte",
+  "iso": "2026-12-08T17:46:00+00:00",
+  "date": "8 dez 2026",
+  "h": "Comissão debate ações de proteção adotadas durante a COP30 contra exploração sexual infantil",
+  "t": "Notícia publicada por Agência Câmara de Notícias em 8 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Câmara de Notícias",
+    "https://www.camara.leg.br/noticias/1326985-comissao-debate-acoes-de-protecao-adotadas-durante-a-cop30-contra-exploracao-sexual-infantil"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T22:24:49.043637+00:00",
+  "uf": [
+   "PA"
+  ]
+ },
+ {
+  "id": "a37d12c597",
+  "grupo": "37d12c597318",
+  "e": "A",
+  "img": "creche-bercario",
+  "iso": "2026-12-08T12:56:50+00:00",
+  "date": "8 dez 2026",
+  "h": "MDHC premia iniciativas que fortalecem a proteção de crianças e adolescentes em situação de rua",
+  "t": "Notícia publicada por MDHC – Notícias (Disque 100, crianças e adolescentes) em 8 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MDHC – Notícias (Disque 100, crianças e adolescentes)",
+    "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/dezembro/mdhc-premia-iniciativas-que-fortalecem-a-protecao-de-criancas-e-adolescentes-em-situacao-de-rua"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-08T22:24:49.043637+00:00"
+ },
+ {
   "id": "a5b65fb253",
   "grupo": "5b65fb25342b",
   "e": "A",
@@ -8318,180 +8381,5 @@
   "uf": [
    "SP"
   ]
- },
- {
-  "id": "a76d5049bc",
-  "grupo": "76d5049bc3ed",
-  "e": "A",
-  "img": "r-norte",
-  "iso": "2026-10-24T22:00:43+00:00",
-  "date": "24 out 2026",
-  "h": "Estupro de vulnerável: Acre registra 443 vítimas e alta de 31% em 2026; maioria das vítimas são meninas",
-  "t": "Notícia publicada por A Gazeta do Acre em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/10/noticias/geral/estupro-de-vulneravel-acre-registra-443-vitimas-e-alta-de-31-em-2026-maioria-das-vitimas-sao-meninas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T01:11:12.073958+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a72752650e",
-  "grupo": "72752650e2ce",
-  "e": "S",
-  "img": "campus2",
-  "iso": "2026-10-24T21:46:00+00:00",
-  "date": "24 out 2026",
-  "h": "São-bernardense lança livro sobre o impacto da violência de gênero",
-  "t": "Notícia publicada por Diário do Grande ABC em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Grande ABC",
-    "https://www.dgabc.com.br/Noticia/4364671/sao-bernardense-lanca-livro-sobre-o-impacto-da-violencia-de-genero"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T21:47:51.542737+00:00"
- },
- {
-  "id": "a0d95ab909",
-  "grupo": "0d95ab909e0b",
-  "e": "N",
-  "img": "delegacia-geral",
-  "iso": "2026-10-24T21:44:33+00:00",
-  "date": "24 out 2026",
-  "h": "Adolescente é morto na porta de casa, e pai acusa PM de efetuar disparos; Polícia diz que agente estava fora do horário de serviço",
-  "t": "Notícia publicada por g1 em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mg/minas-gerais/noticia/2026/10/24/adolescente-e-morto-na-porta-de-casa-e-pai-acusa-pm-de-efetuar-disparos-policia-diz-que-agente-estava-fora-do-horario-de-servico.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T06:08:19.937803+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "aa23a8b215",
-  "grupo": "a23a8b21558c",
-  "e": "N",
-  "img": "r-sul",
-  "iso": "2026-10-24T20:15:06+00:00",
-  "date": "24 out 2026",
-  "h": "PM da reserva ameaça mulheres com arma depois de tirar bandeira do PT",
-  "t": "Notícia publicada por Poder360 em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Poder360",
-    "https://www.poder360.com.br/poder-eleicoes/pm-da-reserva-ameaca-mulheres-com-arma-depois-de-tirar-bandeira-do-pt/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T20:48:58.843152+00:00",
-  "uf": [
-   "RS"
-  ]
- },
- {
-  "id": "a6a19247b8",
-  "grupo": "6a19247b83e8",
-  "e": "L",
-  "img": "r-co",
-  "iso": "2026-10-24T20:11:57+00:00",
-  "date": "24 out 2026",
-  "h": "Justiça condena homem por feminicídio após discussão por dívida de R$ 300 em Goiás",
-  "t": "Notícia publicada por Mais Goiás em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/cidades/justica-condena-homem-por-feminicidio-apos-discussao-por-divida-de-r-300-em-goias/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T20:48:58.843152+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "ada08d4c4a",
-  "grupo": "da08d4c4a38d",
-  "e": "A",
-  "img": "creche-brinquedos",
-  "iso": "2026-10-24T14:46:57+00:00",
-  "date": "24 out 2026",
-  "h": "VÍDEO: Com bebê no colo, marroquina faz sinal internacional de socorro por violência doméstica e é resgatada pela PM em SP",
-  "t": "Notícia publicada por g1 em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/sao-paulo/noticia/2026/10/24/video-com-bebe-no-colo-marroquina-faz-sinal-internacional-de-socorro-por-violencia-domestica-e-e-resgatada-pela-pm-em-sp.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T17:28:02.559767+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "ac12de7b8e",
-  "grupo": "c12de7b8e5b5",
-  "e": "G",
-  "img": "chapada-diamantina-morro",
-  "iso": "2026-10-24T14:37:00+00:00",
-  "date": "24 out 2026",
-  "h": "Morre Dona Zilda, mãe de Osasco e mulher negra referência na luta contra a violência de Estado",
-  "t": "Notícia publicada por Ponte Jornalismo em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Ponte Jornalismo",
-    "https://ponte.org/morre-dona-zilda-mae-de-osasco-e-mulher-negra-referencia-na-luta-contra-a-violencia-de-estado/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T01:11:12.073958+00:00"
- },
- {
-  "id": "a33a3883b0",
-  "grupo": "33a3883b0f1e",
-  "e": "I",
-  "img": "crm-centro-referencia-mesa",
-  "iso": "2026-10-24T12:43:00+00:00",
-  "date": "24 out 2026",
-  "h": "BB capacitará funcionários para acolher mulheres em risco",
-  "t": "Notícia publicada por Agência Brasil em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Brasil",
-    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/bb-capacitara-funcionarios-para-acolher-mulheres-em-risco"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-24T17:28:02.559767+00:00"
  }
 ]
