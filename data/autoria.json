@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-08T22:26:24.096956+00:00",
+"gerado_em": "2026-12-09T07:43:15.841803+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30028,7 +30028,7 @@
 "sigla": "PL 5901/2026",
 "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estender a aplicação das medidas protetivas de urgência a toda forma de violência contra a mulher baseada na condição de mulher e dá outras providências.",
 "apresentacao": "2026-11-18",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-11-18",
 "orgao": "MESA",
 "lei": false,
@@ -30039,7 +30039,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-12-01"
+"lido_em": "2026-12-09"
 },
 "2658850": {
 "sigla": "PL 5929/2026",
@@ -30062,7 +30062,7 @@
 "sigla": "PL 5927/2026",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para aumentar as penas dos crimes relacionados à pornografia infantil.",
 "apresentacao": "2026-11-23",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-11-23",
 "orgao": "MESA",
 "lei": false,
@@ -30073,7 +30073,7 @@
 "principal": [
 204404
 ],
-"lido_em": "2026-12-01"
+"lido_em": "2026-12-09"
 },
 "2658972": {
 "sigla": "PL 5938/2026",
@@ -30164,18 +30164,14 @@
 "sigla": "PL 6015/2026",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar ao Conselho Tutelar o ingresso imediato no local e o apoio policial prioritário nos casos de maus-tratos ou tortura contra criança ou adolescente.",
 "apresentacao": "2026-11-30",
-"situacao": "",
+"situacao": "Aguardando Chancela e Publicação do Despacho",
 "data_situacao": "2026-11-30",
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
-"autores": [
-178887
-],
-"principal": [
-178887
-],
-"lido_em": "2026-12-01"
+"autores": [],
+"principal": [],
+"lido_em": "2026-12-09"
 },
 "2660877": {
 "sigla": "PL 6032/2026",
@@ -30364,6 +30360,23 @@
 178887
 ],
 "lido_em": "2026-12-08"
+},
+"2662686": {
+"sigla": "PL 6158/2026",
+"ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para proibir a venda, a locação, a cessão e a disponibilização a crianças e adolescentes de jogos eletrônicos classificados como não recomendados para menores de 18 (dezoito) anos.",
+"apresentacao": "2026-12-08",
+"situacao": "",
+"data_situacao": "2026-12-08",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+178829
+],
+"principal": [
+178829
+],
+"lido_em": "2026-12-09"
 }
 },
 "deputados": {

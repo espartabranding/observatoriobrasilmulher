@@ -1,5 +1,80 @@
 [
  {
+  "id": "af5c516448",
+  "grupo": "f5c516448ae1",
+  "e": "A",
+  "img": "r-sul",
+  "iso": "2026-12-09T00:23:58+00:00",
+  "date": "8 dez 2026",
+  "h": "Suspeito de chantagear adolescente em rede social é indiciado por estupro de vulnerável em SC",
+  "t": "Notícia publicada por NSC Total (SC) em 8 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "NSC Total (SC)",
+    "https://www.nsctotal.com.br/seguranca/suspeito-de-chantagear-adolescente-em-rede-social-e-indiciado-por-estupro-de-vulneravel-em-sc"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-09T07:41:36.065793+00:00",
+  "uf": [
+   "SC"
+  ]
+ },
+ {
+  "id": "a6aab23b29",
+  "grupo": "6aab23b295cb",
+  "e": "E",
+  "img": "real",
+  "iso": "2026-12-08T23:37:00+00:00",
+  "date": "8 dez 2026",
+  "h": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+  "t": "Notícia publicada por Agência Brasil em 8 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-09T07:41:36.065793+00:00"
+ },
+ {
+  "id": "aab34095f8",
+  "grupo": "ab34095f809c",
+  "e": "H",
+  "img": "uti",
+  "iso": "2026-12-08T19:46:00+00:00",
+  "date": "8 dez 2026",
+  "h": "Médico de Uberlândia, esposa e enteada são encontrados mortos em fazenda de Goiás",
+  "t": "Notícia publicada por Folha de S.Paulo em 8 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Jornal NH",
+    "https://www.abcmais.com/pais/medico-mulher-e-enteada-sao-encontrados-mortos-em-fazenda-de-goias-ex-caseiro-e-preso/"
+   ],
+   [
+    "Estadão",
+    "https://www.estadao.com.br/brasil/medico-e-encontrado-morto-apos-mulher-e-enteada-serem-achadas-mortas-em-fazenda-de-goias-npr/"
+   ],
+   [
+    "Folha de S.Paulo",
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/medico-de-uberlandia-esposa-e-enteada-sao-encontrados-mortos-em-fazenda-de-goias.shtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-09T07:41:36.065793+00:00",
+  "uf": [
+   "GO",
+   "MG"
+  ]
+ },
+ {
   "id": "a8ee1b2c00",
   "grupo": "8ee1b2c006af",
   "e": "P",
@@ -8338,48 +8413,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-25T18:25:35.748572+00:00"
- },
- {
-  "id": "ac9993a936",
-  "grupo": "c9993a936d90",
-  "e": "S",
-  "img": "universidade",
-  "iso": "2026-10-25T07:30:00+00:00",
-  "date": "25 out 2026",
-  "h": "Irmãs criam movimento 'pink pill' para satirizar o machismo nas redes: 'É para incomodar'",
-  "t": "Notícia publicada por Marie Claire em 25 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Marie Claire",
-    "https://revistamarieclaire.globo.com/comportamento/noticia/2026/10/irmas-criam-movimento-pink-pill-para-satirizar-o-machismo-nas-redes-e-para-incomodar.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T18:25:35.748572+00:00"
- },
- {
-  "id": "adeb4d40b0",
-  "grupo": "deb4d40b0261",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-10-25T01:03:00+00:00",
-  "date": "24 out 2026",
-  "h": "Marroquina faz pedido de ajuda, e PM prende imigrante sob suspeita de violência doméstica em SP",
-  "t": "Notícia publicada por Folha de S.Paulo em 24 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha de S.Paulo",
-    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/marroquina-faz-pedido-de-ajuda-e-pm-prende-imigrante-sob-suspeita-de-violencia-domestica-em-sp.shtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T06:08:19.937803+00:00",
-  "uf": [
-   "SP"
-  ]
  }
 ]
