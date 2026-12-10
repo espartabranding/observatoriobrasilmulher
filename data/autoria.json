@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-09T07:43:15.841803+00:00",
+"gerado_em": "2026-12-10T00:56:40.531451+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -29526,7 +29526,7 @@
 "sigla": "PL 5646/2026",
 "ementa": "Institui o Programa Nacional da Segunda Oportunidade – PRONASO e estabelece diretrizes para a reinserção social e produtiva de pessoas em situação de vulnerabilidade decorrente de eventos críticos da vida.",
 "apresentacao": "2026-10-22",
-"situacao": "Aguardando Chancela e Publicação do Despacho",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-10-22",
 "orgao": "MESA",
 "lei": false,
@@ -29537,7 +29537,7 @@
 "principal": [
 204539
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2647523": {
 "sigla": "PL 5552/2026",
@@ -30045,7 +30045,7 @@
 "sigla": "PL 5929/2026",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para assegurar atenção integral à saúde de crianças e adolescentes com prejuízos decorrentes do uso problemático de dispositivos digitais.",
 "apresentacao": "2026-11-23",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-11-23",
 "orgao": "MESA",
 "lei": false,
@@ -30056,7 +30056,7 @@
 "principal": [
 220653
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2658842": {
 "sigla": "PL 5927/2026",
@@ -30079,7 +30079,7 @@
 "sigla": "PL 5938/2026",
 "ementa": "Altera as Leis nº 8.069, de 13 de julho de 1990, nº 9.250, de 26 de dezembro de 1995, nº 9.532, de 10 de dezembro de 1997, e nº 12.213, de 20 de janeiro de 2010, para simplificar e ampliar a destinação de parcela do Imposto sobre a Renda da Pessoa Física aos Fundos dos Direitos da Criança e do Adolescente e aos Fundos dos Direitos da Pessoa Idosa.",
 "apresentacao": "2026-11-23",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-11-23",
 "orgao": "MESA",
 "lei": false,
@@ -30090,13 +30090,13 @@
 "principal": [
 220529
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2658923": {
 "sigla": "PL 5931/2026",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, e a Lei nº 6.015, de 31 de dezembro de 1973, para estabelecer procedimentos de identificação biométrica digital de recém-nascidos e de suas mães e sua vinculação ao registro civil de nascimento.",
 "apresentacao": "2026-11-23",
-"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
 "data_situacao": "2026-11-23",
 "orgao": "MESA",
 "lei": false,
@@ -30107,7 +30107,7 @@
 "principal": [
 220574
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2659462": {
 "sigla": "PL 5961/2026",
@@ -30177,7 +30177,7 @@
 "sigla": "PL 6032/2026",
 "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para tipificar o crime autônomo de controle coercitivo e estabelecer medidas cautelares, protetivas e de execução específicas.",
 "apresentacao": "2026-12-01",
-"situacao": "",
+"situacao": "Aguardando Chancela e Publicação do Despacho",
 "data_situacao": "2026-12-01",
 "orgao": "MESA",
 "lei": false,
@@ -30188,13 +30188,13 @@
 "principal": [
 220647
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2661003": {
 "sigla": "PL 6050/2026",
 "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima para o casamento e suprimir a possibilidade de casamento de adolescentes mediante autorização dos pais ou representantes legais ou suprimento judicial.",
 "apresentacao": "2026-12-01",
-"situacao": "",
+"situacao": "Aguardando Autorização do Despacho",
 "data_situacao": "2026-12-01",
 "orgao": "MESA",
 "lei": false,
@@ -30205,7 +30205,7 @@
 "principal": [
 220623
 ],
-"lido_em": "2026-12-02"
+"lido_em": "2026-12-10"
 },
 "2660934": {
 "sigla": "PL 6038/2026",
@@ -30377,6 +30377,23 @@
 178829
 ],
 "lido_em": "2026-12-09"
+},
+"2662555": {
+"sigla": "PL 6146/2026",
+"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para estabelecer garantias de encaminhamento profissional protegido, reconhecimento de competências e acompanhamento da permanência no trabalho de mulheres em situação de violência doméstica e familiar.",
+"apresentacao": "2026-12-07",
+"situacao": "",
+"data_situacao": "2026-12-07",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+153423
+],
+"principal": [
+153423
+],
+"lido_em": "2026-12-10"
 }
 },
 "deputados": {

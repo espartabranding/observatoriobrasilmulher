@@ -1,5 +1,95 @@
 [
  {
+  "id": "acd9108143",
+  "grupo": "cd9108143d7c",
+  "e": "P",
+  "img": "r-co",
+  "iso": "2026-12-09T20:48:48+00:00",
+  "date": "9 dez 2026",
+  "h": "Comissão do Senado aprova projeto que torna imprescritível crime de estupro e feminicídio",
+  "t": "Notícia publicada por Amazonas Atual em 9 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/politica/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis/"
+   ],
+   [
+    "IstoÉ",
+    "https://istoe.com.br/senado-aprova-estupro-feminicidio-imprescritiveis"
+   ],
+   [
+    "Amazonas Atual",
+    "https://amazonasatual.com.br/comissao-do-senado-aprova-projeto-que-torna-imprescritivel-crime-de-estupro-e-feminicidio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T00:55:00.406357+00:00",
+  "uf": [
+   "DF"
+  ]
+ },
+ {
+  "id": "a375bc6e71",
+  "grupo": "375bc6e712ae",
+  "e": "N",
+  "img": "delegacia-viatura",
+  "iso": "2026-12-09T17:28:14+00:00",
+  "date": "9 dez 2026",
+  "h": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+  "t": "Notícia publicada por TNH1 em 9 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-congresso/ccj-aprova-projeto-que-acaba-com-prazo-para-punir-estupro-e-feminicidio/"
+   ],
+   [
+    "O Sul",
+    "https://www.osul.com.br/senado-aprova-projeto-que-acaba-com-o-prazo-para-punir-crimes-de-estupro-e-feminicidio/"
+   ],
+   [
+    "TNH1",
+    "https://www.tnh1.com.br/noticia/nid/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T00:55:00.406357+00:00"
+ },
+ {
+  "id": "aa9edfe2fc",
+  "grupo": "a9edfe2fcf6e",
+  "e": "L",
+  "img": "r-nordeste",
+  "iso": "2026-12-09T13:13:43+00:00",
+  "date": "9 dez 2026",
+  "h": "Supremo da Espanha confirma absolvição de Daniel Alves em caso de estupro",
+  "t": "Notícia publicada por Agora RN em 9 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "IstoÉ",
+    "https://istoe.com.br/justica-espanha-confirma-absolvicao-daniel-alves-2026"
+   ],
+   [
+    "A Gazeta (ES)",
+    "https://www.agazeta.com.br/futebol/supremo-tribunal-da-espanha-confirma-absolvicao-de-daniel-alves-em-caso-de-estupro-1226"
+   ],
+   [
+    "Agora RN",
+    "https://agorarn.com.br/mundo/supremo-espanha-confirma-absolvicao-daniel-alves/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T00:55:00.406357+00:00",
+  "uf": [
+   "RN"
+  ]
+ },
+ {
   "id": "af5c516448",
   "grupo": "f5c516448ae1",
   "e": "A",
@@ -8319,99 +8409,5 @@
   "uf": [
    "AC"
   ]
- },
- {
-  "id": "a0a1eb7b9a",
-  "grupo": "0a1eb7b9a3a2",
-  "e": "A",
-  "img": "tse",
-  "iso": "2026-10-25T17:19:47+00:00",
-  "date": "25 out 2026",
-  "h": "Três pessoas, incluindo dois adolescentes, são levadas à delegacia por boca de urna em Hidrolândia",
-  "t": "Notícia publicada por Mais Goiás em 25 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/cidades/boca-de-urna-hidrolandia-adolescentes-conduzidos/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T18:25:35.748572+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "aa0ca6d804",
-  "grupo": "a0ca6d804fa1",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-10-25T17:03:18+00:00",
-  "date": "25 out 2026",
-  "h": "Mulher esfaqueada por ex-companheiro morre em um hospital na Região dos Lagos",
-  "t": "Notícia publicada por O Globo em 25 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Extra",
-    "https://extra.globo.com/rio/casos-de-policia/noticia/2026/10/morre-mulher-esfaqueada-por-ex-companheiro-em-hospital-na-regiao-dos-lagos.ghtml"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/rio/noticia/2026/10/25/mulher-esfaqueada-por-ex-companheiro-morre-em-um-hospital-na-regiao-dos-lagos.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T06:13:19.465570+00:00"
- },
- {
-  "id": "a14fb90813",
-  "grupo": "14fb908131ee",
-  "e": "N",
-  "img": "r-co",
-  "iso": "2026-10-25T16:20:50+00:00",
-  "date": "25 out 2026",
-  "h": "Funcionária reage a tentativa de estupro, toma faca de suspeito e o mata em sorveteria de Goiás",
-  "t": "Notícia publicada por Jornal Opção (GO) em 25 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/cidades/aparecida-de-goiania/funcionaria-reage-a-tentativa-de-estupro-toma-faca-do-agressor-e-o-mata-em-sorveteria-de-aparecida/"
-   ],
-   [
-    "Jornal Opção (GO)",
-    "https://www.jornalopcao.com.br/ultimas-noticias/funcionaria-reage-a-tentativa-de-estupro-toma-faca-de-suspeito-e-o-mata-em-sorveteria-de-goias-882338/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T21:47:51.542737+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "aa788c646f",
-  "grupo": "a788c646fc04",
-  "e": "P",
-  "img": "f-senado-cupula",
-  "iso": "2026-10-25T15:31:08+00:00",
-  "date": "25 out 2026",
-  "h": "Em Portugal, adolescente que apoia Lula é agredida na votação em Lisboa",
-  "t": "Notícia publicada por O Globo em 25 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/blogs/portugal-giro/post/2026/10/adolescente-que-apoia-lula-e-agredida-na-votacao-em-lisboa.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-25T18:25:35.748572+00:00"
  }
 ]
