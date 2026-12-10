@@ -1,5 +1,75 @@
 [
  {
+  "id": "a3e20863ca",
+  "grupo": "3e20863ca3de",
+  "e": "P",
+  "img": "f-planalto-reflexo",
+  "iso": "2026-12-10T13:25:30+00:00",
+  "date": "10 dez 2026",
+  "h": "Emenda protege liberdade religiosa em projeto sobre maus-tratos de animais",
+  "t": "Notícia publicada por Agência Senado em 10 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/10/emenda-protege-liberdade-religiosa-em-projeto-sobre-maus-tratos-de-animais"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T15:23:15.745137+00:00",
+  "uf": [
+   "RS",
+   "SE"
+  ]
+ },
+ {
+  "id": "afad2b8103",
+  "grupo": "fad2b81033de",
+  "e": "L",
+  "img": "hmib-maternidade",
+  "iso": "2026-12-10T13:05:48+00:00",
+  "date": "10 dez 2026",
+  "h": "Justiça condena hospitais de Guarapuava a indenizar paciente vítima de violência obstétrica",
+  "t": "Notícia publicada por Defensoria Pública – Paraná em 10 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Defensoria Pública – Paraná",
+    "https://www.defensoriapublica.pr.def.br/Noticia/Justica-condena-hospitais-de-Guarapuava-a-indenizar-paciente-vitima-de-violencia-obstetrica"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T15:23:15.745137+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
+  "id": "a596daa543",
+  "grupo": "596daa543bce",
+  "e": "A",
+  "img": "cmb-brinquedoteca",
+  "iso": "2026-12-09T20:55:50+00:00",
+  "date": "9 dez 2026",
+  "h": "Recomendação do MP do Ceará garante reforço na estrutura de proteção de crianças e adolescentes em Capistrano",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 9 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/recomendacao-do-mp-do-ceara-garante-reforco-na-estrutura-de-protecao-de-criancas-e-adolescentes-em-capistrano/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-10T15:23:15.745137+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
   "id": "acd9108143",
   "grupo": "cd9108143d7c",
   "e": "P",
@@ -8325,89 +8395,6 @@
   "criado_em": "2026-10-26T16:49:40.041320+00:00",
   "uf": [
    "MA"
-  ]
- },
- {
-  "id": "a04c0d1d30",
-  "grupo": "04c0d1d30658",
-  "e": "P",
-  "img": "congresso-noite",
-  "iso": "2026-10-26T13:30:09+00:00",
-  "date": "26 out 2026",
-  "h": "Adolescentes menores de 15 anos serão proibidos de usar bicicletas elétricas, prevê Projeto de Lei em análise no Congresso",
-  "t": "Notícia publicada por Banda B em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Banda B",
-    "https://www.bandab.com.br/transito/adolescentes-menores-de-15-anos-serao-proibidos-de-usar-bicicletas-eletricas-preve-projeto-de-lei-em-analise-no-congresso/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T16:49:40.041320+00:00"
- },
- {
-  "id": "a623da2055",
-  "grupo": "623da2055a4e",
-  "e": "L",
-  "img": "f-stj-ipes",
-  "iso": "2026-10-26T08:30:31+00:00",
-  "date": "26 out 2026",
-  "h": "Overkill em casos de feminicídio – parte 2",
-  "t": "Notícia publicada por JOTA em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "JOTA",
-    "https://www.jota.info/opiniao-e-analise/colunas/direito-dos-grupos-vulneraveis/overkill-em-casos-de-feminicidio-parte-2"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T16:49:40.041320+00:00"
- },
- {
-  "id": "addf29ed97",
-  "grupo": "ddf29ed97dc2",
-  "e": "A",
-  "img": "cmb-brinquedoteca",
-  "iso": "2026-10-26T03:14:24+00:00",
-  "date": "26 out 2026",
-  "h": "Em Portugal, adolescente brasileira é agredida com um soco por apoiador de Bolsonaro",
-  "t": "Notícia publicada por O Sul em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Sul",
-    "https://www.osul.com.br/em-portugal-adolescente-brasileira-e-agredida-com-um-soco-por-apoiador-de-bolsonaro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T06:13:19.465570+00:00"
- },
- {
-  "id": "a5782030ed",
-  "grupo": "5782030ed1b7",
-  "e": "N",
-  "img": "r-norte",
-  "iso": "2026-10-26T01:26:37+00:00",
-  "date": "25 out 2026",
-  "h": "Caseiro é assassinado após discussão com avô da namorada em ramal no Acre",
-  "t": "Notícia publicada por ac24horas em 25 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ac24horas",
-    "https://ac24horas.com/2026/10/25/caseiro-e-assassinado-apos-discussao-com-avo-da-namorada-em-ramal-no-acre/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T06:13:19.465570+00:00",
-  "uf": [
-   "AC"
   ]
  }
 ]
