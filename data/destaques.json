@@ -1,5 +1,55 @@
 [
  {
+  "id": "a5f8c42acd",
+  "grupo": "5f8c42acdd70",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2026-12-10T22:35:12+00:00",
+  "date": "10 dez 2026",
+  "h": "MP do Ceará visita instalações de novo espaço para acolhimento de crianças e adolescentes no bairro Papicu, em Fortaleza",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 10 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/mp-do-ceara-visita-instalacoes-de-novo-espaco-para-acolhimento-de-criancas-e-adolescentes-no-bairro-papicu-em-fortaleza/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-11T08:04:58.169933+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "ab9339902d",
+  "grupo": "b9339902d72e",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-12-10T21:00:19+00:00",
+  "date": "10 dez 2026",
+  "h": "Mulher é presa suspeita de matar homem por engano ao confundi-lo com assassino de seu sobrinho",
+  "t": "Notícia publicada por Roraima em Tempo em 10 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha BV",
+    "https://www.folhabv.com.br/policia/mulher-suspeita-de-matar-homem-por-engano-ao-confundi-lo-com-assassino-de-sobrinho-e-presa/"
+   ],
+   [
+    "Roraima em Tempo",
+    "https://roraimaemtempo.com.br/policia/mulher-e-presa-suspeita-de-matar-homem-por-engano-ao-confundi-lo-com-assassino-de-seu-sobrinho/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-11T08:04:58.169933+00:00",
+  "uf": [
+   "RR"
+  ]
+ },
+ {
   "id": "a3e20863ca",
   "grupo": "3e20863ca3de",
   "e": "P",
@@ -45,6 +95,30 @@
   "uf": [
    "PR"
   ]
+ },
+ {
+  "id": "a4de74fcc1",
+  "grupo": "4de74fcc12a5",
+  "e": "P",
+  "img": "f-senado-cupula",
+  "iso": "2026-12-10T03:41:00+00:00",
+  "date": "10 dez 2026",
+  "h": "Câmara aprova perda automática de cargo público em casos de condenação por estupro",
+  "t": "Notícia publicada por Agência Câmara de Notícias em 10 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Câmara de Notícias",
+    "https://www.camara.leg.br/noticias/1328059-camara-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao-por-estupro"
+   ],
+   [
+    "O Sul",
+    "https://www.osul.com.br/camara-dos-deputados-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao-por-estupro/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-11T08:04:58.169933+00:00"
  },
  {
   "id": "a596daa543",
@@ -8206,195 +8280,6 @@
   "criado_em": "2026-10-27T15:53:55.705745+00:00",
   "uf": [
    "GO"
-  ]
- },
- {
-  "id": "a4f3f5cbfb",
-  "grupo": "4f3f5cbfb538",
-  "e": "I",
-  "img": "cmb-recepcao",
-  "iso": "2026-10-27T00:40:01+00:00",
-  "date": "26 out 2026",
-  "h": "Maus-tratos a filhotes mobilizam busca por abrigo em Manaus",
-  "t": "Notícia publicada por A Crítica (AM) em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Crítica (AM)",
-    "https://www.acritica.com/geral/maus-tratos-a-filhotes-mobilizam-busca-por-abrigo-em-manaus/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T01:29:44.982199+00:00",
-  "uf": [
-   "AM"
-  ]
- },
- {
-  "id": "a10dc7cefd",
-  "grupo": "10dc7cefd56b",
-  "e": "P",
-  "img": "f-alepe-sergipe",
-  "iso": "2026-10-26T22:25:20+00:00",
-  "date": "26 out 2026",
-  "h": "Câmara de Marília aprova Comissão Processante contra vereador Júnior Féfin após vídeo com agressão a companheira",
-  "t": "Notícia publicada por g1 em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/bauru-marilia/noticia/2026/10/26/camara-de-marilia-aprova-comissao-processante-contra-vereador-junior-fefin-apos-video-com-agressao-a-companheira.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T01:29:44.982199+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a0926854f2",
-  "grupo": "0926854f2c72",
-  "e": "A",
-  "img": "conselho-tutelar-casarao",
-  "iso": "2026-10-26T20:07:29+00:00",
-  "date": "26 out 2026",
-  "h": "Tortura de bebê: casal apagava mensagens sobre agressões, diz MP; mãe está no 'presídio dos famosos'",
-  "t": "Notícia publicada por g1 em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/10/26/tortura-de-bebe-casal-apagava-mensagens-sobre-agressoes-diz-mp-mae-esta-no-presidio-dos-famosos.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T21:39:42.015675+00:00",
-  "uf": [
-   "RR",
-   "SP"
-  ]
- },
- {
-  "id": "ae97f7f1c5",
-  "grupo": "e97f7f1c5659",
-  "e": "I",
-  "img": "r-co",
-  "iso": "2026-10-26T19:38:52+00:00",
-  "date": "26 out 2026",
-  "h": "Mulher com deficiência intelectual de Várzea Grande está desaparecida há 7 dias",
-  "t": "Notícia publicada por g1 em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mt/mato-grosso/noticia/2026/10/26/mulher-com-deficiencia-intelectual-de-varzea-grande-esta-desaparecida-ha-7-dias.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T21:39:42.015675+00:00",
-  "uf": [
-   "MT"
-  ]
- },
- {
-  "id": "a4af32ecdd",
-  "grupo": "4af32ecdd603",
-  "e": "P",
-  "img": "r-norte",
-  "iso": "2026-10-26T18:34:00+00:00",
-  "date": "26 out 2026",
-  "h": "Porto Velho Institui o Protocolo Municipal de Prevenção ao Feminicídio \"Professora Juliana Mattos de Lima Santiago\"",
-  "t": "Notícia publicada por Rondoniagora em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Rondoniagora",
-    "https://www.rondoniagora.com/politica/porto-velho-institui-o-protocolo-municipal-de-prevencao-ao-feminicidio-professora-juliana-mattos-de-lima-santiago"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T21:39:42.015675+00:00",
-  "uf": [
-   "RO"
-  ]
- },
- {
-  "id": "a1ed8fb21e",
-  "grupo": "1ed8fb21e668",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-10-26T17:33:07+00:00",
-  "date": "26 out 2026",
-  "h": "Painel BI Clássico – Órfãos do Feminicídio",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/painel-bi-e-visualizacao-3d-orfaos-do-feminicidio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T15:53:55.705745+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "a6f5c03949",
-  "grupo": "6f5c039490b5",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-10-26T17:26:29+00:00",
-  "date": "26 out 2026",
-  "h": "Homem é preso suspeito de agredir e ameaçar de morte companheira em Santa Cruz",
-  "t": "Notícia publicada por Tribuna do Norte (RN) em 26 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/homem-e-preso-agredir-e-ameacar-companheira/"
-   ],
-   [
-    "Tribuna do Norte (RN)",
-    "https://tribunadonorte.com.br/policia/homem-e-preso-suspeito-de-agredir-e-ameacar-de-morte-companheira-em-santa-cruz/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T01:29:44.982199+00:00",
-  "uf": [
-   "RN"
-  ]
- },
- {
-  "id": "aee243d547",
-  "grupo": "ee243d5472bc",
-  "e": "A",
-  "img": "r-nordeste",
-  "iso": "2026-10-26T16:17:36+00:00",
-  "date": "26 out 2026",
-  "h": "Suspeito de abuso sexual infantil é preso em operação no Maranhão",
-  "t": "Notícia publicada por O Imparcial em 26 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Imparcial",
-    "https://oimparcial.com.br/brasil/2026/10/suspeito-de-abuso-sexual-infantil-e-preso-em-operacao-no-maranhao/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-26T16:49:40.041320+00:00",
-  "uf": [
-   "MA"
   ]
  }
 ]

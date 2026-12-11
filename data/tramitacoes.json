@@ -1,6 +1,18 @@
 {
  "pl-896-2023": [
   {
+   "data": "2026-12-10",
+   "orgao": "PLEN",
+   "situacao": "Aguardando Deliberação",
+   "despacho": "Matéria não apreciada em face do encerramento da Sessão."
+  },
+  {
+   "data": "2026-12-10",
+   "orgao": "MESA",
+   "situacao": "Aguardando Deliberação",
+   "despacho": "Apresentação do REQ n. 4657/2026 (Requerimento de Apensação), pela Deputada Greyce Elias (PL/MG), que \"Requer o apensamento do Projeto de Lei nº 6239/ 2026 ao Projeto de Lei nº 896/ 2023, por tratarem de matérias correlatas\"."
+  },
+  {
    "data": "2026-12-09",
    "orgao": "PLEN",
    "situacao": "Aguardando Deliberação",
@@ -59,18 +71,6 @@
    "orgao": "CSPCCO",
    "situacao": "Aguardando Deliberação",
    "despacho": "Aprovado o requerimento nº 308/2026,do Sr. Capitão Alden que requer a apresentação de Emenda de Plenário ao Projeto de Lei nº 896, de 2023."
-  },
-  {
-   "data": "2026-07-07",
-   "orgao": "MESA",
-   "situacao": "Aguardando Deliberação",
-   "despacho": "Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pela Deputada Tabata Amaral (PSB/SP)."
-  },
-  {
-   "data": "2026-07-06",
-   "orgao": "CSPCCO",
-   "situacao": "Aguardando Deliberação",
-   "despacho": "Apresentação do REQ n. 308/2026 (Requerimento (Outros)), pelo Deputado Capitão Alden (PL/BA), que \"Requer a apresentação de Emenda de Plenário ao Projeto de Lei nº 896, de 2023\"."
   }
  ]
 }
