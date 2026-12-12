@@ -1,5 +1,74 @@
 [
  {
+  "id": "a74070a9b6",
+  "grupo": "74070a9b677f",
+  "e": "L",
+  "img": "f-stj-sede",
+  "iso": "2026-12-11T17:43:43+00:00",
+  "date": "11 dez 2026",
+  "h": "MP denuncia homem que atirou contra o próprio filho e tentou matar a ex-companheira no bairro de Fátima, em Fortaleza",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 11 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/mp-denuncia-homem-que-atirou-contra-o-proprio-filho-e-tentou-matar-a-ex-companheira-no-bairro-de-fatima-em-fortaleza/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-12T03:22:36.221209+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "ab98972088",
+  "grupo": "b98972088318",
+  "e": "L",
+  "img": "f-stj-ipes",
+  "iso": "2026-12-11T15:56:35+00:00",
+  "date": "11 dez 2026",
+  "h": "Justiça recebe denúncia do MP contra motorista com indícios de embriaguez envolvido em acidente que matou criança em Icó",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 11 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/justica-recebe-denuncia-do-mp-contra-motorista-com-indicios-de-embriaguez-envolvido-em-acidente-que-matou-crianca-em-ico/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-12T03:22:36.221209+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "adf68ddf4f",
+  "grupo": "df68ddf4f34d",
+  "e": "A",
+  "img": "balanco-ninho",
+  "iso": "2026-12-11T15:35:28+00:00",
+  "date": "11 dez 2026",
+  "h": "CAJARI – MPMA apresenta projeto de proteção de crianças e adolescentes",
+  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 11 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPMA – Ministério Público Maranhão",
+    "https://www.mpma.mp.br/cajari-mpma-apresenta-projeto-de-protecao-de-criancas-e-adolescentes/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-12T03:22:36.221209+00:00",
+  "uf": [
+   "MA"
+  ]
+ },
+ {
   "id": "a5f8c42acd",
   "grupo": "5f8c42acdd70",
   "e": "A",
@@ -8024,262 +8093,6 @@
   "criado_em": "2026-10-28T21:39:42.080126+00:00",
   "uf": [
    "RJ"
-  ]
- },
- {
-  "id": "a436dc3cd0",
-  "grupo": "436dc3cd0dcf",
-  "e": "L",
-  "img": "r-norte",
-  "iso": "2026-10-28T00:20:28+00:00",
-  "date": "27 out 2026",
-  "h": "PC-AM prende dois homens condenados por estupro e estupro de vulnerável em Parintins",
-  "t": "Notícia publicada por A Crítica (AM) em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Crítica (AM)",
-    "https://www.acritica.com/policia/pc-am-prende-dois-homens-condenados-por-estupro-e-estupro-de-vulneravel-em-parintins/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T00:32:30.350170+00:00",
-  "uf": [
-   "AM"
-  ]
- },
- {
-  "id": "a3048060fa",
-  "grupo": "3048060fa502",
-  "e": "A",
-  "img": "balanco-ninho",
-  "iso": "2026-10-28T00:12:02+00:00",
-  "date": "27 out 2026",
-  "h": "Menina de 12 anos é extorquida e paga mais de R$ 8 mil após ameaça com foto de IA",
-  "t": "Notícia publicada por A Tarde em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Tarde",
-    "https://atarde.com.br/policia/menina-de-12-anos-e-extorquida-e-paga-mais-de-r-8-mil-apos-ameaca-com-foto-de-ia-1407370"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T00:32:30.350170+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "afdb340bfe",
-  "grupo": "fdb340bfe88a",
-  "e": "E",
-  "img": "r-sul",
-  "iso": "2026-10-28T00:09:18+00:00",
-  "date": "27 out 2026",
-  "h": "Parceria em SC busca ajudar mulheres vítimas de violência a conquistar independência financeira",
-  "t": "Notícia publicada por NSC Total (SC) em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "NSC Total (SC)",
-    "https://www.nsctotal.com.br/cotidiano/parceria-em-sc-busca-ajudar-mulheres-vitimas-de-violencia-a-conquistar-independencia-financeira"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T06:52:58.218777+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a1e2d8d116",
-  "grupo": "1e2d8d116e13",
-  "e": "T",
-  "img": "r-nordeste",
-  "iso": "2026-10-27T23:12:34+00:00",
-  "date": "27 out 2026",
-  "h": "‘Em estado de choque’, diz mãe de uma das vítimas do acidente na BR-230 entre van e caminhonete na PB; mulher havia perdido a mãe dois dias antes",
-  "t": "Notícia publicada por g1 em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pb/paraiba/noticia/2026/10/27/em-estado-de-choque-diz-mae-de-uma-das-vitimas-do-acidente-na-br-230-entre-van-e-caminhonete-na-pb.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T06:52:58.218777+00:00",
-  "uf": [
-   "PB"
-  ]
- },
- {
-  "id": "a55ff1edde",
-  "grupo": "55ff1edde4cc",
-  "e": "L",
-  "img": "f-tjsp",
-  "iso": "2026-10-27T21:32:00+00:00",
-  "date": "27 out 2026",
-  "h": "Gasto público voltado às mulheres poderá ser destacado na lei orçamentária",
-  "t": "Notícia publicada por Agência Senado em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/materias/2026/10/27/gasto-publico-voltado-as-mulheres-podera-ser-destacado-na-lei-orcamentaria"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T00:32:30.350170+00:00",
-  "uf": [
-   "RJ",
-   "TO"
-  ]
- },
- {
-  "id": "af649bdce9",
-  "grupo": "f649bdce9d7e",
-  "e": "A",
-  "img": "r-co",
-  "iso": "2026-10-27T20:23:00+00:00",
-  "date": "27 out 2026",
-  "h": "Com 20 protegidos em MS, rede une órgãos contra ameaças de morte a crianças",
-  "t": "Notícia publicada por Campo Grande News (MS) em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Campo Grande News (MS)",
-    "https://www.campograndenews.com.br/brasil/cidades/com-20-protegidos-em-ms-rede-une-orgaos-contra-ameacas-de-morte-a-criancas"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T20:42:45.717395+00:00",
-  "uf": [
-   "MS"
-  ]
- },
- {
-  "id": "a5966d2061",
-  "grupo": "5966d20617b4",
-  "e": "A",
-  "img": "conselho-tutelar-sede",
-  "iso": "2026-10-27T19:53:03+00:00",
-  "date": "27 out 2026",
-  "h": "MPDFT lança 3ª edição de cartilha sobre fluxo de acolhimento de crianças e adolescentes",
-  "t": "Notícia publicada por MPDFT – Ministério Público Distrito Federal em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPDFT – Ministério Público Distrito Federal",
-    "https://www.mpdft.mp.br/portal/index.php/comunicacao-menu/sala-de-imprensa/noticias/noticias-2026/18315-mpdft-lanca-3-edicao-de-cartilha-sobre-fluxo-de-acolhimento-de-criancas-e-adolescentes"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T20:42:45.717395+00:00"
- },
- {
-  "id": "aa8e14226c",
-  "grupo": "a8e14226c458",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-10-27T16:07:10+00:00",
-  "date": "27 out 2026",
-  "h": "Mulher é agredida e suspeito ameaça policiais durante ocorrência em Parnamirim",
-  "t": "Notícia publicada por Tribuna do Norte (RN) em 27 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/mulher-agredida-e-suspeito-ameaca-policiais/"
-   ],
-   [
-    "Tribuna do Norte (RN)",
-    "https://tribunadonorte.com.br/policia/mulher-e-agredida-e-suspeito-ameaca-policiais-durante-ocorrencia-em-parnamirim/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T06:52:58.218777+00:00"
- },
- {
-  "id": "a687f93140",
-  "grupo": "687f9314068f",
-  "e": "L",
-  "img": "f-tjdft",
-  "iso": "2026-10-27T13:56:07+00:00",
-  "date": "27 out 2026",
-  "h": "Equipamentos de informática são doados a Conselhos Tutelares de Caucaia após acordos com o MP",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/equipamentos-de-informatica-sao-doados-a-conselhos-tutelares-de-caucaia-apos-acordos-com-o-mp/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T20:42:45.717395+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "af943970bf",
-  "grupo": "f943970bf57f",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-10-27T12:32:03+00:00",
-  "date": "27 out 2026",
-  "h": "PMCE prende homem em flagrante por violência doméstica em Fortaleza",
-  "t": "Notícia publicada por Governo do Ceará – Notícias em 27 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Ceará – Notícias",
-    "https://www.ce.gov.br/2026/10/27/pmce-prende-homem-em-flagrante-por-violencia-domestica-em-fortaleza/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T15:53:55.705745+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a79ec85527",
-  "grupo": "79ec85527688",
-  "e": "S",
-  "img": "f-biblioteca-nacional",
-  "iso": "2026-10-27T12:24:15+00:00",
-  "date": "27 out 2026",
-  "h": "MPGO investiga suspeita de violência sexual contra mulheres por ex-líder espírita em Goiânia",
-  "t": "Notícia publicada por Jornal Opção (GO) em 27 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/distrito-federal/entorno/mpgo-investiga-lider-espirita-acusado-de-violencia-sexual-contra-mulheres"
-   ],
-   [
-    "Jornal Opção (GO)",
-    "https://www.jornalopcao.com.br/justica/mpgo-investiga-suspeita-de-violencia-sexual-contra-mulheres-por-ex-lider-espirita-em-goiania-882861/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-27T15:53:55.705745+00:00",
-  "uf": [
-   "GO"
   ]
  }
 ]
