@@ -1,5 +1,51 @@
 [
  {
+  "id": "a94d4b0034",
+  "grupo": "94d4b003448f",
+  "e": "P",
+  "img": "r-norte",
+  "iso": "2026-12-13T01:58:48+00:00",
+  "date": "12 dez 2026",
+  "h": "Jornalista defende diversidade de gênero nas redações do Acre e alerta para preconceito",
+  "t": "Notícia publicada por ac24horas em 12 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/12/jornalista-defende-diversidade-de-genero-nas-redacoes-do-acre-e-alerta-para-preconceito/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-13T02:00:47.536455+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "af8dde42d4",
+  "grupo": "f8dde42d4d1e",
+  "e": "N",
+  "img": "r-co",
+  "iso": "2026-12-13T00:00:11+00:00",
+  "date": "12 dez 2026",
+  "h": "André Ganga rebate relatório da Abin e prioriza combate às facções, ao feminicídio e aos crimes virtuais em 2027",
+  "t": "Notícia publicada por Jornal Opção (GO) em 12 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Jornal Opção (GO)",
+    "https://www.jornalopcao.com.br/entrevista/andre-ganga-rebate-relatorio-da-abin-e-prioriza-combate-as-faccoes-ao-feminicidio-e-aos-crimes-virtuais-em-2027-904444/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-13T02:00:47.536455+00:00",
+  "uf": [
+   "GO"
+  ]
+ },
+ {
   "id": "a74070a9b6",
   "grupo": "74070a9b677f",
   "e": "L",
@@ -66,6 +112,29 @@
   "criado_em": "2026-12-12T03:22:36.221209+00:00",
   "uf": [
    "MA"
+  ]
+ },
+ {
+  "id": "a045f8826f",
+  "grupo": "045f8826f465",
+  "e": "A",
+  "img": "escola-municipal-portao",
+  "iso": "2026-12-11T15:10:00+00:00",
+  "date": "11 dez 2026",
+  "h": "MPT aciona Justiça por tráfico de mulheres para exploração sexual no DF",
+  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 11 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPT – Ministério Público do Trabalho",
+    "https://mpt.mp.br/pgt/noticias/mpt-aciona-justica-por-trafico-de-mulheres-para-exploracao-sexual-no-df"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-13T02:00:47.536455+00:00",
+  "uf": [
+   "CE"
   ]
  },
  {
@@ -7856,243 +7925,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-29T16:56:43.861465+00:00"
- },
- {
-  "id": "ab80ea1dc0",
-  "grupo": "b80ea1dc0239",
-  "e": "A",
-  "img": "escola-entrada",
-  "iso": "2026-10-29T01:48:26.426300+00:00",
-  "date": "28 out 2026",
-  "h": "STJ debate proteção à infância com supremos tribunais de países de língua portuguesa",
-  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "STJ – Superior Tribunal de Justiça",
-    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28102026-STJ-debate-protecao-a-infancia-com-supremos-tribunais-de-paises-de-lingua-portuguesa.aspx"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T01:48:27.095489+00:00"
- },
- {
-  "id": "a16d555167",
-  "grupo": "16d555167839",
-  "e": "A",
-  "img": "creche-refeitorio",
-  "iso": "2026-10-28T23:36:33+00:00",
-  "date": "28 out 2026",
-  "h": "Adolescente de 16 anos denuncia MC Poze por estupro após festa no Rio",
-  "t": "Notícia publicada por CNN Brasil em 28 out 2026 e repercutida por mais 5 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Terra – Nós",
-    "https://www.terra.com.br/noticias/brasil/policia/mc-poze-e-denunciado-por-estupro-de-adolescente-de-16-anos,5ccbb73d79174d6c15186c05f1561cbehbsljuuf.html"
-   ],
-   [
-    "Folha Vitória (ES)",
-    "https://www.folhavitoria.com.br/policia/mc-poze-do-rodo-e-denunciado-por-adolescente-de-16-anos-por-suspeita-de-estupro-e-ameacas/"
-   ],
-   [
-    "Estadão",
-    "https://www.estadao.com.br/brasil/mc-poze-e-investigado-no-rj-por-denuncia-de-estupro-feita-por-adolescente-de-16-anos-npr/"
-   ],
-   [
-    "Diário do Pará",
-    "https://dol.com.br/entretenimento/fama/966881/adolescente-de-16-anos-denuncia-mc-poze-do-rodo-por-estupro-no-rio"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T21:50:20.115865+00:00"
- },
- {
-  "id": "afcec8f6bd",
-  "grupo": "fcec8f6bdd26",
-  "e": "L",
-  "img": "f-palacio-justica",
-  "iso": "2026-10-28T21:20:54+00:00",
-  "date": "28 out 2026",
-  "h": "NEVID/MPES capacita Guarda Municipal de Linhares para atendimento a mulheres em situação de violência",
-  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPES – Ministério Público Espírito Santo",
-    "https://mpes.mp.br/noticias/2026/10/28/nevid-mpes-capacita-guarda-municipal-de-linhares-para-atendimento-a-mulheres-em-situacao-de-violencia/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T21:39:42.080126+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "af67618cd6",
-  "grupo": "f67618cd6ba3",
-  "e": "P",
-  "img": "esplanada-ministerio-bloco",
-  "iso": "2026-10-28T17:48:54+00:00",
-  "date": "28 out 2026",
-  "h": "Governo de RO entrega veículos para ampliar enfrentamento à violência contra a mulher",
-  "t": "Notícia publicada por Governo de RO – Notícias em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo de RO – Notícias",
-    "https://rondonia.ro.gov.br/governo-de-ro-entrega-veiculos-para-ampliar-enfrentamento-a-violencia-contra-a-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T21:39:42.080126+00:00",
-  "uf": [
-   "RO"
-  ]
- },
- {
-  "id": "a56aedc4d3",
-  "grupo": "56aedc4d3094",
-  "e": "L",
-  "img": "f-stf-palacio",
-  "iso": "2026-10-28T16:38:55.683259+00:00",
-  "date": "28 out 2026",
-  "h": "Falta de análise de provas favoráveis à defesa leva STJ a restabelecer a absolvição de réu condenado por estupro",
-  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "STJ – Superior Tribunal de Justiça",
-    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/28102026-Falta-de-analise-de-provas-favoraveis-a-defesa-leva-STJ-a-restabelecer-a-absolvicao-de-reu-condenado-por-estupro-.aspx"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T01:48:27.095489+00:00"
- },
- {
-  "id": "a9e7492275",
-  "grupo": "9e74922750e8",
-  "e": "T",
-  "img": "tecnologia",
-  "iso": "2026-10-28T16:19:25+00:00",
-  "date": "28 out 2026",
-  "h": "Vídeo mostra entregador por aplicativo sendo atropelado por viatura da PM que avançou sinal vermelho; vítima morreu no local",
-  "t": "Notícia publicada por g1 em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pe/pernambuco/bom-dia-pe/noticia/2026/10/28/video-mostra-entregador-por-aplicativo-sendo-atropelado-por-viatura-da-pm-vitima-morreu-no-local.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T16:38:56.333007+00:00",
-  "uf": [
-   "PE"
-  ]
- },
- {
-  "id": "a0ab327ae6",
-  "grupo": "0ab327ae65bb",
-  "e": "I",
-  "img": "cmb-copa",
-  "iso": "2026-10-28T15:03:39+00:00",
-  "date": "28 out 2026",
-  "h": "Carreta da Mamografia amplia acesso à prevenção do câncer de mama na Casa da Mulher Brasileira",
-  "t": "Notícia publicada por Governo do Piauí – Notícias em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Piauí – Notícias",
-    "https://www.pi.gov.br/carreta-da-mamografia-amplia-acesso-a-prevencao-do-cancer-de-mama-na-casa-da-mulher-brasileira/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T16:38:56.333007+00:00",
-  "uf": [
-   "PI"
-  ]
- },
- {
-  "id": "a020ca470f",
-  "grupo": "020ca470f986",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-10-28T13:16:46+00:00",
-  "date": "28 out 2026",
-  "h": "Comunidade terapêutica é interditada em Campina Grande por denúncias de maus-tratos",
-  "t": "Notícia publicada por Jornal da Paraíba em 28 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pb/paraiba/noticia/2026/10/28/comunidade-terapeutica-e-interditada-por-suspeita-de-maus-tratos-contra-internos-em-campina-grande.ghtml"
-   ],
-   [
-    "Jornal da Paraíba",
-    "https://jornaldaparaiba.com.br/cotidiano/comunidade-terapeutica-e-interditada-em-campina-grande-por-denuncias-de-maus-tratos"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T01:48:27.095489+00:00",
-  "uf": [
-   "PB"
-  ]
- },
- {
-  "id": "aadfb7ddeb",
-  "grupo": "adfb7ddeb896",
-  "e": "P",
-  "img": "f-esplanada-noite",
-  "iso": "2026-10-28T12:29:00+00:00",
-  "date": "28 out 2026",
-  "h": "Câmara pode votar hoje projetos sobre proteção às mulheres, segurança em presídios e clima",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 28 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1314437-camara-pode-votar-hoje-projetos-sobre-protecao-as-mulheres-seguranca-em-presidios-e-clima"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T16:38:56.333007+00:00"
- },
- {
-  "id": "a05c8f9158",
-  "grupo": "05c8f9158d0b",
-  "e": "A",
-  "img": "escola-municipal-portao",
-  "iso": "2026-10-28T11:11:22+00:00",
-  "date": "28 out 2026",
-  "h": "Polícia Civil faz operação contra rede de exploração sexual de adolescentes no RJ",
-  "t": "Notícia publicada por CartaCapital em 28 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Extra",
-    "https://extra.globo.com/rio/noticia/2026/10/operacao-da-policia-civil-mira-rede-de-exploracao-sexual-de-adolescentes-no-rio-sargento-da-pm-e-preso.ghtml"
-   ],
-   [
-    "CartaCapital",
-    "https://www.cartacapital.com.br/sociedade/policia-civil-faz-operacao-contra-rede-de-exploracao-sexual-de-adolescentes-no-rj/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-28T21:39:42.080126+00:00",
-  "uf": [
-   "RJ"
-  ]
  }
 ]

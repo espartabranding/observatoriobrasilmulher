@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T03:23:50.100664+00:00",
+ "gerado_em": "2026-12-13T02:02:11.586258+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -689,22 +689,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604997",
    "enquete": "https://www.camara.leg.br/enquetes/2604997",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088735"
-  },
-  {
-   "id": 2482587,
-   "sigla": "PL 167/2025",
-   "ementa": "Dispõe sobre a adequada utilização dos equipamentos dos conselhos tutelares, tais quais de seus veículos automotores, na defesa e promoção dos direitos das crianças e adolescentes.",
-   "apresentacao": "2025-02-03",
-   "situacao": "Pronta para Pauta",
-   "orgao": "CCJC",
-   "data_situacao": "2026-08-14",
-   "andamento": "Parecer do Relator, Dep. Helder Salomão (PT-ES), pela constitucionalidade, juridicidade e técnica legislativa do PL 167/2025, na forma do Substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482587",
-   "enquete": "https://www.camara.leg.br/enquetes/2482587",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850318"
   },
   {
    "id": 2646828,
@@ -6865,22 +6849,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635683",
    "enquete": "https://www.camara.leg.br/enquetes/2635683",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154286"
-  },
-  {
-   "id": 2596460,
-   "sigla": "PL 6400/2025",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer rito de urgência nos casos de descumprimento de medidas protetivas de urgência, aperfeiçoar mecanismos de prevenção ao feminicídio e determinar a análise imediata de risco e a retirada de armas de fogo do agressor.",
-   "apresentacao": "2025-12-15",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-08-14",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Segurança Pública e Combate ao Crime Organizado Publicado em avulso e no DCD de 15/08/2026, Letra A.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596460",
-   "enquete": "https://www.camara.leg.br/enquetes/2596460",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067263"
   },
   {
    "id": 2612930,
