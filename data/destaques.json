@@ -1,5 +1,74 @@
 [
  {
+  "id": "a4187b7010",
+  "grupo": "4187b701051c",
+  "e": "N",
+  "img": "viaturas-policia-civil",
+  "iso": "2026-12-14T00:57:00+00:00",
+  "date": "13 dez 2026",
+  "h": "Subtenente de folga é denunciado por importunação sexual contra PM na Capital",
+  "t": "Notícia publicada por Campo Grande News (MS) em 13 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Campo Grande News (MS)",
+    "https://www.campograndenews.com.br/cidades/capital/subtenente-de-folga-e-denunciado-por-importunacao-sexual-contra-pm-na-capital"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-14T01:54:43.073563+00:00",
+  "uf": [
+   "MS"
+  ]
+ },
+ {
+  "id": "acec8349f8",
+  "grupo": "cec8349f8713",
+  "e": "P",
+  "img": "f-senado-plenario",
+  "iso": "2026-12-13T23:28:19+00:00",
+  "date": "13 dez 2026",
+  "h": "A favorita de Lula para o Ministério das Mulheres",
+  "t": "Notícia publicada por O Sul em 13 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Sul",
+    "https://www.osul.com.br/a-favorita-de-lula-para-o-ministerio-das-mulheres/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-14T01:54:43.073563+00:00",
+  "uf": [
+   "MS"
+  ]
+ },
+ {
+  "id": "a29bec179d",
+  "grupo": "29bec179d093",
+  "e": "N",
+  "img": "deam-viatura-df",
+  "iso": "2026-12-13T17:44:10+00:00",
+  "date": "13 dez 2026",
+  "h": "Polícia de SP prende suspeito de tentativa de feminicídio contra jovem de 19 anos",
+  "t": "Notícia publicada por Agência SP em 13 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-prende-suspeito-de-tentativa-de-feminicidio-contra-jovem-de-19-anos/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-14T01:54:43.073563+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "a94d4b0034",
   "grupo": "94d4b003448f",
   "e": "P",
@@ -7614,316 +7683,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-10-31T15:45:40.814573+00:00"
- },
- {
-  "id": "a64c9676e5",
-  "grupo": "64c9676e55f0",
-  "e": "N",
-  "img": "r-norte",
-  "iso": "2026-10-30T00:13:19+00:00",
-  "date": "29 out 2026",
-  "h": "Homem é morto com tiro na cabeça e mulher fica gravemente ferida em ataque no Taquari",
-  "t": "Notícia publicada por ac24horas em 29 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/10/noticias/policia/homem-e-morto-com-tiro-na-cabeca-e-mulher-fica-ferida-durante-ataque-em-rio-branco/"
-   ],
-   [
-    "ac24horas",
-    "https://ac24horas.com/2026/10/29/homem-e-morto-com-tiro-na-cabeca-e-mulher-fica-gravemente-ferida-em-ataque-no-taquari/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T21:30:37.250713+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a12287a2c5",
-  "grupo": "12287a2c5cd5",
-  "e": "L",
-  "img": "forum-sao-carlos",
-  "iso": "2026-10-29T23:09:11+00:00",
-  "date": "29 out 2026",
-  "h": "TSE barra candidatura de condenado por violência contra mulher em decisão histórica",
-  "t": "Notícia publicada por Terra – Nós em 29 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Terra – Nós",
-    "https://www.terra.com.br/noticias/brasil/politica/tse-barra-candidatura-de-condenado-por-violencia-contra-mulher-em-decisao-historica,06714c0aa09ac5e389e7ca954fc58b675ekcjl6u.html"
-   ],
-   [
-    "IstoÉ",
-    "https://istoe.com.br/tse-barra-candidatura-condenado-violencia-contra-mulher"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T15:45:40.814573+00:00"
- },
- {
-  "id": "a040ec9199",
-  "grupo": "040ec9199654",
-  "e": "L",
-  "img": "cmb-sala-audiencias",
-  "iso": "2026-10-29T22:56:44+00:00",
-  "date": "29 out 2026",
-  "h": "MP vai denunciar namorada de motorista do Porsche por falso testemunho",
-  "t": "Notícia publicada por CNN Brasil em 29 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/nacional/sudeste/sp/mp-vai-denunciar-namorada-de-motorista-do-porsche-por-falso-testemunho/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T01:58:18.788158+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a516ddfc85",
-  "grupo": "516ddfc85144",
-  "e": "P",
-  "img": "r-norte",
-  "iso": "2026-10-29T22:13:47+00:00",
-  "date": "29 out 2026",
-  "h": "Professora é afastada após defender violência sexual contra filhos de eleitores de Lula",
-  "t": "Notícia publicada por Portal SelesNafes em 29 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/politica/professora-filho-eleitor-lula.html"
-   ],
-   [
-    "Portal SelesNafes",
-    "https://selesnafes.com/2026/10/professora-e-afastada-apos-defender-violencia-sexual-contra-filhos-de-eleitores-de-lula/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T19:59:13.602702+00:00",
-  "uf": [
-   "PA"
-  ]
- },
- {
-  "id": "a095a7f680",
-  "grupo": "095a7f6801c0",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-10-29T20:20:39+00:00",
-  "date": "29 out 2026",
-  "h": "Homem é preso por importunação sexual dentro de ônibus no Recife",
-  "t": "Notícia publicada por Jornal do Commercio (PE) em 29 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha de Pernambuco",
-    "https://www.folhape.com.br/noticias/homem-e-preso-por-importunacao-sexual-contra-passageira-dentro-de/521439/"
-   ],
-   [
-    "Jornal do Commercio (PE)",
-    "https://jc.uol.com.br/colunas/seguranca/2026/10/29/homem-e-preso-por-importunacao-sexual-dentro-de-onibus-no-recife.html"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T01:36:50.674241+00:00",
-  "uf": [
-   "PE"
-  ]
- },
- {
-  "id": "ac9403f3a4",
-  "grupo": "c9403f3a485e",
-  "e": "N",
-  "img": "r-norte",
-  "iso": "2026-10-29T18:27:34+00:00",
-  "date": "29 out 2026",
-  "h": "Polícia Civil prende 4 homens por violência doméstica em Manaus",
-  "t": "Notícia publicada por Amazonas Atual em 29 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secom Bahia",
-    "http://www.ba.gov.br/comunicacao/noticias/2026-10/385081/policia-civil-prende-121-homens-por-violencia-domestica-em-outubro"
-   ],
-   [
-    "Amazonas Atual",
-    "https://amazonasatual.com.br/policia-civil-prende-4-homens-por-violencia-domestica-em-manaus/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T21:50:20.115865+00:00",
-  "uf": [
-   "AM"
-  ]
- },
- {
-  "id": "af90b59bc0",
-  "grupo": "f90b59bc0bea",
-  "e": "L",
-  "img": "leis",
-  "iso": "2026-10-29T17:09:21+00:00",
-  "date": "29 out 2026",
-  "h": "Homem acusado de feminicídio de professora vai a júri na próxima terça-feira (03/11)",
-  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 29 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPES – Ministério Público Espírito Santo",
-    "https://mpes.mp.br/noticias/2026/10/29/homem-acusado-de-feminicidio-de-professora-vai-a-juri-na-proxima-terca-feira-03-11/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T01:58:18.788158+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "a1727d1229",
-  "grupo": "1727d122968c",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-10-29T16:56:43.192652+00:00",
-  "date": "29 out 2026",
-  "h": "ÁUDIO: Operação Mulher Segura registra 647 prisões na Bahia e reforça combate à violência contra mulheres",
-  "t": "Notícia publicada por Secom Bahia em 29 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secom Bahia",
-    "http://www.ba.gov.br/comunicacao/noticias/2026-10/385067/audio-operacao-mulher-segura-registra-647-prisoes-na-bahia-e-reforca"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T16:56:43.861465+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "ae82b0cbae",
-  "grupo": "e82b0cbae09b",
-  "e": "A",
-  "img": "creche-brinquedos",
-  "iso": "2026-10-29T16:17:23+00:00",
-  "date": "29 out 2026",
-  "h": "TJBA fortalece rede de proteção à infância com posse de novos agentes e capacitação em Camaçari",
-  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 29 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJBA – Tribunal de Justiça do Bahia",
-    "https://www.tjba.jus.br/portal/tjba-fortalece-rede-de-protecao-a-infancia-com-posse-de-novos-agentes-e-capacitacao-em-camacari/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T01:58:18.788158+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a15ee9483e",
-  "grupo": "15ee9483e2c5",
-  "e": "L",
-  "img": "f-stf-lateral",
-  "iso": "2026-10-29T16:03:39+00:00",
-  "date": "29 out 2026",
-  "h": "TSE decide que agressão contra a mulher pode tornar candidato inelegível",
-  "t": "Notícia publicada por CNN Brasil em 29 out 2026 e repercutida por mais 6 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Revista Fórum",
-    "https://revistaforum.com.br/politica/inelegibilidade-agressao-contra-mulher/"
-   ],
-   [
-    "Portal Correio",
-    "https://portalcorreio.com.br/tse-decide-que-condenado-por-agressao-contra-mulher-pode-ficar-inelegivel/"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/politica/noticia/2026/10/29/tse-decide-que-condenacao-por-violencia-contra-mulher-pode-tornar-candidato-inelegivel.ghtml"
-   ],
-   [
-    "O Sul",
-    "https://www.osul.com.br/tribunal-superior-eleitoral-decide-que-agressao-contra-a-mulher-pode-tornar-candidato-inelegivel/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T21:50:20.115865+00:00"
- },
- {
-  "id": "a419d5f7e2",
-  "grupo": "419d5f7e2a72",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-10-29T13:58:52+00:00",
-  "date": "29 out 2026",
-  "h": "PMCE aplica multa de R$ 16 mil, resgata galos com sinais de maus-tratos e aves silvestres presas em cativeiro",
-  "t": "Notícia publicada por Governo do Ceará – Notícias em 29 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Ceará – Notícias",
-    "https://www.ce.gov.br/2026/10/29/pmce-aplica-multa-de-r-16-mil-resgata-galos-com-sinais-de-maus-tratos-e-aves-silvestres-presas-em-cativeiro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T16:56:43.861465+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a1ad9de9ad",
-  "grupo": "1ad9de9ad8d9",
-  "e": "A",
-  "img": "creche-sala-atividades",
-  "iso": "2026-10-29T12:43:37+00:00",
-  "date": "29 out 2026",
-  "h": "Adolescente de 16 anos denuncia MC Poze do Rodo por estupro e ameaça; Polícia Civil investiga o caso",
-  "t": "Notícia publicada por O Globo em 29 out 2026 e repercutida por mais 3 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta (ES)",
-    "https://www.agazeta.com.br/hz/tv-e-famosos/mc-poze-do-rodo-e-denunciado-por-adolescente-de-16-anos-por-suspeita-de-estupro-e-ameaca-policia-civil-investiga-o-caso-1026"
-   ],
-   [
-    "Folha de S.Paulo",
-    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/10/policia-do-rio-investiga-mc-poze-por-suspeita-de-estupro-de-adolescente-de-16-anos.shtml"
-   ],
-   [
-    "Extra",
-    "https://extra.globo.com/rio/noticia/2026/10/policia-investiga-denuncia-de-estupro-e-ameaca-contra-mc-poze-por-adolescente-de-16-anos.ghtml"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/rio/noticia/2026/10/29/adolescente-de-16-anos-denuncia-mc-poze-do-rodo-por-estupro-policia-civil-investiga-o-caso.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-29T16:56:43.861465+00:00"
  }
 ]
