@@ -1,5 +1,74 @@
 [
  {
+  "id": "a6dcada603",
+  "grupo": "6dcada603964",
+  "e": "N",
+  "img": "delegacia-predio",
+  "iso": "2026-12-14T19:46:23+00:00",
+  "date": "14 dez 2026",
+  "h": "Com informações do Disque-Denúncia 181, mulher em posse de drogas é presa em flagrante pela Polícia Civil em Fortaleza",
+  "t": "Notícia publicada por Governo do Ceará – Notícias em 14 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Ceará – Notícias",
+    "https://www.ce.gov.br/2026/12/14/com-informacoes-do-disque-denuncia-181-mulher-em-posse-de-drogas-e-presa-em-flagrante-pela-policia-civil-em-fortaleza/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-15T07:39:57.619692+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "a2d8db1476",
+  "grupo": "2d8db1476e85",
+  "e": "I",
+  "img": "r-co",
+  "iso": "2026-12-14T18:35:38+00:00",
+  "date": "14 dez 2026",
+  "h": "Projeto Todas Elas identifica desafios e propõe melhorias na rede de proteção às mulheres",
+  "t": "Notícia publicada por MPDFT – Ministério Público Distrito Federal em 14 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPDFT – Ministério Público Distrito Federal",
+    "https://www.mpdft.mp.br/portal/index.php/comunicacao-menu/sala-de-imprensa/noticias/noticias-2026/18428-projeto-todas-elas-identifica-desafios-e-propoe-melhorias-na-rede-de-protecao-as-mulheres"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-15T07:39:57.619692+00:00",
+  "uf": [
+   "DF"
+  ]
+ },
+ {
+  "id": "aed7353bfa",
+  "grupo": "ed7353bfa6b0",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-14T13:53:30+00:00",
+  "date": "14 dez 2026",
+  "h": "MP do Ceará consegue condenação de acusado de matar homem e tentar assassinar mulher em Caririaçu",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 14 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/mp-do-ceara-consegue-condenacao-de-acusado-de-matar-homem-e-tentar-assassinar-mulher-em-caririacu/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-15T07:39:57.619692+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
   "id": "a4187b7010",
   "grupo": "4187b701051c",
   "e": "N",
@@ -7454,234 +7523,5 @@
   "uf": [
    "PI"
   ]
- },
- {
-  "id": "aa72796b1f",
-  "grupo": "a72796b1f32c",
-  "e": "S",
-  "img": "f-biblioteca-vitral",
-  "iso": "2026-10-30T23:43:12+00:00",
-  "date": "30 out 2026",
-  "h": "No Orun: Jô Gonçalves deixa legado de luta pelos direitos das mulheres",
-  "t": "Notícia publicada por Geledés – Instituto da Mulher Negra em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Geledés – Instituto da Mulher Negra",
-    "https://www.geledes.org.br/no-orun-jo-goncalves-deixa-legado-de-luta-pelos-direitos-das-mulheres/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T01:36:50.674241+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "ace02c46cf",
-  "grupo": "ce02c46cf175",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-10-30T20:18:09+00:00",
-  "date": "30 out 2026",
-  "h": "Themis realiza agenda em Salvador para fortalecer articulações em defesa dos direitos das mulheres",
-  "t": "Notícia publicada por Themis – Gênero, Justiça e Direitos Humanos em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Themis – Gênero, Justiça e Direitos Humanos",
-    "https://themis.org.br/themis-realiza-agenda-em-salvador-para-fortalecer-articulacoes-em-defesa-dos-direitos-das-mulheres/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T01:36:50.674241+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a81ef09526",
-  "grupo": "81ef0952643f",
-  "e": "L",
-  "img": "r-sul",
-  "iso": "2026-10-30T19:16:11+00:00",
-  "date": "30 out 2026",
-  "h": "Condenado por estupro, atleta volta a jogar em time da Série A",
-  "t": "Notícia publicada por A Tarde em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Tarde",
-    "https://atarde.com.br/esportes/condenado-por-estupro-atleta-volta-a-jogar-em-time-da-serie-a-1407732"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T16:49:47.973791+00:00",
-  "uf": [
-   "PR",
-   "RS"
-  ]
- },
- {
-  "id": "a896379bb4",
-  "grupo": "896379bb47d1",
-  "e": "A",
-  "img": "creche-bercario",
-  "iso": "2026-10-30T18:11:28+00:00",
-  "date": "30 out 2026",
-  "h": "Família denuncia racismo contra adolescente em escola de Belo Horizonte",
-  "t": "Notícia publicada por O Globo em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/brasil/noticia/2026/10/30/familia-denuncia-racismo-contra-adolescente-em-escola-de-belo-horizonte.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T21:30:37.250713+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "afa6ceb009",
-  "grupo": "fa6ceb009f45",
-  "e": "I",
-  "img": "crm-centro-referencia-mesa",
-  "iso": "2026-10-30T17:33:00+00:00",
-  "date": "30 out 2026",
-  "h": "Disque 100 teve 350% de aumento nas denúncias de violência política durante as eleições",
-  "t": "Notícia publicada por Agência Gov em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Gov",
-    "https://agenciagov.ebc.com.br/noticias/202610/mdhc-registrou-350-de-aumento-nas-denuncias-de-violencia-politica-durante-a-eleicao"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T16:49:47.973791+00:00"
- },
- {
-  "id": "a3fed52754",
-  "grupo": "3fed52754983",
-  "e": "S",
-  "img": "cidade",
-  "iso": "2026-10-30T15:25:19+00:00",
-  "date": "30 out 2026",
-  "h": "Medo de assédio afeta rotina de mulheres que usam ônibus no Rio, aponta pesquisa da FGV",
-  "t": "Notícia publicada por g1 em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/10/30/assedio-mulheres-onibus-pesquisa-fgv.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T16:42:53.301313+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a7d5e3a174",
-  "grupo": "7d5e3a174796",
-  "e": "P",
-  "img": "esplanada-ministerio-letreiro",
-  "iso": "2026-10-30T15:20:55+00:00",
-  "date": "30 out 2026",
-  "h": "TSE reconhece inelegibilidade para condenados por violência contra mulher",
-  "t": "Notícia publicada por Folha Vitória (ES) em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha Vitória (ES)",
-    "https://www.folhavitoria.com.br/justica/tse-reconhece-inelegibilidade-para-condenados-por-violencia-contra-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T16:42:53.301313+00:00",
-  "uf": [
-   "AL"
-  ]
- },
- {
-  "id": "a151a6d1a1",
-  "grupo": "151a6d1a11da",
-  "e": "N",
-  "img": "r-co",
-  "iso": "2026-10-30T14:39:34+00:00",
-  "date": "30 out 2026",
-  "h": "MS concorre a prêmio nacional com iniciativa que reduz tempo de tramitação de medidas protetivas",
-  "t": "Notícia publicada por Agência de Notícias MS em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência de Notícias MS",
-    "https://agenciadenoticias.ms.gov.br/ms-concorre-a-premio-nacional-com-iniciativa-que-reduz-tempo-de-tramitacao-de-medidas-protetivas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T21:30:37.250713+00:00",
-  "uf": [
-   "MS"
-  ]
- },
- {
-  "id": "ace6e594e4",
-  "grupo": "ce6e594e4ab0",
-  "e": "P",
-  "img": "planalto-arcos",
-  "iso": "2026-10-30T14:33:24+00:00",
-  "date": "30 out 2026",
-  "h": "TSE decide que condenação por violência contra a mulher pode levar à inelegibilidade",
-  "t": "Notícia publicada por O Imparcial em 30 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Imparcial",
-    "https://oimparcial.com.br/politica/2026/10/tse-decide-que-condenacao-por-violencia-contra-a-mulher-pode-levar-a-inelegibilidade/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-30T16:42:53.301313+00:00",
-  "uf": [
-   "AL"
-  ]
- },
- {
-  "id": "a3a67f1220",
-  "grupo": "3a67f1220b25",
-  "e": "L",
-  "img": "forum-fachada-letreiro",
-  "iso": "2026-10-30T08:03:00+00:00",
-  "date": "30 out 2026",
-  "h": "TSE confirma inelegibilidade de condenado por violência contra a mulher",
-  "t": "Notícia publicada por Cidade Verde (PI) em 30 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/politica/tse-inelegibilidade-condenado-violencia.html"
-   ],
-   [
-    "Cidade Verde (PI)",
-    "https://cidadeverde.com/politica/465565/tse-confirma-inelegibilidade-de-condenado-por-violencia-contra-a-mulher"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T15:45:40.814573+00:00"
  }
 ]
