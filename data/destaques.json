@@ -1,5 +1,82 @@
 [
  {
+  "id": "af788242a2",
+  "grupo": "f788242a2821",
+  "e": "I",
+  "img": "crm-centro-referencia-mesa",
+  "iso": "2026-12-15T21:14:52+00:00",
+  "date": "15 dez 2026",
+  "h": "Rede Unidas de Brazlândia avança no fluxo de atendimento a vítimas de violência doméstica",
+  "t": "Notícia publicada por MPDFT – Ministério Público Distrito Federal em 15 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPDFT – Ministério Público Distrito Federal",
+    "https://www.mpdft.mp.br/portal/comunicacao-menu/sala-de-imprensa/noticias/noticias-2026/18432-rede-unidas-de-brazlandia-avanca-no-fluxo-de-atendimento-a-vitimas-de-violencia-domestica"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T04:45:52.878798+00:00",
+  "uf": [
+   "DF"
+  ]
+ },
+ {
+  "id": "a47c66b893",
+  "grupo": "47c66b8931fd",
+  "e": "P",
+  "img": "esplanada-ministerio-letreiro",
+  "iso": "2026-12-15T18:57:01+00:00",
+  "date": "15 dez 2026",
+  "h": "'Acho feio mulheres jogando', diz deputada ao criticar PL da Misoginia na Câmara",
+  "t": "Notícia publicada por Exame em 15 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Diário do Pará",
+    "https://dol.com.br/esporte/esporte-brasil/971128/deputada-causa-polemica-na-camara-acho-feio-mulheres-jogando"
+   ],
+   [
+    "Exame",
+    "https://exame.com/esporte/acho-feio-mulheres-jogando-diz-deputada-ao-criticar-pl-da-misoginia-na-camara/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T04:45:52.878798+00:00",
+  "uf": [
+   "PE"
+  ]
+ },
+ {
+  "id": "acd04e2aef",
+  "grupo": "cd04e2aef38f",
+  "e": "N",
+  "img": "f-escola-estadual",
+  "iso": "2026-12-15T11:00:00+00:00",
+  "date": "15 dez 2026",
+  "h": "Professor espancado após defender mulher no Rio acorda de coma e sonha com churrasco",
+  "t": "Notícia publicada por Folha de S.Paulo em 15 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta (ES)",
+    "https://www.agazeta.com.br/brasil/professor-espancado-apos-defender-mulher-no-rio-acorda-de-coma-1226"
+   ],
+   [
+    "Folha de S.Paulo",
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/professor-espancado-apos-defender-mulher-no-rio-acorda-de-coma-e-sonha-com-churrasco.shtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T04:45:52.878798+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
   "id": "a6dcada603",
   "grupo": "6dcada603964",
   "e": "N",
@@ -7274,254 +7351,6 @@
   "uf": [
    "MG",
    "SP"
-  ]
- },
- {
-  "id": "a433403ca3",
-  "grupo": "433403ca3a87",
-  "e": "L",
-  "img": "f-stj-sede",
-  "iso": "2026-11-01T00:23:11+00:00",
-  "date": "31 out 2026",
-  "h": "Conselho Nacional de Justiça aprova norma que proíbe retaliar, controlar ou intimidar mulheres que denunciam agressões ou exercem seus direitos",
-  "t": "Notícia publicada por O Sul em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Sul",
-    "https://www.osul.com.br/conselho-nacional-de-justica-aprova-norma-que-proibe-retaliar-controlar-ou-intimidar-mulheres-que-denunciam-agressoes-ou-exercem-seus-direitos/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T20:22:31.971401+00:00"
- },
- {
-  "id": "ac9eddd3b9",
-  "grupo": "c9eddd3b9dda",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-10-31T22:32:38+00:00",
-  "date": "31 out 2026",
-  "h": "Homem e mulher são mortos a tiros no bairro Vila Eduardo, em Petrolina",
-  "t": "Notícia publicada por g1 em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/10/31/homem-e-mulher-sao-mortos-a-tiros-no-bairro-vila-eduardo-em-petrolina.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T06:01:53.829072+00:00",
-  "uf": [
-   "PE"
-  ]
- },
- {
-  "id": "aed7b6e28d",
-  "grupo": "ed7b6e28d3b9",
-  "e": "L",
-  "img": "tjpr-sede",
-  "iso": "2026-10-31T22:01:32+00:00",
-  "date": "31 out 2026",
-  "h": "Justiça condena irmãos por maus-tratos a animais em abrigo clandestino de Garça; um deles é veterinário",
-  "t": "Notícia publicada por g1 em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/bauru-marilia/noticia/2026/10/31/justica-condena-irmaos-por-maus-tratos-a-animais-em-abrigo-clandestino-de-garca-um-deles-e-veterinario.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T06:01:53.829072+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a0a3e7a4a9",
-  "grupo": "0a3e7a4a97cb",
-  "e": "G",
-  "img": "chapada-diamantina-vale",
-  "iso": "2026-10-31T20:48:24+00:00",
-  "date": "31 out 2026",
-  "h": "Filha de Marielle denuncia ofensas racistas contra mãe em grupo da PUC",
-  "t": "Notícia publicada por A Tarde em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Tarde",
-    "https://atarde.com.br/politica/filha-de-marielle-denuncia-ofensas-racistas-contra-mae-em-grupo-da-puc-1407862"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T06:01:53.829072+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "abbf0591ff",
-  "grupo": "bbf0591ff1e4",
-  "e": "N",
-  "img": "delegacia-geral",
-  "iso": "2026-10-31T18:49:38+00:00",
-  "date": "31 out 2026",
-  "h": "Mulher Banana, ex-Furacão 2000, é encontrada morta em casa",
-  "t": "Notícia publicada por O Dia (RJ) em 31 out 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal NH",
-    "https://www.abcmais.com/gente/mulher-banana-nome-do-furacao-2000-e-encontrada-morta-em-casa/"
-   ],
-   [
-    "O Dia (RJ)",
-    "https://odia.ig.com.br/rio-de-janeiro/2026/10/7318134-mulher-banana-ex-furacao-2000-e-encontrada-morta-em-casa.html"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T23:23:49.848610+00:00"
- },
- {
-  "id": "a9cc8d528a",
-  "grupo": "9cc8d528a624",
-  "e": "A",
-  "img": "cmb-brinquedoteca",
-  "iso": "2026-10-31T18:38:42+00:00",
-  "date": "31 out 2026",
-  "h": "PM comenta possível sequestro de crianças em cidade mineira",
-  "t": "Notícia publicada por Estado de Minas em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Estado de Minas",
-    "https://www.em.com.br/gerais/2026/10/7531537-pm-comenta-possivel-sequestro-de-criancas-em-cidade-mineira.html"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T23:23:49.848610+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a8960419f7",
-  "grupo": "8960419f71a8",
-  "e": "A",
-  "img": "r-co",
-  "iso": "2026-10-31T18:04:00+00:00",
-  "date": "31 out 2026",
-  "h": "Pai descobre estupro da filha após carta e vizinho é denunciado pelo MP",
-  "t": "Notícia publicada por Campo Grande News (MS) em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Campo Grande News (MS)",
-    "https://www.campograndenews.com.br/cidades/capital/pai-descobre-estupro-da-filha-apos-carta-e-vizinho-e-denunciado-pelo-mp"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T19:59:13.602702+00:00",
-  "uf": [
-   "MS"
-  ]
- },
- {
-  "id": "aec46805da",
-  "grupo": "ec46805da69a",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-10-31T17:14:00+00:00",
-  "date": "31 out 2026",
-  "h": "Em 7 anos, Patrulha Maria da Penha acompanhou mais de 135 mil mulheres",
-  "t": "Notícia publicada por Agência Brasil em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Brasil",
-    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-10/em-7-anos-patrulha-maria-da-penha-acompanhou-mais-de-135-mil-mulheres"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T23:23:49.848610+00:00"
- },
- {
-  "id": "abdaede999",
-  "grupo": "bdaede999ac5",
-  "e": "A",
-  "img": "r-sul",
-  "iso": "2026-10-31T14:56:21+00:00",
-  "date": "31 out 2026",
-  "h": "Dois homens são presos suspeitos de abusar de menina de 12 anos; um deles teria feito o mesmo com a irmã da vítima",
-  "t": "Notícia publicada por Banda B em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Banda B",
-    "https://www.bandab.com.br/seguranca/dois-homens-presos-estupro-menina-12-anos-parana/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T19:59:13.602702+00:00",
-  "uf": [
-   "PR"
-  ]
- },
- {
-  "id": "a00d1cda43",
-  "grupo": "00d1cda43166",
-  "e": "H",
-  "img": "hmib-maternidade",
-  "iso": "2026-10-31T13:22:23+00:00",
-  "date": "31 out 2026",
-  "h": "Família denuncia possíveis falhas na assistência médica a adolescente após parto na Bahia",
-  "t": "Notícia publicada por g1 em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/10/31/familia-denuncia-possiveis-falhas-na-assistencia-medica-a-adolescente-apos-parto-na-bahia.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T16:49:47.973791+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a531ecdbba",
-  "grupo": "531ecdbbaad4",
-  "e": "I",
-  "img": "cmb-alojamento",
-  "iso": "2026-10-31T12:20:12+00:00",
-  "date": "31 out 2026",
-  "h": "Governo do Piauí avança na construção da Casa da Mulher Brasileira de Parnaíba, com mais de 30% das obras concluídas",
-  "t": "Notícia publicada por Governo do Piauí – Notícias em 31 out 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Piauí – Notícias",
-    "https://www.pi.gov.br/governo-do-piaui-avanca-na-construcao-da-casa-da-mulher-brasileira-de-parnaiba-com-mais-de-30-das-obras-concluidas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-10-31T15:45:40.814573+00:00",
-  "uf": [
-   "PI"
   ]
  }
 ]
