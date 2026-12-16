@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-16T04:48:34.039783+00:00",
+"gerado_em": "2026-12-16T19:58:51.352698+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -18269,7 +18269,7 @@
 "principal": [
 220665
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2421712": {
 "sigla": "PL 828/2024",
@@ -18320,7 +18320,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2409631": {
 "sigla": "PL 5870/2023",
@@ -20870,7 +20870,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2634548": {
 "sigla": "PL 3234/2026",
@@ -21278,7 +21278,7 @@
 "principal": [
 220583
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2613852": {
 "sigla": "PL 1648/2026",
@@ -21363,7 +21363,7 @@
 "principal": [
 178887
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2612396": {
 "sigla": "PL 1439/2026",
@@ -21478,7 +21478,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2607231": {
 "sigla": "PL 978/2026",
@@ -21495,7 +21495,7 @@
 "principal": [
 153423
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2607158": {
 "sigla": "PL 966/2026",
@@ -21580,7 +21580,7 @@
 "principal": [
 220629
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2604769": {
 "sigla": "PL 764/2026",
@@ -21614,7 +21614,7 @@
 "principal": [
 220703
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2604649": {
 "sigla": "PL 745/2026",
@@ -21633,7 +21633,7 @@
 "principal": [
 141533
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2603102": {
 "sigla": "PL 566/2026",
@@ -21650,7 +21650,7 @@
 "principal": [
 220652
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2603098": {
 "sigla": "PL 564/2026",
@@ -21669,7 +21669,7 @@
 "principal": [
 220686
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2602634": {
 "sigla": "PL 502/2026",
@@ -21686,7 +21686,7 @@
 "principal": [
 214694
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2602519": {
 "sigla": "PL 479/2026",
@@ -21703,15 +21703,15 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2602306": {
 "sigla": "PL 457/2026",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para explicitar a aplicação do regime de autorização judicial às atividades de criação de conteúdo digital com finalidade econômica realizadas por crianças e adolescentes.",
 "apresentacao": "2026-02-10",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-07-08",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-15",
+"orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -21720,7 +21720,7 @@
 "principal": [
 74084
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2601554": {
 "sigla": "PL 397/2026",
@@ -21737,7 +21737,7 @@
 "principal": [
 220712
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2601416": {
 "sigla": "PL 389/2026",
@@ -21748,9 +21748,13 @@
 "orgao": "PLEN",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+204488
+],
+"principal": [
+204488
+],
+"lido_em": "2026-12-16"
 },
 "2601270": {
 "sigla": "PL 381/2026",
@@ -21767,7 +21771,7 @@
 "principal": [
 178887
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2601213": {
 "sigla": "PL 358/2026",
@@ -21784,7 +21788,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2601202": {
 "sigla": "PL 354/2026",
@@ -21801,7 +21805,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2601144": {
 "sigla": "PL 339/2026",
@@ -21818,7 +21822,7 @@
 "principal": [
 220635
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600923": {
 "sigla": "PL 289/2026",
@@ -21835,7 +21839,7 @@
 "principal": [
 220559
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2600736": {
 "sigla": "PL 244/2026",
@@ -21852,7 +21856,7 @@
 "principal": [
 160548
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600365": {
 "sigla": "PL 166/2026",
@@ -21869,7 +21873,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600326": {
 "sigla": "PL 146/2026",
@@ -21886,7 +21890,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600322": {
 "sigla": "PL 142/2026",
@@ -21903,14 +21907,14 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600319": {
 "sigla": "PL 139/2026",
 "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
 "apresentacao": "2026-02-02",
-"situacao": "Aguardando Análise de Parecer",
-"data_situacao": "2026-12-04",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-15",
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
@@ -21920,7 +21924,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600307": {
 "sigla": "PL 135/2026",
@@ -21937,7 +21941,7 @@
 "principal": [
 220669
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600305": {
 "sigla": "PL 133/2026",
@@ -21954,7 +21958,7 @@
 "principal": [
 204501
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600261": {
 "sigla": "PL 115/2026",
@@ -21971,7 +21975,7 @@
 "principal": [
 204355
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600236": {
 "sigla": "PL 110/2026",
@@ -21988,7 +21992,7 @@
 "principal": [
 66828
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600104": {
 "sigla": "PL 53/2026",
@@ -22005,7 +22009,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600098": {
 "sigla": "PL 48/2026",
@@ -22022,7 +22026,7 @@
 "principal": [
 204412
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600095": {
 "sigla": "PL 45/2026",
@@ -22039,7 +22043,7 @@
 "principal": [
 220646
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600089": {
 "sigla": "PL 41/2026",
@@ -22056,7 +22060,7 @@
 "principal": [
 204525
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600085": {
 "sigla": "PL 39/2026",
@@ -22073,7 +22077,7 @@
 "principal": [
 141421
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600024": {
 "sigla": "PL 22/2026",
@@ -22090,7 +22094,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2600021": {
 "sigla": "PL 21/2026",
@@ -22107,7 +22111,7 @@
 "principal": [
 220635
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2599960": {
 "sigla": "PL 10/2026",
@@ -22127,7 +22131,7 @@
 "principal": [
 220642
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2599940": {
 "sigla": "PL 7/2026",
@@ -22147,7 +22151,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2599937": {
 "sigla": "PL 4/2026",
@@ -22164,7 +22168,7 @@
 "principal": [
 80815
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2599585": {
 "sigla": "PL 6981/2025",
@@ -22181,7 +22185,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2598989": {
 "sigla": "PL 6622/2025",
@@ -22198,14 +22202,14 @@
 "principal": [
 220556
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2598563": {
 "sigla": "PL 6560/2025",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para autorizar a divulgação de imagem e dados de adolescentes envolvidos em atos infracionais violentos ou quando necessária para sua identificação e localização.",
 "apresentacao": "2025-12-18",
-"situacao": "Pronta para Pauta",
-"data_situacao": "2026-12-03",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-16",
 "orgao": "CSPCCO",
 "lei": false,
 "tema": "criancas",
@@ -22215,7 +22219,7 @@
 "principal": [
 220657
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2597386": {
 "sigla": "PL 6474/2025",
@@ -22232,7 +22236,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2596802": {
 "sigla": "PL 6436/2025",
@@ -22249,7 +22253,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2595947": {
 "sigla": "PL 6355/2025",
@@ -22266,7 +22270,7 @@
 "principal": [
 220532
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2594447": {
 "sigla": "PL 6260/2025",
@@ -22283,7 +22287,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2591063": {
 "sigla": "PL 6096/2025",
@@ -22300,7 +22304,7 @@
 "principal": [
 204553
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2590111": {
 "sigla": "PL 6069/2025",
@@ -22317,7 +22321,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2589352": {
 "sigla": "PL 6029/2025",
@@ -22328,9 +22332,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+220559
+],
+"principal": [
+220559
+],
+"lido_em": "2026-12-16"
 },
 "2589102": {
 "sigla": "PL 5992/2025",
@@ -22347,7 +22355,7 @@
 "principal": [
 179000
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2587750": {
 "sigla": "PL 5972/2025",
@@ -22364,15 +22372,15 @@
 "principal": [
 220556
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2582548": {
 "sigla": "PL 5739/2025",
 "ementa": "Altera o Estatuto da Criança e do Adolescente (Lei nº 8.069, de 13 de julho de 1990), o Estatuto da Pessoa com Deficiência (Lei nº 13.146, de 6 de julho de 2015) e o Código Penal (Decreto-Lei nº 2.848, de 7 de dezembro de 1940), para tipificar especificamente como circunstância qualificadora o homicídio doloso de criança ou adolescente com deficiência, praticado por pai, mãe ou responsável legal, e dá outras providências.",
 "apresentacao": "2025-11-07",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-06-19",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-14",
+"orgao": "CCP",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -22381,7 +22389,7 @@
 "principal": [
 220530
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2582470": {
 "sigla": "PL 5724/2025",
@@ -22399,7 +22407,7 @@
 "principal": [
 204472
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2581904": {
 "sigla": "PL 1473/2025",
@@ -22412,7 +22420,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2574090": {
 "sigla": "PL 5325/2025",
@@ -22429,7 +22437,7 @@
 "principal": [
 141555
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2573466": {
 "sigla": "PLP 221/2025",
@@ -22442,7 +22450,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2572907": {
 "sigla": "PL 5247/2025",
@@ -22459,7 +22467,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2572712": {
 "sigla": "PL 5232/2025",
@@ -22476,7 +22484,7 @@
 "principal": [
 143632
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2572403": {
 "sigla": "PL 5198/2025",
@@ -22493,7 +22501,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2570512": {
 "sigla": "PL 5074/2025",
@@ -22510,7 +22518,7 @@
 "principal": [
 220530
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2570371": {
 "sigla": "PL 5067/2025",
@@ -22527,7 +22535,7 @@
 "principal": [
 220571
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2570364": {
 "sigla": "PL 5065/2025",
@@ -22544,7 +22552,7 @@
 "principal": [
 220690
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2570034": {
 "sigla": "PL 5043/2025",
@@ -22561,7 +22569,7 @@
 "principal": [
 204459
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2567043": {
 "sigla": "PL 4934/2025",
@@ -22572,9 +22580,13 @@
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+180214
+],
+"principal": [
+180214
+],
+"lido_em": "2026-12-16"
 },
 "2566345": {
 "sigla": "PL 4887/2025",
@@ -22591,7 +22603,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2565665": {
 "sigla": "PL 4842/2025",
@@ -22608,7 +22620,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2565174": {
 "sigla": "PL 4797/2025",
@@ -22625,15 +22637,15 @@
 "principal": [
 220690
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2564317": {
 "sigla": "PL 4754/2025",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências, para dispor sobre a proibição da exibição por menores de idade, de nomes ou logotipos de produtos ou serviços considerados impróprios para este público em uniformes de equipes esportivas.",
 "apresentacao": "2025-09-24",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-09-10",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-15",
+"orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -22642,7 +22654,7 @@
 "principal": [
 220605
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2562163": {
 "sigla": "PL 4649/2025",
@@ -22659,7 +22671,7 @@
 "principal": [
 143942
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2554852": {
 "sigla": "PL 4325/2025",
@@ -22676,7 +22688,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2554834": {
 "sigla": "PL 4323/2025",
@@ -22693,7 +22705,7 @@
 "principal": [
 220642
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2554189": {
 "sigla": "PL 4275/2025",
@@ -22710,7 +22722,7 @@
 "principal": [
 122158
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2553901": {
 "sigla": "PL 4267/2025",
@@ -22727,7 +22739,7 @@
 "principal": [
 74374
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2550942": {
 "sigla": "PL 4150/2025",
@@ -22744,7 +22756,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2549506": {
 "sigla": "PL 4091/2025",
@@ -22761,7 +22773,7 @@
 "principal": [
 220619
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2549108": {
 "sigla": "PL 4078/2025",
@@ -22778,7 +22790,7 @@
 "principal": [
 220608
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2549047": {
 "sigla": "PL 4069/2025",
@@ -22795,7 +22807,7 @@
 "principal": [
 220630
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2549009": {
 "sigla": "PL 4065/2025",
@@ -22812,7 +22824,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2547151": {
 "sigla": "PL 4030/2025",
@@ -22838,7 +22850,7 @@
 "principal": [
 220530
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2546048": {
 "sigla": "PL 4022/2025",
@@ -22855,7 +22867,7 @@
 "principal": [
 220625
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2545927": {
 "sigla": "PL 4014/2025",
@@ -22872,7 +22884,7 @@
 "principal": [
 220622
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2545120": {
 "sigla": "PL 3987/2025",
@@ -22889,15 +22901,15 @@
 "principal": [
 220529
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2545048": {
 "sigla": "PL 3984/2025",
 "ementa": "Institui a Lei da Dignidade Sexual; altera o Decreto-Lei nº 2.848/1940 (Código Penal), a Lei nº 7.210/1984 (Lei de Execução Penal), a Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072/1990 (Lei dos Crimes Hediondos), a Lei nº 10.406/2002 (Código Civil), e dá outras providências.",
 "apresentacao": "2025-08-13",
-"situacao": "Aguardando Apreciação pelo Senado Federal",
-"data_situacao": "2026-05-22",
-"orgao": "MESA",
+"situacao": "",
+"data_situacao": "2026-12-14",
+"orgao": "PLEN",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -22906,7 +22918,7 @@
 "principal": [
 220561
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543198": {
 "sigla": "PL 3969/2025",
@@ -22923,7 +22935,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543178": {
 "sigla": "PL 3965/2025",
@@ -22940,7 +22952,7 @@
 "principal": [
 220694
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543172": {
 "sigla": "PL 3963/2025",
@@ -22957,7 +22969,7 @@
 "principal": [
 179000
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543149": {
 "sigla": "PL 3961/2025",
@@ -22974,7 +22986,7 @@
 "principal": [
 204536
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543148": {
 "sigla": "PL 3960/2025",
@@ -22991,7 +23003,7 @@
 "principal": [
 220712
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543138": {
 "sigla": "PL 3956/2025",
@@ -23008,7 +23020,7 @@
 "principal": [
 179000
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2543081": {
 "sigla": "PL 3935/2025",
@@ -23025,7 +23037,7 @@
 "principal": [
 188097
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542988": {
 "sigla": "PL 3929/2025",
@@ -23042,7 +23054,7 @@
 "principal": [
 220573
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542985": {
 "sigla": "PL 3927/2025",
@@ -23059,7 +23071,7 @@
 "principal": [
 220624
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542958": {
 "sigla": "PL 3924/2025",
@@ -23076,7 +23088,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542628": {
 "sigla": "PL 3910/2025",
@@ -23093,7 +23105,7 @@
 "principal": [
 220609
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542444": {
 "sigla": "PL 3903/2025",
@@ -23110,7 +23122,7 @@
 "principal": [
 220687
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542415": {
 "sigla": "PL 3899/2025",
@@ -23127,7 +23139,7 @@
 "principal": [
 74158
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542392": {
 "sigla": "PL 3890/2025",
@@ -23144,7 +23156,7 @@
 "principal": [
 160635
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542391": {
 "sigla": "PL 3889/2025",
@@ -23161,7 +23173,7 @@
 "principal": [
 209787
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542388": {
 "sigla": "PL 3886/2025",
@@ -23172,9 +23184,13 @@
 "orgao": "PLEN",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-07"
+"autores": [
+204534
+],
+"principal": [
+204534
+],
+"lido_em": "2026-12-16"
 },
 "2542378": {
 "sigla": "PL 3885/2025",
@@ -23191,7 +23207,7 @@
 "principal": [
 220545
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542376": {
 "sigla": "PL 3884/2025",
@@ -23208,7 +23224,7 @@
 "principal": [
 220545
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542296": {
 "sigla": "PL 3880/2025",
@@ -23225,7 +23241,7 @@
 "principal": [
 160575
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542290": {
 "sigla": "PL 3878/2025",
@@ -23242,7 +23258,7 @@
 "principal": [
 220595
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542258": {
 "sigla": "PL 3876/2025",
@@ -23259,7 +23275,7 @@
 "principal": [
 98615
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542174": {
 "sigla": "PL 3867/2025",
@@ -23277,7 +23293,7 @@
 "principal": [
 204464
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542163": {
 "sigla": "PL 3861/2025",
@@ -23294,7 +23310,7 @@
 "principal": [
 220676
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542120": {
 "sigla": "PL 3856/2025",
@@ -23311,7 +23327,7 @@
 "principal": [
 141408
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542091": {
 "sigla": "PL 3851/2025",
@@ -23329,7 +23345,7 @@
 "principal": [
 220690
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542006": {
 "sigla": "PL 3841/2025",
@@ -23346,7 +23362,7 @@
 "principal": [
 204412
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2542001": {
 "sigla": "PL 3836/2025",
@@ -23363,7 +23379,7 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2541278": {
 "sigla": "PL 3803/2025",
@@ -23380,7 +23396,7 @@
 "principal": [
 220589
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2539815": {
 "sigla": "PL 3717/2025",
@@ -23397,7 +23413,7 @@
 "principal": [
 178876
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2536782": {
 "sigla": "PL 3432/2025",
@@ -23414,7 +23430,7 @@
 "principal": [
 220715
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2535607": {
 "sigla": "PL 3374/2025",
@@ -23431,7 +23447,7 @@
 "principal": [
 220586
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2534350": {
 "sigla": "PL 3336/2025",
@@ -23450,7 +23466,7 @@
 "principal": [
 74041
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2533964": {
 "sigla": "PL 3314/2025",
@@ -23467,14 +23483,14 @@
 "principal": [
 220539
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2532029": {
 "sigla": "PL 3256/2025",
 "ementa": "Dispõe sobre o fortalecimento das políticas públicas de proteção integral e universal de crianças e adolescentes em orfandade no Sistema de Garantia de Direitos da Criança e do Adolescente",
 "apresentacao": "2025-07-04",
-"situacao": "Aguardando Parecer",
-"data_situacao": "2026-09-01",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-16",
 "orgao": "CFT",
 "lei": false,
 "tema": "criancas",
@@ -23484,7 +23500,7 @@
 "principal": [
 220640
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2531335": {
 "sigla": "PL 3196/2025",
@@ -23501,7 +23517,7 @@
 "principal": [
 220531
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2530250": {
 "sigla": "PL 3178/2025",
@@ -23518,7 +23534,7 @@
 "principal": [
 220686
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2529556": {
 "sigla": "PL 3147/2025",
@@ -23535,7 +23551,7 @@
 "principal": [
 220548
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2529505": {
 "sigla": "PL 3139/2025",
@@ -23552,7 +23568,7 @@
 "principal": [
 204462
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2528433": {
 "sigla": "PL 3066/2025",
@@ -23586,7 +23602,7 @@
 "principal": [
 220533
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2526746": {
 "sigla": "PL 2943/2025",
@@ -23603,7 +23619,7 @@
 "principal": [
 220548
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2526723": {
 "sigla": "PL 2936/2025",
@@ -23621,7 +23637,7 @@
 "principal": [
 220610
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2525762": {
 "sigla": "PL 2907/2025",
@@ -23638,15 +23654,15 @@
 "principal": [
 204368
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2519984": {
 "sigla": "PL 2685/2025",
 "ementa": "Acrescenta o art. 241-F à Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente – para tipificar a apologia à pedofilia por meio de conteúdo audiovisual envolvendo bonecos com aparência infantil.",
 "apresentacao": "2025-06-02",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-08-20",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-14",
+"orgao": "CCP",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -23655,20 +23671,20 @@
 "principal": [
 204372
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2519700": {
 "sigla": "PL 4607/2020",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência, para aperfeiçoar os mecanismos de proteção a crianças e adolescentes.",
 "apresentacao": "2025-05-29",
-"situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-"data_situacao": "2025-05-29",
-"orgao": "PLEN",
+"situacao": "",
+"data_situacao": "2026-12-16",
+"orgao": "MESA",
 "lei": false,
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2519265": {
 "sigla": "PL 2653/2025",
@@ -23685,7 +23701,7 @@
 "principal": [
 178871
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2518800": {
 "sigla": "PL 2646/2025",
@@ -23718,7 +23734,7 @@
 "principal": [
 74253
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2517841": {
 "sigla": "PL 2609/2025",
@@ -23735,7 +23751,7 @@
 "principal": [
 74084
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2517812": {
 "sigla": "PL 2602/2025",
@@ -23752,7 +23768,7 @@
 "principal": [
 91228
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2516150": {
 "sigla": "PL 2536/2025",
@@ -23769,7 +23785,7 @@
 "principal": [
 220532
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2515405": {
 "sigla": "PL 2469/2025",
@@ -23786,7 +23802,7 @@
 "principal": [
 141555
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2514871": {
 "sigla": "PL 2441/2025",
@@ -23803,7 +23819,7 @@
 "principal": [
 160512
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2514458": {
 "sigla": "PL 2425/2025",
@@ -23820,7 +23836,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2512212": {
 "sigla": "PL 2393/2025",
@@ -23837,7 +23853,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2509974": {
 "sigla": "PL 2353/2025",
@@ -23854,7 +23870,7 @@
 "principal": [
 204462
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2509467": {
 "sigla": "PL 2336/2025",
@@ -23871,7 +23887,7 @@
 "principal": [
 74084
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2508918": {
 "sigla": "PL 2313/2025",
@@ -23888,7 +23904,7 @@
 "principal": [
 213762
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2508002": {
 "sigla": "PL 2256/2025",
@@ -23905,15 +23921,15 @@
 "principal": [
 220571
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2507776": {
 "sigla": "PL 2244/2025",
 "ementa": "Altera a Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente), o Decreto-Lei nº 2.848/1940 (Código Penal) e a Lei nº 8.072/1990 (Lei dos Crimes Hediondos) para tipificar o crime de recrutamento de menores por facção criminosa e estabelecer medidas de proteção e responsabilização.",
 "apresentacao": "2025-05-12",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-08-13",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-14",
+"orgao": "CCP",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -23922,7 +23938,7 @@
 "principal": [
 143632
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2507282": {
 "sigla": "PL 2237/2025",
@@ -23939,7 +23955,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2506869": {
 "sigla": "PL 2205/2025",
@@ -23950,9 +23966,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+74356
+],
+"principal": [
+74356
+],
+"lido_em": "2026-12-16"
 },
 "2506543": {
 "sigla": "PL 2174/2025",
@@ -23969,7 +23989,7 @@
 "principal": [
 74356
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2503774": {
 "sigla": "PL 2076/2025",
@@ -23986,7 +24006,7 @@
 "principal": [
 204412
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2500242": {
 "sigla": "PL 1852/2025",
@@ -23997,9 +24017,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+220557
+],
+"principal": [
+220557
+],
+"lido_em": "2026-12-16"
 },
 "2499428": {
 "sigla": "PL 1801/2025",
@@ -24016,7 +24040,7 @@
 "principal": [
 220599
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2498285": {
 "sigla": "PL 1741/2025",
@@ -24033,7 +24057,7 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2497923": {
 "sigla": "PL 1699/2025",
@@ -24050,7 +24074,7 @@
 "principal": [
 204372
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2497778": {
 "sigla": "PL 1691/2025",
@@ -24067,7 +24091,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2495111": {
 "sigla": "PL 4928/2023",
@@ -24097,7 +24121,7 @@
 "principal": [
 220635
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2494790": {
 "sigla": "PL 1507/2025",
@@ -24114,7 +24138,7 @@
 "principal": [
 220532
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2494601": {
 "sigla": "PL 1497/2025",
@@ -24131,7 +24155,7 @@
 "principal": [
 141456
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2494563": {
 "sigla": "PL 1492/2025",
@@ -24148,7 +24172,7 @@
 "principal": [
 220609
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2494198": {
 "sigla": "PL 1437/2025",
@@ -24165,7 +24189,7 @@
 "principal": [
 220531
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2494185": {
 "sigla": "PL 1436/2025",
@@ -24182,15 +24206,15 @@
 "principal": [
 178933
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2491063": {
 "sigla": "PL 1318/2025",
 "ementa": "Institui o Estatuto da Pessoa Intersexo (Lei Jacob Cristopher) e dá outras providências.",
 "apresentacao": "2025-03-31",
-"situacao": "Aguardando Encaminhamento",
-"data_situacao": "2026-10-28",
-"orgao": "CDHMIR",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-08",
+"orgao": "CCP",
 "lei": false,
 "tema": "mulheres",
 "autores": [
@@ -24199,7 +24223,7 @@
 "principal": [
 220623
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2491050": {
 "sigla": "PL 1315/2025",
@@ -24216,7 +24240,7 @@
 "principal": [
 178829
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2490467": {
 "sigla": "PL 1279/2025",
@@ -24233,7 +24257,7 @@
 "principal": [
 220658
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2490092": {
 "sigla": "PL 1239/2025",
@@ -24251,7 +24275,7 @@
 "principal": [
 73579
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2488720": {
 "sigla": "PL 1197/2025",
@@ -24268,15 +24292,15 @@
 "principal": [
 220553
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2488609": {
 "sigla": "PL 1193/2025",
 "ementa": "Altera a Lei 8.069 de 13 de julho de 1990, dispondo sobre a possibilidade de utilização do fundo da Criança e Adolescente para custeio de projetos para pessoas com espectro autista e com doenças raras.",
 "apresentacao": "2025-03-24",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-09-01",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-15",
+"orgao": "CPD",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -24285,7 +24309,7 @@
 "principal": [
 220656
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2488434": {
 "sigla": "PL 1171/2025",
@@ -24302,7 +24326,7 @@
 "principal": [
 165470
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2488018": {
 "sigla": "PL 1145/2025",
@@ -24319,7 +24343,7 @@
 "principal": [
 220589
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2487679": {
 "sigla": "PL 1112/2025",
@@ -24336,7 +24360,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2486453": {
 "sigla": "PL 889/2025",
@@ -24353,7 +24377,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2486169": {
 "sigla": "PL 815/2025",
@@ -24370,15 +24394,15 @@
 "principal": [
 220557
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2486034": {
 "sigla": "PL 785/2025",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer a necessidade de autorização judicial para a atuação de crianças e adolescentes como influenciadores digitais mirins, bem como para dispor sobre a proteção de crianças e adolescentes na produção e divulgação de conteúdo em aplicações de internet.",
 "apresentacao": "2025-03-07",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-08-19",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-16",
+"orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -24387,7 +24411,7 @@
 "principal": [
 220602
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2485929": {
 "sigla": "PL 764/2025",
@@ -24404,7 +24428,7 @@
 "principal": [
 220557
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2485897": {
 "sigla": "PL 749/2025",
@@ -24421,7 +24445,7 @@
 "principal": [
 220588
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2484112": {
 "sigla": "PL 487/2025",
@@ -24438,7 +24462,7 @@
 "principal": [
 204412
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482843": {
 "sigla": "PL 243/2025",
@@ -24449,9 +24473,59 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+204528,
+73579,
+160545,
+204388,
+220574,
+204572,
+220690,
+204460,
+204378,
+220666,
+220590,
+204511,
+220659,
+220625,
+178908,
+220583,
+220652,
+220654,
+220619,
+178929,
+220570,
+178871,
+204368,
+220545,
+220568,
+74273,
+204472,
+204520,
+204536,
+204526,
+156190,
+220547,
+220550,
+220530,
+204479,
+204570,
+161440,
+220626,
+74084,
+220633,
+220546,
+230767,
+204387,
+220621,
+220579,
+220560,
+137070
+],
+"principal": [
+204536
+],
+"lido_em": "2026-12-16"
 },
 "2482702": {
 "sigla": "PL 230/2025",
@@ -24468,7 +24542,7 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482658": {
 "sigla": "PL 199/2025",
@@ -24485,7 +24559,7 @@
 "principal": [
 204410
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482642": {
 "sigla": "PL 189/2025",
@@ -24502,7 +24576,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482587": {
 "sigla": "PL 167/2025",
@@ -24519,7 +24593,7 @@
 "principal": [
 74041
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482469": {
 "sigla": "PL 129/2025",
@@ -24536,7 +24610,7 @@
 "principal": [
 220540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482290": {
 "sigla": "PL 75/2025",
@@ -24553,7 +24627,7 @@
 "principal": [
 219585
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2482279": {
 "sigla": "PL 72/2025",
@@ -24570,7 +24644,7 @@
 "principal": [
 104552
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2481265": {
 "sigla": "PL 2891/2020",
@@ -24583,7 +24657,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2480176": {
 "sigla": "PL 4906/2024",
@@ -24600,7 +24674,7 @@
 "principal": [
 204444
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2476609": {
 "sigla": "PL 4731/2024",
@@ -24617,7 +24691,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2474804": {
 "sigla": "PL 4650/2024",
@@ -24634,7 +24708,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2473963": {
 "sigla": "PL 4631/2024",
@@ -24651,7 +24725,7 @@
 "principal": [
 220670
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2473353": {
 "sigla": "PL 4610/2024",
@@ -24668,7 +24742,7 @@
 "principal": [
 220560
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2470873": {
 "sigla": "PL 4474/2024",
@@ -24685,7 +24759,7 @@
 "principal": [
 220638
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2470260": {
 "sigla": "PL 4445/2024",
@@ -24702,7 +24776,7 @@
 "principal": [
 73701
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2470253": {
 "sigla": "PL 4441/2024",
@@ -24719,7 +24793,7 @@
 "principal": [
 220654
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2469892": {
 "sigla": "PL 4416/2024",
@@ -24736,15 +24810,15 @@
 "principal": [
 220652
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2468655": {
 "sigla": "PL 4360/2024",
 "ementa": "Modifica as Leis nºs 7.716, de 5 de janeiro de 1989; 8.069, de 13 de julho de 1990; 8.080, de 19 de setembro de 1990; 8.742, de 7 de dezembro de 1993 e 13.257, de 8 de março de 2016 para instituir medidas de prevenção e enfrentamento ao racismo praticado contra a primeira infância, crianças e adolescentes.",
 "apresentacao": "2024-11-12",
-"situacao": "Aguardando Encaminhamento",
-"data_situacao": "2026-12-02",
-"orgao": "CDHMIR",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-10",
+"orgao": "CCP",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -24755,14 +24829,14 @@
 "principal": [
 220555
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2467664": {
 "sigla": "PL 4305/2024",
 "ementa": "Altera dispositivos da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para garantir o direito ao lazer inclusivo para crianças e adolescentes com deficiência.",
 "apresentacao": "2024-11-11",
-"situacao": "Aguardando Parecer",
-"data_situacao": "2026-11-25",
+"situacao": "Pronta para Pauta",
+"data_situacao": "2026-12-14",
 "orgao": "CFT",
 "lei": false,
 "tema": "criancas",
@@ -24772,15 +24846,15 @@
 "principal": [
 220656
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2467208": {
 "sigla": "PL 4271/2024",
 "ementa": "ALTERA A LEI Nº 8.069, DE 13 DE JULHO DE 1990, ESTATUTO DA CRIANÇA E DO ADOLESCENTE (ECA).",
 "apresentacao": "2024-11-05",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2026-08-11",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-16",
+"orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -24789,7 +24863,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2467204": {
 "sigla": "PL 4270/2024",
@@ -24800,9 +24874,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+220565
+],
+"principal": [
+220565
+],
+"lido_em": "2026-12-16"
 },
 "2466841": {
 "sigla": "PL 4245/2024",
@@ -24819,7 +24897,7 @@
 "principal": [
 220654
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2466094": {
 "sigla": "PL 4182/2024",
@@ -24836,7 +24914,7 @@
 "principal": [
 204570
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2465166": {
 "sigla": "PL 4124/2024",
@@ -24853,7 +24931,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2463074": {
 "sigla": "PL 3992/2024",
@@ -24870,7 +24948,7 @@
 "principal": [
 160629
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2459991": {
 "sigla": "PL 3800/2024",
@@ -24887,7 +24965,7 @@
 "principal": [
 204450
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2459450": {
 "sigla": "PL 3752/2024",
@@ -24904,27 +24982,31 @@
 "principal": [
 204444
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2459320": {
 "sigla": "PL 3724/2024",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, de forma a vedar que crianças e adolescentes divulguem em plataforma online de compartilhamento de vídeos, ou outro meio audiovisual, produtos que lhe sejam proibidos o consumo",
 "apresentacao": "2024-09-26",
-"situacao": "Pronta para Pauta",
-"data_situacao": "2026-12-02",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-15",
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-07"
+"autores": [
+157130
+],
+"principal": [
+157130
+],
+"lido_em": "2026-12-16"
 },
 "2457862": {
 "sigla": "PL 3525/2024",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para assegurar à parturiente o direito de ser acompanhada por um profissional de fotografia e filmagem de sua escolha durante o período de trabalho de parto, parto e pós-parto imediato.",
 "apresentacao": "2024-09-11",
 "situacao": "Pronta para Pauta",
-"data_situacao": "2026-11-04",
+"data_situacao": "2026-12-15",
 "orgao": "CDC",
 "lei": false,
 "tema": "criancas",
@@ -24934,7 +25016,7 @@
 "principal": [
 204455
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2457680": {
 "sigla": "PL 3519/2024",
@@ -24945,9 +25027,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+178843
+],
+"principal": [
+178843
+],
+"lido_em": "2026-12-16"
 },
 "2457321": {
 "sigla": "PL 3489/2024",
@@ -24964,7 +25050,7 @@
 "principal": [
 204550
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2455446": {
 "sigla": "PL 3326/2024",
@@ -24981,7 +25067,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2453963": {
 "sigla": "PL 3227/2024",
@@ -24998,7 +25084,7 @@
 "principal": [
 98615
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2453916": {
 "sigla": "PL 3216/2024",
@@ -25015,7 +25101,7 @@
 "principal": [
 229225
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2453398": {
 "sigla": "PL 3181/2024",
@@ -25032,7 +25118,7 @@
 "principal": [
 220577
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2453098": {
 "sigla": "PL 3173/2024",
@@ -25049,7 +25135,7 @@
 "principal": [
 204570
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2451881": {
 "sigla": "PL 3105/2024",
@@ -25066,14 +25152,14 @@
 "principal": [
 204572
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2450270": {
 "sigla": "PL 2977/2024",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências, para assegurar medidas contra a subtração internacional de crianças e adolescentes.",
 "apresentacao": "2024-07-22",
-"situacao": "Aguardando Recurso",
-"data_situacao": "2026-11-30",
+"situacao": "Aguardando Envio à Redação Final",
+"data_situacao": "2026-12-10",
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
@@ -25083,14 +25169,14 @@
 "principal": [
 143632
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2449221": {
 "sigla": "PL 2891/2024",
 "ementa": "Dispõe sobre o Cuidado ao Bebê Prematuro e altera a Lei nº 8.069, de 13 de julho de 1990, que \"dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências.",
 "apresentacao": "2024-07-15",
-"situacao": "Aguardando Parecer",
-"data_situacao": "2026-12-02",
+"situacao": "Pronta para Pauta",
+"data_situacao": "2026-12-07",
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
@@ -25100,7 +25186,7 @@
 "principal": [
 204360
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2448300": {
 "sigla": "PL 2815/2024",
@@ -25117,7 +25203,7 @@
 "principal": [
 228837
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2448043": {
 "sigla": "PL 2807/2024",
@@ -25128,9 +25214,13 @@
 "orgao": "CCP",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+204550
+],
+"principal": [
+204550
+],
+"lido_em": "2026-12-16"
 },
 "2447693": {
 "sigla": "PL 2790/2024",
@@ -25147,15 +25237,15 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2445769": {
 "sigla": "PL 2717/2024",
 "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, para incluir a adrenoleucodistrofia ligada ao cromossomo X (ALD-X) e outras doenças peroxissomais no Programa Nacional de Triagem Neonatal.",
 "apresentacao": "2024-07-03",
-"situacao": "Aguardando Deliberação",
-"data_situacao": "2025-09-26",
-"orgao": "CPASF",
+"situacao": "Aguardando Designação de Relator(a)",
+"data_situacao": "2026-12-15",
+"orgao": "CSAUDE",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -25164,7 +25254,7 @@
 "principal": [
 161440
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2445631": {
 "sigla": "PL 2709/2024",
@@ -25181,14 +25271,14 @@
 "principal": [
 220695
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2445476": {
 "sigla": "PL 2705/2024",
 "ementa": "Altera dispositivos da Lei nº 8.069, de 13 de julho de 1990; da Lei nº 9.394, de 20 de dezembro de 1996; da Lei nº 12.764, de 27 de dezembro de 2012 e da Lei nº 13.146, de 6 de julho de 2015 a fim de atualizar a nomenclatura utilizada para referir-se às pessoas com deficiência, além de padronizar, conforme as normas precedentes, as competências do profissional responsável pelo atendimento educacional especializado.",
 "apresentacao": "2024-07-03",
-"situacao": "Aguardando Recurso",
-"data_situacao": "2026-11-30",
+"situacao": "Aguardando Envio à Redação Final",
+"data_situacao": "2026-12-10",
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
@@ -25198,7 +25288,7 @@
 "principal": [
 226837
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2443477": {
 "sigla": "PL 2582/2024",
@@ -25215,7 +25305,7 @@
 "principal": [
 220690
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2440019": {
 "sigla": "PL 2325/2024",
@@ -25232,7 +25322,7 @@
 "principal": [
 220619
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2439713": {
 "sigla": "PL 660/2019",
@@ -25245,7 +25335,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2439466": {
 "sigla": "PL 2286/2024",
@@ -25262,7 +25352,7 @@
 "principal": [
 204422
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2438956": {
 "sigla": "PL 2246/2024",
@@ -25273,9 +25363,13 @@
 "orgao": "CPASF",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+220673
+],
+"principal": [
+220673
+],
+"lido_em": "2026-12-16"
 },
 "2438787": {
 "sigla": "PL 2234/2024",
@@ -25320,9 +25414,13 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+74856
+],
+"principal": [
+74856
+],
+"lido_em": "2026-12-16"
 },
 "2437743": {
 "sigla": "PL 2168/2024",
@@ -25339,7 +25437,7 @@
 "principal": [
 213274
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2437538": {
 "sigla": "PL 2161/2024",
@@ -25356,7 +25454,7 @@
 "principal": [
 98615
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2436942": {
 "sigla": "PL 2108/2024",
@@ -25373,7 +25471,7 @@
 "principal": [
 73768
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2436287": {
 "sigla": "PL 2027/2024",
@@ -25390,7 +25488,7 @@
 "principal": [
 204511
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2435384": {
 "sigla": "PL 1978/2024",
@@ -25407,7 +25505,7 @@
 "principal": [
 220690
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2433029": {
 "sigla": "PL 1779/2024",
@@ -25424,7 +25522,7 @@
 "principal": [
 220565
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2432410": {
 "sigla": "PL 2846/2021",
@@ -25437,7 +25535,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2429100": {
 "sigla": "PL 1402/2024",
@@ -25454,7 +25552,7 @@
 "principal": [
 220571
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2428988": {
 "sigla": "PL 1396/2024",
@@ -25471,7 +25569,7 @@
 "principal": [
 220579
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2424976": {
 "sigla": "PL 1136/2024",
@@ -25488,7 +25586,7 @@
 "principal": [
 204540
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2424793": {
 "sigla": "PL 1107/2024",
@@ -25505,7 +25603,7 @@
 "principal": [
 220623
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2423254": {
 "sigla": "PL 955/2024",
@@ -25528,7 +25626,7 @@
 "principal": [
 220619
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2423166": {
 "sigla": "PL 943/2024",
@@ -25545,7 +25643,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2423157": {
 "sigla": "PL 942/2024",
@@ -25575,7 +25673,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2421244": {
 "sigla": "PL 772/2024",
@@ -25592,7 +25690,7 @@
 "principal": [
 227370
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2419735": {
 "sigla": "PL 620/2024",
@@ -25609,7 +25707,7 @@
 "principal": [
 220611
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2419214": {
 "sigla": "PL 550/2024",
@@ -25626,7 +25724,7 @@
 "principal": [
 220568
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418899": {
 "sigla": "PL 486/2024",
@@ -25643,7 +25741,7 @@
 "principal": [
 220578
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418716": {
 "sigla": "PL 443/2024",
@@ -25660,7 +25758,7 @@
 "principal": [
 141421
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418519": {
 "sigla": "PL 405/2024",
@@ -25677,7 +25775,7 @@
 "principal": [
 220665
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418454": {
 "sigla": "PL 385/2024",
@@ -25694,7 +25792,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418053": {
 "sigla": "PL 304/2024",
@@ -25711,7 +25809,7 @@
 "principal": [
 220579
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2418035": {
 "sigla": "PL 299/2024",
@@ -25728,7 +25826,7 @@
 "principal": [
 178843
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2417946": {
 "sigla": "PL 277/2024",
@@ -25745,7 +25843,7 @@
 "principal": [
 204511
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2417679": {
 "sigla": "PL 232/2024",
@@ -25762,7 +25860,7 @@
 "principal": [
 220644
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2417492": {
 "sigla": "PL 180/2024",
@@ -25779,7 +25877,7 @@
 "principal": [
 178931
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2417205": {
 "sigla": "PL 136/2024",
@@ -25797,7 +25895,7 @@
 "principal": [
 178947
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2417196": {
 "sigla": "PL 135/2024",
@@ -25817,7 +25915,7 @@
 "principal": [
 178972
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2416897": {
 "sigla": "PL 35/2024",
@@ -25828,9 +25926,13 @@
 "orgao": "CCJC",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-06"
+"autores": [
+220701
+],
+"principal": [
+220701
+],
+"lido_em": "2026-12-16"
 },
 "2416879": {
 "sigla": "PL 26/2024",
@@ -25847,7 +25949,7 @@
 "principal": [
 220701
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2416533": {
 "sigla": "PL 6211/2023",
@@ -25864,7 +25966,7 @@
 "principal": [
 178989
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2415024": {
 "sigla": "PL 6101/2023",
@@ -25881,7 +25983,7 @@
 "principal": [
 220531
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2412743": {
 "sigla": "PL 5992/2023",
@@ -25898,7 +26000,7 @@
 "principal": [
 204450
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2408816": {
 "sigla": "PL 5823/2023",
@@ -25915,7 +26017,7 @@
 "principal": [
 74041
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2408615": {
 "sigla": "PL 5800/2023",
@@ -25932,7 +26034,7 @@
 "principal": [
 220614
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2406639": {
 "sigla": "PL 5700/2023",
@@ -25949,7 +26051,7 @@
 "principal": [
 220549
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2406508": {
 "sigla": "PL 5694/2023",
@@ -25966,7 +26068,7 @@
 "principal": [
 220534
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2406242": {
 "sigla": "PL 5670/2023",
@@ -25983,7 +26085,7 @@
 "principal": [
 220576
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2406231": {
 "sigla": "PL 5669/2023",
@@ -26009,7 +26111,7 @@
 "principal": [
 204410
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2406225": {
 "sigla": "PL 5667/2023",
@@ -26020,9 +26122,13 @@
 "orgao": "CCOM",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-07"
+"autores": [
+220665
+],
+"principal": [
+220665
+],
+"lido_em": "2026-12-16"
 },
 "2405468": {
 "sigla": "PL 5623/2023",
@@ -26039,7 +26145,7 @@
 "principal": [
 220576
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2404381": {
 "sigla": "PL 5553/2023",
@@ -26056,7 +26162,7 @@
 "principal": [
 204494
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2403526": {
 "sigla": "PL 5474/2023",
@@ -26073,7 +26179,7 @@
 "principal": [
 220689
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2403438": {
 "sigla": "PL 5463/2023",
@@ -26090,7 +26196,7 @@
 "principal": [
 178943
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2403370": {
 "sigla": "PL 5457/2023",
@@ -26107,7 +26213,7 @@
 "principal": [
 220665
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2401991": {
 "sigla": "PL 5388/2023",
@@ -26124,7 +26230,7 @@
 "principal": [
 160548
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2401975": {
 "sigla": "PL 5387/2023",
@@ -26141,7 +26247,7 @@
 "principal": [
 73486
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2401304": {
 "sigla": "PL 5359/2023",
@@ -26158,7 +26264,7 @@
 "principal": [
 160575
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2401094": {
 "sigla": "PL 5322/2023",
@@ -26175,7 +26281,7 @@
 "principal": [
 220657
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2400029": {
 "sigla": "PL 5250/2023",
@@ -26192,7 +26298,7 @@
 "principal": [
 221148
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2399581": {
 "sigla": "PL 5224/2023",
@@ -26203,9 +26309,13 @@
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-07"
+"autores": [
+226075
+],
+"principal": [
+226075
+],
+"lido_em": "2026-12-16"
 },
 "2399394": {
 "sigla": "PL 5191/2023",
@@ -26222,7 +26332,7 @@
 "principal": [
 141555
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2396863": {
 "sigla": "PL 5035/2023",
@@ -26239,7 +26349,7 @@
 "principal": [
 204372
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2396087": {
 "sigla": "PL 5012/2023",
@@ -26256,7 +26366,7 @@
 "principal": [
 220547
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2394710": {
 "sigla": "PL 4913/2023",
@@ -26273,7 +26383,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2394656": {
 "sigla": "PL 4897/2023",
@@ -26292,15 +26402,15 @@
 "principal": [
 178972
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2394518": {
 "sigla": "PL 4887/2023",
 "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
 "apresentacao": "2023-10-09",
-"situacao": "Aguardando Apreciação pelo Senado Federal",
-"data_situacao": "2026-12-01",
-"orgao": "MESA",
+"situacao": "Aguardando Encaminhamento",
+"data_situacao": "2026-12-10",
+"orgao": "CFT",
 "lei": false,
 "tema": "criancas",
 "autores": [
@@ -26309,7 +26419,7 @@
 "principal": [
 220704
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2394338": {
 "sigla": "PL 4867/2023",
@@ -26326,7 +26436,7 @@
 "principal": [
 178943
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2392228": {
 "sigla": "PL 4776/2023",
@@ -26337,9 +26447,13 @@
 "orgao": "MESA",
 "lei": false,
 "tema": "criancas",
-"autores": [],
-"principal": [],
-"lido_em": "2026-12-07"
+"autores": [
+139285
+],
+"principal": [
+139285
+],
+"lido_em": "2026-12-16"
 },
 "2392073": {
 "sigla": "PL 4760/2023",
@@ -26361,7 +26475,7 @@
 "principal": [
 220667
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2391624": {
 "sigla": "PL 4732/2023",
@@ -26378,7 +26492,7 @@
 "principal": [
 220665
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2391621": {
 "sigla": "PL 2275/2022",
@@ -26391,7 +26505,7 @@
 "tema": "criancas",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2391486": {
 "sigla": "PL 4723/2023",
@@ -26408,7 +26522,7 @@
 "principal": [
 220625
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2390118": {
 "sigla": "PL 4641/2023",
@@ -26425,7 +26539,7 @@
 "principal": [
 220586
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2389586": {
 "sigla": "PL 4602/2023",
@@ -26442,7 +26556,7 @@
 "principal": [
 74856
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2388507": {
 "sigla": "PL 4537/2023",
@@ -26459,7 +26573,7 @@
 "principal": [
 74585
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2387481": {
 "sigla": "PL 4452/2023",
@@ -26476,7 +26590,7 @@
 "principal": [
 220712
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2385938": {
 "sigla": "PL 4326/2023",
@@ -26493,7 +26607,7 @@
 "principal": [
 220700
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2384569": {
 "sigla": "PL 4235/2023",
@@ -26510,7 +26624,7 @@
 "principal": [
 89536
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2381640": {
 "sigla": "PL 4068/2023",
@@ -26527,7 +26641,7 @@
 "principal": [
 220659
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2381449": {
 "sigla": "PL 4053/2023",
@@ -26546,7 +26660,7 @@
 "principal": [
 178972
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2380985": {
 "sigla": "PL 4026/2023",
@@ -26563,7 +26677,7 @@
 "principal": [
 178843
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2380743": {
 "sigla": "PL 4000/2023",
@@ -26580,7 +26694,7 @@
 "principal": [
 73486
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2380732": {
 "sigla": "PL 3997/2023",
@@ -26597,7 +26711,7 @@
 "principal": [
 143632
 ],
-"lido_em": "2026-12-07"
+"lido_em": "2026-12-16"
 },
 "2380538": {
 "sigla": "PL 3981/2023",
@@ -30087,7 +30201,7 @@
 "principal": [
 220604
 ],
-"lido_em": "2026-12-06"
+"lido_em": "2026-12-16"
 },
 "2653948": {
 "sigla": "PL 5856/2026",

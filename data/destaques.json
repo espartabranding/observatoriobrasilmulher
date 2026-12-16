@@ -1,5 +1,86 @@
 [
  {
+  "id": "a9e4743a7c",
+  "grupo": "9e4743a7c38e",
+  "e": "A",
+  "img": "conselho-tutelar-casarao",
+  "iso": "2026-12-16T17:50:14+00:00",
+  "date": "16 dez 2026",
+  "h": "Conselhos Tutelares, órgãos de segurança e Secretaria de Educação de Caucaia recebem equipamentos por meio de acordos do MP",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 16 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/conselhos-tutelares-orgaos-de-seguranca-e-secretaria-de-educacao-de-caucaia-recebem-equipamentos-por-meio-de-acordos-do-mp/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T19:55:54.693596+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "a77c4c7a50",
+  "grupo": "77c4c7a5052d",
+  "e": "P",
+  "img": "r-nordeste",
+  "iso": "2026-12-16T17:00:06+00:00",
+  "date": "16 dez 2026",
+  "h": "Sem acordo, Câmara deixa votação da redução da maioridade penal e do PL da misoginia para 2027",
+  "t": "Notícia publicada por O Globo em 16 dez 2026 e repercutida por mais 4 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-congresso/camara-deixa-maioridade-penal-misoginia-e-fim-da-reeleicao-para-2027/"
+   ],
+   [
+    "CartaCapital",
+    "https://www.cartacapital.com.br/politica/sem-acordo-camara-adia-para-2027-votacao-de-reducao-da-maioridade-penal-e-criminalizacao-da-misoginia/"
+   ],
+   [
+    "O Sul",
+    "https://www.osul.com.br/sem-acordo-camara-dos-deputados-deixa-maioridade-penal-e-projeto-da-misoginia-para-2027/"
+   ],
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/politica/sem-acordo-camara-deixa-maioridade-penal-e-projeto-da-misoginia-para-2027/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T19:55:54.693596+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
+  "id": "a15b2e3bbb",
+  "grupo": "15b2e3bbb76c",
+  "e": "N",
+  "img": "delegacia-geral",
+  "iso": "2026-12-16T16:29:50+00:00",
+  "date": "16 dez 2026",
+  "h": "Projeto do Judiciário trabalha reflexão e autorresponsabilidade com homens em cumprimento de medidas protetivas",
+  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 16 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TJCE – Tribunal de Justiça do Ceará",
+    "https://www.tjce.jus.br/noticias/projeto-do-judiciario-trabalha-reflexao-e-autorresponsabilidade-com-homens-em-cumprimento-de-medidas-protetivas/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-16T19:55:54.693596+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
   "id": "af788242a2",
   "grupo": "f788242a2821",
   "e": "I",
@@ -7261,96 +7342,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-01T21:12:23.522163+00:00"
- },
- {
-  "id": "aa1d2720b7",
-  "grupo": "a1d2720b78c9",
-  "e": "A",
-  "img": "r-sul",
-  "iso": "2026-11-01T19:41:11+00:00",
-  "date": "1 nov 2026",
-  "h": "Adolescente de 17 anos desaparecido há três dias é encontrado morto dentro do mar em praia de SC",
-  "t": "Notícia publicada por ND+ (SC) em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ND+ (SC)",
-    "https://ndmais.com.br/seguranca/adolescente-de-17-anos-que-estava-desaparecido-e-encontrado-morto-em-praia-de-sc/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T21:12:23.522163+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a7686d5247",
-  "grupo": "7686d5247d09",
-  "e": "S",
-  "img": "f-ufmg-reitoria",
-  "iso": "2026-11-01T18:47:24+00:00",
-  "date": "1 nov 2026",
-  "h": "Machismo? Libertadores masculina paga até 16 vezes mais que a feminina",
-  "t": "Notícia publicada por A Tarde em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Tarde",
-    "https://atarde.com.br/esportes/machismo-libertadores-masculina-paga-ate-16-vezes-mais-que-a-feminina-1407935"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T07:41:41.761230+00:00"
- },
- {
-  "id": "a5b9466f73",
-  "grupo": "5b9466f73b76",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-11-01T15:36:32+00:00",
-  "date": "1 nov 2026",
-  "h": "Mulher é morta a facadas pelo companheiro em Colatina",
-  "t": "Notícia publicada por Folha Vitória (ES) em 1 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta (ES)",
-    "https://www.agazeta.com.br/agora/mulher-e-morta-a-facadas-no-meio-da-rua-pelo-companheiro-em-colatina-1126"
-   ],
-   [
-    "Folha Vitória (ES)",
-    "https://www.folhavitoria.com.br/policia/mulher-e-morta-a-facadas-pelo-companheiro-em-colatina/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T00:45:09.990597+00:00"
- },
- {
-  "id": "a38a6352a5",
-  "grupo": "38a6352a526f",
-  "e": "A",
-  "img": "conselho-tutelar-casarao",
-  "iso": "2026-11-01T14:54:53+00:00",
-  "date": "1 nov 2026",
-  "h": "PM encontra moto furtada em garagem ao apurar denúncia de violência doméstica em MG",
-  "t": "Notícia publicada por g1 em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/01/pm-encontra-moto-furtada-em-garagem-ao-apurar-denuncia-de-violencia-domestica-em-mg.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T21:12:23.522163+00:00",
-  "uf": [
-   "MG",
-   "SP"
-  ]
  }
 ]
