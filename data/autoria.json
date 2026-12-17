@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-17T01:28:29.031130+00:00",
+"gerado_em": "2026-12-17T21:14:10.288152+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30845,6 +30845,23 @@
 141456
 ],
 "lido_em": "2026-12-16"
+},
+"2667132": {
+"sigla": "PL 6381/2026",
+"ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de prevenção ao uso de ferramentas de geração ou manipulação digital de imagens, vídeos e áudios na produção de material de violência sexual contra criança ou adolescente e aperfeiçoar a resposta das instituições de ensino a essas ocorrências.",
+"apresentacao": "2026-12-17",
+"situacao": "",
+"data_situacao": "2026-12-17",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+220599
+],
+"principal": [
+220599
+],
+"lido_em": "2026-12-17"
 }
 },
 "deputados": {
