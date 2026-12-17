@@ -1,5 +1,51 @@
 [
  {
+  "id": "a63786fe75",
+  "grupo": "63786fe75d78",
+  "e": "A",
+  "img": "dados-rede",
+  "iso": "2026-12-16T21:37:52+00:00",
+  "date": "16 dez 2026",
+  "h": "Bebê de oito meses morre com ferimentos na região íntima e pais são levados à delegacia em Maceió",
+  "t": "Notícia publicada por TNH1 em 16 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TNH1",
+    "https://www.tnh1.com.br/noticia/nid/bebe-de-oito-meses-morre-com-ferimentos-na-regiao-intima-e-pais-sao-levados-a-delegacia-em-maceio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T01:25:52.930433+00:00",
+  "uf": [
+   "AL"
+  ]
+ },
+ {
+  "id": "ad4579dbc9",
+  "grupo": "d4579dbc9513",
+  "e": "A",
+  "img": "r-sul",
+  "iso": "2026-12-16T19:36:48+00:00",
+  "date": "16 dez 2026",
+  "h": "Homem mata companheira de 16 anos a facadas, fere filha bebê e acaba morto pela PM em Joinville",
+  "t": "Notícia publicada por SCC10 em 16 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "SCC10",
+    "https://scc10.com.br/cotidiano/seguranca/homem-mata-companheira-16-anos-fere-bebe-joinville/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T01:25:52.930433+00:00",
+  "uf": [
+   "SC"
+  ]
+ },
+ {
   "id": "a9e4743a7c",
   "grupo": "9e4743a7c38e",
   "e": "A",
@@ -76,6 +122,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-16T19:55:54.693596+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "acee23a60f",
+  "grupo": "cee23a60f3ca",
+  "e": "N",
+  "img": "f-paulista-noite",
+  "iso": "2026-12-16T14:48:14+00:00",
+  "date": "16 dez 2026",
+  "h": "Homem é preso em flagrante pela PCCE por descumprir medida protetiva em Iguatu",
+  "t": "Notícia publicada por Governo do Ceará – Notícias em 16 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Ceará – Notícias",
+    "https://www.ce.gov.br/2026/12/16/homem-e-preso-em-flagrante-pela-pcce-por-descumprir-medida-protetiva-em-iguatu/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T01:25:52.930433+00:00",
   "uf": [
    "CE"
   ]
@@ -7233,114 +7302,5 @@
   "uf": [
    "PB"
   ]
- },
- {
-  "id": "acefc3095f",
-  "grupo": "cefc3095f077",
-  "e": "L",
-  "img": "mpba-sede",
-  "iso": "2026-11-01T22:49:00+00:00",
-  "date": "1 nov 2026",
-  "h": "Casos de violência política quadruplicam em outubro no Disque 100",
-  "t": "Notícia publicada por Poder360 em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Poder360",
-    "https://www.poder360.com.br/poder-eleicoes-2026/casos-de-violencia-politica-quadruplicam-em-outubro-no-disque-100/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T07:41:41.761230+00:00"
- },
- {
-  "id": "a3ec17d5c3",
-  "grupo": "3ec17d5c3763",
-  "e": "A",
-  "img": "r-co",
-  "iso": "2026-11-01T21:13:00+00:00",
-  "date": "1 nov 2026",
-  "h": "No mês da criança, 21 inquéritos de estupro de vulnerável foram abertos por dia",
-  "t": "Notícia publicada por Campo Grande News (MS) em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Campo Grande News (MS)",
-    "https://www.campograndenews.com.br/brasil/cidades/no-mes-da-crianca-21-inqueritos-de-estupro-de-vulneravel-foram-abertos-por-dia"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T00:45:09.990597+00:00",
-  "uf": [
-   "MS"
-  ]
- },
- {
-  "id": "a52c41edfd",
-  "grupo": "52c41edfd24d",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-11-01T20:52:00+00:00",
-  "date": "1 nov 2026",
-  "h": "Homem é morto a facada após discussão com a companheira",
-  "t": "Notícia publicada por Campo Grande News (MS) em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Campo Grande News (MS)",
-    "https://www.campograndenews.com.br/cidades/interior/homem-e-morto-a-facada-apos-discussao-com-a-companheira"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T00:45:09.990597+00:00",
-  "uf": [
-   "MS"
-  ]
- },
- {
-  "id": "ab97a6c8b7",
-  "grupo": "b97a6c8b75dc",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-11-01T20:43:07+00:00",
-  "date": "1 nov 2026",
-  "h": "Motoristas podem avançar sinal vermelho de madrugada em Goiânia; veja regras",
-  "t": "Notícia publicada por Mais Goiás em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/cidades/goiania/motoristas-podem-avancar-sinal-vermelho-de-madrugada-em-goiania-veja-regras/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T07:41:41.761230+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "aae540e31a",
-  "grupo": "ae540e31a630",
-  "e": "S",
-  "img": "f-usp-reitoria",
-  "iso": "2026-11-01T20:00:46+00:00",
-  "date": "1 nov 2026",
-  "h": "Ambiciosa ou inconveniente? Filme com Isabelle Huppert explora o julgamento das mulheres",
-  "t": "Notícia publicada por CLAUDIA em 1 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CLAUDIA",
-    "https://claudia.abril.com.br/coluna/ana-claudia-paixao/a-ilustre-desconhecida-critica-filme-isabelle-huppert/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-01T21:12:23.522163+00:00"
  }
 ]
