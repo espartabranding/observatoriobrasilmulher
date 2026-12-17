@@ -1,5 +1,79 @@
 [
  {
+  "id": "a0a08811ec",
+  "grupo": "0a08811ec77b",
+  "e": "L",
+  "img": "r-norte",
+  "iso": "2026-12-17T14:55:25+00:00",
+  "date": "17 dez 2026",
+  "h": "Mãe de homem morto durante festa no Acre deve receber R$ 100 mil de indenização de empresa organizadora",
+  "t": "Notícia publicada por A Gazeta do Acre em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta do Acre",
+    "https://agazetadoacre.com/2026/12/noticias/geral/mae-de-homem-morto-durante-festa-no-acre-deve-receber-r-100-mil-de-indenizacao-de-empresa-organizadora/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T16:34:24.732244+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "a8b66976ac",
+  "grupo": "8b66976ac457",
+  "e": "T",
+  "img": "cabo-fibra-monitor",
+  "iso": "2026-12-17T14:24:00+00:00",
+  "date": "17 dez 2026",
+  "h": "Jornalista de MS fornecia chips para extorquir mulheres com nudes, diz Polícia",
+  "t": "Notícia publicada por Campo Grande News (MS) em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Campo Grande News (MS)",
+    "https://www.campograndenews.com.br/cidades/capital/jornalista-de-ms-fornecia-chips-para-extorquir-mulheres-com-nudes-diz-policia"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T16:34:24.732244+00:00",
+  "uf": [
+   "RS"
+  ]
+ },
+ {
+  "id": "abd66821a1",
+  "grupo": "bd66821a1691",
+  "e": "N",
+  "img": "delegacia-viatura",
+  "iso": "2026-12-17T12:38:00+00:00",
+  "date": "17 dez 2026",
+  "h": "Adolescente lavador de carros é assassinado a tiros na Avenida Maranhão",
+  "t": "Notícia publicada por Cidade Verde (PI) em 17 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/17/assassinado-tiros-teresina.ghtml"
+   ],
+   [
+    "Cidade Verde (PI)",
+    "https://cidadeverde.com/ultimas/468197/adolescente-lavador-de-carros-e-assassinado-a-tiros-na-avenida-maranhao"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-17T16:34:24.732244+00:00",
+  "uf": [
+   "MA",
+   "PI"
+  ]
+ },
+ {
   "id": "a63786fe75",
   "grupo": "63786fe75d78",
   "e": "A",
@@ -7235,72 +7309,6 @@
   "uf": [
    "MG",
    "SP"
-  ]
- },
- {
-  "id": "a71cb44974",
-  "grupo": "71cb4497408b",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-11-02T13:40:00+00:00",
-  "date": "2 nov 2026",
-  "h": "Grande São Paulo registra queda de 27% nos feminicídios entre janeiro e setembro",
-  "t": "Notícia publicada por Agência SP em 2 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/seguranca-publica/feminicidios-caem-27-na-grande-sao-paulo-entre-janeiro-e-setembro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-03T02:55:46.819017+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a6b3a762ca",
-  "grupo": "6b3a762cafbf",
-  "e": "L",
-  "img": "mpmg-sede",
-  "iso": "2026-11-02T13:19:14+00:00",
-  "date": "2 nov 2026",
-  "h": "Mãe é condenada a 7 prisões perpétuas nos EUA após filha de 11 anos ser abusada pelo padrasto e dar à luz em casa",
-  "t": "Notícia publicada por O Globo em 2 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/mundo/epoca/noticia/2026/11/02/mae-e-condenada-a-7-prisoes-perpetuas-nos-eua-apos-filha-de-11-anos-ser-abusada-pelo-padrasto-e-dar-a-luz-em-casa.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T20:22:31.971401+00:00"
- },
- {
-  "id": "aa6aa3d265",
-  "grupo": "a6aa3d26518c",
-  "e": "H",
-  "img": "r-nordeste",
-  "iso": "2026-11-02T06:34:06+00:00",
-  "date": "2 nov 2026",
-  "h": "Acidente entre carro e moto deixa dois mortos e uma mulher ferida, em Gado Bravo",
-  "t": "Notícia publicada por Jornal da Paraíba em 2 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal da Paraíba",
-    "https://jornaldaparaiba.com.br/cotidiano/acidente-entre-carro-e-moto-deixa-dois-mortos-e-uma-mulher-ferida-em-gado-bravo"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-02T20:22:31.971401+00:00",
-  "uf": [
-   "PB"
   ]
  }
 ]
