@@ -1,5 +1,51 @@
 [
  {
+  "id": "a5ff15c9e7",
+  "grupo": "5ff15c9e7548",
+  "e": "T",
+  "img": "tecnologia",
+  "iso": "2026-12-17T23:56:54+00:00",
+  "date": "17 dez 2026",
+  "h": "Mais uma! Fiuk grava com influenciadora baiana após vídeo íntimo com Andressa Urach",
+  "t": "Notícia publicada por BNews em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "BNews",
+    "https://www.bnews.com.br/noticias/entretenimento/mais-uma-fiuk-grava-com-influenciadora-baiana-apos-video-intimo-com-andressa-urach.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-18T00:33:56.209384+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "ab43471947",
+  "grupo": "b4347194786d",
+  "e": "I",
+  "img": "r-nordeste",
+  "iso": "2026-12-17T19:13:50+00:00",
+  "date": "17 dez 2026",
+  "h": "Audiência coletiva discute fortalecimento de ações integradas no combate ao trabalho infantil em Maceió",
+  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPT – Ministério Público do Trabalho",
+    "https://mpt.mp.br/pgt/noticias/audiencia-coletiva-discute-fortalecimento-de-acoes-integradas-no-combate-ao-trabalho-infantil-em-maceio"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-18T00:33:56.209384+00:00",
+  "uf": [
+   "AL"
+  ]
+ },
+ {
   "id": "a9babe7e13",
   "grupo": "9babe7e132b4",
   "e": "N",
@@ -47,6 +93,30 @@
   "criado_em": "2026-12-17T21:12:35.767629+00:00",
   "uf": [
    "ES"
+  ]
+ },
+ {
+  "id": "a343cd987f",
+  "grupo": "343cd987f1fa",
+  "e": "P",
+  "img": "planalto-arcos",
+  "iso": "2026-12-17T15:51:00+00:00",
+  "date": "17 dez 2026",
+  "h": "Áudio: CDH aprova protocolo para atendimento a mulheres vítimas de violência",
+  "t": "Notícia publicada por Agência Senado em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/cdh-aprova-protocolo-para-atendimento-a-mulheres-vitimas-de-violencia"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-18T00:33:56.209384+00:00",
+  "uf": [
+   "AL",
+   "DF"
   ]
  },
  {
@@ -7329,29 +7399,6 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-03T17:52:24.156475+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "a74e28aa2d",
-  "grupo": "74e28aa2d304",
-  "e": "H",
-  "img": "f-hospital-estadual",
-  "iso": "2026-11-03T00:20:40+00:00",
-  "date": "2 nov 2026",
-  "h": "Mulher simula dor para ir a hospital e denuncia cárcere em Goiás",
-  "t": "Notícia publicada por CNN Brasil em 2 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/nacional/centro-oeste/go/mulher-simula-dor-para-ir-a-hospital-e-denuncia-carcere-em-goias/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-03T02:55:46.819017+00:00",
   "uf": [
    "GO"
   ]

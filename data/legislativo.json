@@ -1,7 +1,23 @@
 {
- "gerado_em": "2026-12-17T21:13:39.821217+00:00",
+ "gerado_em": "2026-12-18T00:35:04.004130+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
+  {
+   "id": 2612930,
+   "sigla": "PL 896/2023",
+   "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.",
+   "apresentacao": "2026-03-30",
+   "situacao": "Pronta para Pauta",
+   "orgao": "PLEN",
+   "data_situacao": "2026-12-16",
+   "andamento": "Matéria não apreciada em face do encerramento da Sessão.",
+   "regime": "Urgência (Art. 155, RICD)",
+   "etapa": "Pronto para votação no Plenário",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930",
+   "enquete": "https://www.camara.leg.br/enquetes/2612930",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107208"
+  },
   {
    "id": 2476909,
    "sigla": "PL 4754/2024",
@@ -145,6 +161,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364840",
    "enquete": "https://www.camara.leg.br/enquetes/2364840",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2277659"
+  },
+  {
+   "id": 2617641,
+   "sigla": "PL 1922/2026",
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a realização de audiência admonitória no caso de revogação de prisão preventiva ou liberdade provisória.",
+   "apresentacao": "2026-04-22",
+   "situacao": "Pronta para Pauta",
+   "orgao": "CMULHER",
+   "data_situacao": "2026-12-15",
+   "andamento": "Retirado de pauta, de ofício, em razão da ausência da Relatora",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Pronto para votação na comissão",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617641",
+   "enquete": "https://www.camara.leg.br/enquetes/2617641",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116395"
   },
   {
    "id": 2603138,
@@ -771,22 +803,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3020073"
   },
   {
-   "id": 2617641,
-   "sigla": "PL 1922/2026",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a realização de audiência admonitória no caso de revogação de prisão preventiva ou liberdade provisória.",
-   "apresentacao": "2026-04-22",
-   "situacao": "Pronta para Pauta",
-   "orgao": "MESA",
-   "data_situacao": "2026-08-20",
-   "andamento": "Apresentação do REQ n. 4092/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelas Deputada Laura Carneiro (PSD/RJ) e outros, que \"Requeiro nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, Regime de Urgência para a apreciação do Projeto de Lei nº 1.922 de 2026 de autoria da D",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617641",
-   "enquete": "https://www.camara.leg.br/enquetes/2617641",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116395"
-  },
-  {
    "id": 2613749,
    "sigla": "PL 1627/2026",
    "ementa": "Institui, no âmbito da Política Nacional de Mobilidade Urbana, o Programa Transporte Seguro para Elas, destinado à promoção de espaços seguros de prevenção à violência, ao assédio e a outras formas de abuso contra mulheres no serviço de transporte coletivo público de passageiros, e dá outras providências.",
@@ -913,22 +929,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532029",
    "enquete": "https://www.camara.leg.br/enquetes/2532029",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949274"
-  },
-  {
-   "id": 2486034,
-   "sigla": "PL 785/2025",
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para estabelecer a necessidade de autorização judicial para a atuação de crianças e adolescentes como influenciadores digitais mirins, bem como para dispor sobre a proteção de crianças e adolescentes na produção e divulgação de conteúdo em aplicações de internet.",
-   "apresentacao": "2025-03-07",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-12-16",
-   "andamento": "Recebimento pelo(a) CCJC.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486034",
-   "enquete": "https://www.camara.leg.br/enquetes/2486034",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2863849"
   },
   {
    "id": 2213286,
@@ -6979,54 +6979,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102080"
   },
   {
-   "id": 2632589,
-   "sigla": "PL 3129/2026",
-   "ementa": "Dispõe sobre a proibição da fabricação, comercialização, armazenamento, transporte e uso de linhas produzidas a partir da mistura de cola com vidro moído ou materiais com substancias abrasivas ou similares aptas a lesionar a integridade física de outrem; altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal); altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente); e dá outras providências.",
-   "apresentacao": "2026-06-16",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CPASF",
-   "data_situacao": "2026-08-19",
-   "andamento": "Recebimento pelo(a) CPASF.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632589",
-   "enquete": "https://www.camara.leg.br/enquetes/2632589",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3147153"
-  },
-  {
-   "id": 2632218,
-   "sigla": "PL 3071/2026",
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar afastamento e licença por motivo de saúde aos membros remunerados do Conselho Tutelar; e dá outras providências.",
-   "apresentacao": "2026-06-11",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-08-19",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 20/08/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632218",
-   "enquete": "https://www.camara.leg.br/enquetes/2632218",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3146314"
-  },
-  {
-   "id": 2631786,
-   "sigla": "PL 3059/2026",
-   "ementa": "Veda a concessão de graça, indulto, comutação de pena, anistia e perdão judicial, bem como o reconhecimento de perdão do ofendido, em favor de quem pratique crime, doloso ou culposo, contra criança; e altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072, de 25 de julho de 1990, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal).",
-   "apresentacao": "2026-06-11",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-08-19",
-   "andamento": "Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 20/08/2026.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631786",
-   "enquete": "https://www.camara.leg.br/enquetes/2631786",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145226"
-  },
-  {
    "id": 2653948,
    "sigla": "PL 5856/2026",
    "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para estabelecer medidas de responsabilização disciplinar de atletas pela prática de violência contra a mulher.",
@@ -7041,22 +6993,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653948",
    "enquete": "https://www.camara.leg.br/enquetes/2653948",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195960"
-  },
-  {
-   "id": 2612930,
-   "sigla": "PL 896/2023",
-   "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.",
-   "apresentacao": "2026-03-30",
-   "situacao": "Aguardando Deliberação",
-   "orgao": "PLEN",
-   "data_situacao": "2026-12-16",
-   "andamento": "Matéria não apreciada em face do encerramento da Sessão.",
-   "regime": "Urgência (Art. 155, RICD)",
-   "etapa": "Em tramitação",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930",
-   "enquete": "https://www.camara.leg.br/enquetes/2612930",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107208"
   },
   {
    "id": 2648715,
