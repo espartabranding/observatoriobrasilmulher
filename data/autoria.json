@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-19T15:30:47.893312+00:00",
+"gerado_em": "2026-12-19T19:52:27.133613+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30896,6 +30896,23 @@
 204525
 ],
 "lido_em": "2026-12-18"
+},
+"2667262": {
+"sigla": "PL 6414/2026",
+"ementa": "Altera as Leis nº 8.069, de 13 de julho de 1990, e nº 8.078, de 11 de setembro de 1990, a Consolidação das Leis do Trabalho e a Lei Complementar nº 150, de 1º de junho de 2015, para fortalecer a prevenção de riscos à gestação e ao desenvolvimento infantil, assegurar informação acessível sobre direitos e estabelecer medidas de proteção, adaptação das atividades e registro das providências adotadas em relação às trabalhadoras gestantes e lactantes, inclusive terceirizadas e domésticas.",
+"apresentacao": "2026-12-17",
+"situacao": "",
+"data_situacao": "2026-12-17",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+220540
+],
+"principal": [
+220540
+],
+"lido_em": "2026-12-19"
 }
 },
 "deputados": {

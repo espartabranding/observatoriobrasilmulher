@@ -7457,51 +7457,5 @@
   "uf": [
    "CE"
   ]
- },
- {
-  "id": "ab5cc4b6b0",
-  "grupo": "b5cc4b6b01ca",
-  "e": "P",
-  "img": "f-esplanada-aerea",
-  "iso": "2026-11-04T19:46:25+00:00",
-  "date": "4 nov 2026",
-  "h": "MPES realiza Ouvidoria Itinerante em Cariacica, com serviços e reforço à rede de proteção à mulher",
-  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPES – Ministério Público Espírito Santo",
-    "https://mpes.mp.br/noticias/2026/11/04/mpes-realiza-ouvidoria-itinerante-em-cariacica-com-servicos-e-reforco-a-rede-de-protecao-a-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T23:40:31.085965+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "ac8e5a14f8",
-  "grupo": "c8e5a14f8464",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-11-04T16:27:59+00:00",
-  "date": "4 nov 2026",
-  "h": "Polícia de SP prende na zona leste procurada por estupro de vulnerável no Ceará",
-  "t": "Notícia publicada por Agência SP em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-sp-procurada-ceara/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T18:00:07.595311+00:00",
-  "uf": [
-   "CE"
-  ]
  }
 ]
