@@ -93,6 +93,29 @@
   ]
  },
  {
+  "id": "a4494e2ca1",
+  "grupo": "4494e2ca1270",
+  "e": "E",
+  "img": "r-sul",
+  "iso": "2026-12-18T13:32:00+00:00",
+  "date": "18 dez 2026",
+  "h": "Podcast: Universidades oferecem orientação a mulheres nos Núcleos Maria da Penha",
+  "t": "Notícia publicada por Agência Estadual de Notícias – PR em 18 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Estadual de Notícias – PR",
+    "https://www.parana.pr.gov.br/aen/Noticia/Podcast-Universidades-oferecem-orientacao-mulheres-nos-Nucleos-Maria-da-Penha"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T06:13:04.766650+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
   "id": "a07d0840f9",
   "grupo": "07d0840f9413",
   "e": "N",
@@ -151,6 +174,30 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-18T20:33:27.056082+00:00"
+ },
+ {
+  "id": "ae97a59b06",
+  "grupo": "e97a59b06130",
+  "e": "L",
+  "img": "mpmg-sede",
+  "iso": "2026-12-18T10:18:46+00:00",
+  "date": "18 dez 2026",
+  "h": "Professor é condenado a 32 anos por estupro de aluna em Murici",
+  "t": "Notícia publicada por Gazeta de Alagoas em 18 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TNH1",
+    "https://www.tnh1.com.br/noticia/nid/professor-e-condenado-a-32-anos-por-estupro-de-aluna-em-al-mae-de-vitima-pega-13-anos/"
+   ],
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/justica/professor-e-condenado-a-32-anos-por-estupro-de-aluna-em-murici-966172"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T06:13:04.766650+00:00"
  },
  {
   "id": "ab7655f6f4",
@@ -289,6 +336,29 @@
   "criado_em": "2026-12-17T21:12:35.767629+00:00",
   "uf": [
    "SP"
+  ]
+ },
+ {
+  "id": "a854947905",
+  "grupo": "854947905576",
+  "e": "L",
+  "img": "f-tjdft",
+  "iso": "2026-12-17T18:00:00+00:00",
+  "date": "17 dez 2026",
+  "h": "Tribunal do Júri condena dois réus por feminicídio por erro sobre a pessoa em Feira de Santana",
+  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 17 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TJBA – Tribunal de Justiça do Bahia",
+    "https://www.tjba.jus.br/portal/tribunal-do-juri-condena-dois-reus-por-feminicidio-por-erro-sobre-a-pessoa-em-feira-de-santana/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T06:13:04.766650+00:00",
+  "uf": [
+   "BA"
   ]
  },
  {
