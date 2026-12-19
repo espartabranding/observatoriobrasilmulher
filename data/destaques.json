@@ -1,5 +1,74 @@
 [
  {
+  "id": "a2b4382d3a",
+  "grupo": "2b4382d3a01b",
+  "e": "N",
+  "img": "f-metro-vila-mariana",
+  "iso": "2026-12-19T22:11:24+00:00",
+  "date": "19 dez 2026",
+  "h": "Marido é preso após ameaçar quebrar rosto da esposa em Rorainópolis, interior de Roraima",
+  "t": "Notícia publicada por g1 em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/rr/roraima/noticia/2026/12/19/marido-e-preso-apos-ameacar-quebrar-rosto-da-esposa-em-rorainopolis-interior-de-roraima.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T23:01:52.386048+00:00",
+  "uf": [
+   "RR"
+  ]
+ },
+ {
+  "id": "a5bc721fa3",
+  "grupo": "5bc721fa338d",
+  "e": "A",
+  "img": "creche-refeitorio",
+  "iso": "2026-12-19T19:01:29+00:00",
+  "date": "19 dez 2026",
+  "h": "Fortaleza zera fila de acolhimento institucional para crianças hospitalizadas",
+  "t": "Notícia publicada por O Povo (CE) em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Povo (CE)",
+    "https://www.opovo.com.br/noticias/fortaleza/2026/12/19/fortaleza-zera-fila-de-acolhimento-institucional-para-criancas-hospitalizadas.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T23:01:52.386048+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "a4f6eaf93b",
+  "grupo": "4f6eaf93b402",
+  "e": "S",
+  "img": "f-biblioteca-vitral",
+  "iso": "2026-12-19T19:00:15+00:00",
+  "date": "19 dez 2026",
+  "h": "Cerca de 4 mil mulheres sofreram violência sexual praticada por maridos ou companheiros no Acre em um ano, aponta IBGE",
+  "t": "Notícia publicada por A Gazeta do Acre em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta do Acre",
+    "https://agazetadoacre.com/2026/12/noticias/geral/cerca-de-4-mil-mulheres-sofreram-violencia-sexual-praticada-por-maridos-ou-companheiros-no-acre-em-um-ano-aponta-ibge/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T23:01:52.386048+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
   "id": "a5b2219366",
   "grupo": "5b2219366744",
   "e": "S",
@@ -7388,74 +7457,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-05T06:45:26.651428+00:00"
- },
- {
-  "id": "a56efae122",
-  "grupo": "56efae122f97",
-  "e": "L",
-  "img": "r-co",
-  "iso": "2026-11-04T22:33:45+00:00",
-  "date": "4 nov 2026",
-  "h": "PIGL: GDF descumpre decisão judicial e segue sem retomar atendimento às vítimas de violência sexual no DF",
-  "t": "Notícia publicada por CFEMEA – Centro Feminista de Estudos e Assessoria em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CFEMEA – Centro Feminista de Estudos e Assessoria",
-    "https://www.cfemea.org.br/pt/?view=article&id=11845:gdf-descumpre_atendimento-vitimas&catid=587"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T23:40:31.085965+00:00",
-  "uf": [
-   "DF"
-  ]
- },
- {
-  "id": "a3369fe062",
-  "grupo": "3369fe062557",
-  "e": "P",
-  "img": "r-norte",
-  "iso": "2026-11-04T20:32:58+00:00",
-  "date": "4 nov 2026",
-  "h": "Felipe Tchê propõe que Guarda Municipal de Rio Branco atue com Patrulha Maria da Penha na proteção de mulheres",
-  "t": "Notícia publicada por A Gazeta do Acre em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/11/noticias/politica/felipe-tche-propoe-que-guarda-municipal-de-rio-branco-atue-com-patrulha-maria-da-penha-na-protecao-de-mulheres/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T06:45:26.651428+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a49fc35aec",
-  "grupo": "49fc35aec177",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-11-04T20:24:57+00:00",
-  "date": "4 nov 2026",
-  "h": "Suspeito de descumprir medida protetiva de urgência é preso pela PCCE em Caucaia",
-  "t": "Notícia publicada por Governo do Ceará – Notícias em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Ceará – Notícias",
-    "https://www.ce.gov.br/2026/11/04/suspeito-de-descumprir-medida-protetiva-de-urgencia-e-preso-pela-pcce-em-caucaia/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T23:40:31.085965+00:00",
-  "uf": [
-   "CE"
-  ]
  }
 ]
