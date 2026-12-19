@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T20:34:34.752612+00:00",
+ "gerado_em": "2026-12-19T00:30:38.037160+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -161,22 +161,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364840",
    "enquete": "https://www.camara.leg.br/enquetes/2364840",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2277659"
-  },
-  {
-   "id": 2617641,
-   "sigla": "PL 1922/2026",
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a realização de audiência admonitória no caso de revogação de prisão preventiva ou liberdade provisória.",
-   "apresentacao": "2026-04-22",
-   "situacao": "Pronta para Pauta",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-12-15",
-   "andamento": "Retirado de pauta, de ofício, em razão da ausência da Relatora",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617641",
-   "enquete": "https://www.camara.leg.br/enquetes/2617641",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116395"
   },
   {
    "id": 2603138,
@@ -1185,38 +1169,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632414",
    "enquete": "https://www.camara.leg.br/enquetes/2632414",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3146718"
-  },
-  {
-   "id": 2519984,
-   "sigla": "PL 2685/2025",
-   "ementa": "Acrescenta o art. 241-F à Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente – para tipificar a apologia à pedofilia por meio de conteúdo audiovisual envolvendo bonecos com aparência infantil.",
-   "apresentacao": "2025-06-02",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-14",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família Publicado em avulso e no DCD de 15/12/2026, Letra A.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519984",
-   "enquete": "https://www.camara.leg.br/enquetes/2519984",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2924648"
-  },
-  {
-   "id": 2538304,
-   "sigla": "PL 3596/2025",
-   "ementa": "Estabelece medidas de enfrentamento à violência sexual contra crianças e adolescentes em contexto de exploração por insegurança alimentar e vulnerabilidade extrema, institui protocolos de denúncia, cria mecanismos emergenciais de assistência às vítimas e dá outras providências.",
-   "apresentacao": "2025-07-18",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-14",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família Publicado em avulso e no DCD de 15/12/2026, Letra A.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538304",
-   "enquete": "https://www.camara.leg.br/enquetes/2538304",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2960953"
   },
   {
    "id": 2604747,

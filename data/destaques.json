@@ -1,5 +1,51 @@
 [
  {
+  "id": "aaeca55a85",
+  "grupo": "aeca55a85d94",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-18T20:57:25+00:00",
+  "date": "18 dez 2026",
+  "h": "“A meta é feminicídio zero”, diz Rafael ao celebrar redução de 50% dos casos no Piauí",
+  "t": "Notícia publicada por Governo do Piauí – Notícias em 18 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Piauí – Notícias",
+    "https://www.pi.gov.br/a-meta-e-feminicidio-zero-diz-rafael-ao-celebrar-reducao-de-50-dos-casos-no-piaui/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T00:29:32.449732+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
+  "id": "add011f9f6",
+  "grupo": "dd011f9f6199",
+  "e": "A",
+  "img": "conselho-tutelar-sede",
+  "iso": "2026-12-18T20:39:51+00:00",
+  "date": "18 dez 2026",
+  "h": "Rafael sanciona lei que premia municípios com até R$ 200 mil por meta de alfabetizar 95% das crianças na idade certa",
+  "t": "Notícia publicada por Governo do Piauí – Notícias em 18 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Piauí – Notícias",
+    "https://www.pi.gov.br/rafael-sanciona-lei-que-premia-municipios-com-ate-r-200-mil-por-meta-de-alfabetizar-95-das-criancas-na-idade-certa/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T00:29:32.449732+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
   "id": "a0e6cfffd4",
   "grupo": "0e6cfffd4943",
   "e": "A",
@@ -21,6 +67,29 @@
   "uf": [
    "CE",
    "DF"
+  ]
+ },
+ {
+  "id": "a3901c1e69",
+  "grupo": "3901c1e69523",
+  "e": "I",
+  "img": "cidade",
+  "iso": "2026-12-18T17:47:00+00:00",
+  "date": "18 dez 2026",
+  "h": "Ônibus SP Por Todas leva serviços de proteção e orientação sobre direitos das mulheres a Socorro",
+  "t": "Notícia publicada por Agência SP em 18 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-todas-leva-servicos-de-protecao-e-orientacao-sobre-direitos-das-mulheres-a-socorro/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-19T00:29:32.449732+00:00",
+  "uf": [
+   "SP"
   ]
  },
  {
@@ -7345,119 +7414,5 @@
   "uf": [
    "PA"
   ]
- },
- {
-  "id": "ab6275d333",
-  "grupo": "b6275d333875",
-  "e": "I",
-  "img": "cmb-fachada-df",
-  "iso": "2026-11-03T23:05:17+00:00",
-  "date": "3 nov 2026",
-  "h": "Aparecida de Goiânia terá casa de acolhimento para mulheres vítimas de violência doméstica",
-  "t": "Notícia publicada por Jornal Opção (GO) em 3 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal Opção (GO)",
-    "https://www.jornalopcao.com.br/ultimas-noticias/aparecida-de-goiania-tera-casa-de-acolhimento-para-mulheres-vitimas-de-violencia-domestica-885242/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-03T23:23:09.711538+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "a180ba6812",
-  "grupo": "180ba6812066",
-  "e": "L",
-  "img": "f-stj-ipes",
-  "iso": "2026-11-03T22:27:54+00:00",
-  "date": "3 nov 2026",
-  "h": "Justiça condena 99 a indenizar vítima estuprada após ser deixada na rua por motorista de app em MG",
-  "t": "Notícia publicada por Estadão em 3 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal NH",
-    "https://www.abcmais.com/pais/justica-condena-99-a-indenizar-vitima-estuprada-apos-ser-deixada-na-rua-por-motorista-de-app/"
-   ],
-   [
-    "Estadão",
-    "https://www.estadao.com.br/brasil/justica-condena-99-indenizar-vitima-estuprada-deixada-rua-motorista-app-mg-npr/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T06:19:22.098707+00:00"
- },
- {
-  "id": "a159516e08",
-  "grupo": "159516e08794",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-11-03T21:53:00+00:00",
-  "date": "3 nov 2026",
-  "h": "Polícia investiga denúncia de estupro coletivo contra adolescente em Itapema",
-  "t": "Notícia publicada por ND+ (SC) em 3 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/03/adolescente-denuncia-estupro-coletivo-durante-sc-policia-investiga.ghtml"
-   ],
-   [
-    "ND+ (SC)",
-    "https://ndmais.com.br/video/policia-investiga-denuncia-de-estupro-coletivo-contra-adolescente-em-itapema/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-04T06:19:22.098707+00:00"
- },
- {
-  "id": "a757af50bf",
-  "grupo": "757af50bff50",
-  "e": "I",
-  "img": "r-sul",
-  "iso": "2026-11-03T21:33:13+00:00",
-  "date": "3 nov 2026",
-  "h": "Ônibus de enfrentamento à violência contra a mulher estará no Comac e percorre 11 municípios em novembro",
-  "t": "Notícia publicada por Governo de SC – Notícias em 3 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo de SC – Notícias",
-    "https://noticias.sc.gov.br/onibus-de-enfrentamento-a-violencia-contra-a-mulher-estara-no-comac-e-percorre-11-municipios-em-novembro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-03T23:23:09.711538+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a2eaf28e12",
-  "grupo": "2eaf28e12637",
-  "e": "A",
-  "img": "conselho-tutelar-sede",
-  "iso": "2026-11-03T21:26:00+00:00",
-  "date": "3 nov 2026",
-  "h": "Comissão debate denúncia sobre existência de plataforma digital com conteúdo de abuso sexual infantil",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 3 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1315314-comissao-debate-denuncia-sobre-existencia-de-plataforma-digital-com-conteudo-de-abuso-sexual-infantil"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-03T23:23:09.711538+00:00"
  }
 ]
