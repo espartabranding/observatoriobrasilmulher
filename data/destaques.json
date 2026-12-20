@@ -1,5 +1,78 @@
 [
  {
+  "id": "a9a342075c",
+  "grupo": "9a342075ce89",
+  "e": "S",
+  "img": "r-co",
+  "iso": "2026-12-20T15:27:13+00:00",
+  "date": "20 dez 2026",
+  "h": "Uma em cada cinco mulheres sofreu violência em Goiás no intervalo de um ano, diz IBGE",
+  "t": "Notícia publicada por Mais Goiás em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Mais Goiás",
+    "https://www.maisgoias.com.br/cidades/goiania/uma-em-cada-cinco-mulheres-sofreu-violencia-em-goias-no-intervalo-de-um-ano-diz-ibge/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T15:43:37.987087+00:00",
+  "uf": [
+   "GO"
+  ]
+ },
+ {
+  "id": "a3e056758c",
+  "grupo": "3e056758cfa8",
+  "e": "P",
+  "img": "tse",
+  "iso": "2026-12-20T15:09:20+00:00",
+  "date": "20 dez 2026",
+  "h": "Erika, Janja e Marina foram alvos de 44% da violência política de gênero nas eleições",
+  "t": "Notícia publicada por O Sul em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Sul",
+    "https://www.osul.com.br/erika-janja-e-marina-foram-alvos-de-44-da-violencia-politica-de-genero-nas-eleicoes/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T15:43:37.987087+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "a5bacf91c2",
+  "grupo": "5bacf91c2216",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-20T10:12:00+00:00",
+  "date": "20 dez 2026",
+  "h": "Mulher é morta pelo marido com golpe de faca, em João Pessoa",
+  "t": "Notícia publicada por Jornal da Paraíba em 20 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/20/mulher-e-morta-com-golpe-de-faca-pelo-esposo-apos-discussao-em-joao-pessoa.ghtml"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/mulher-e-morta-pelo-marido-com-golpe-de-faca-em-joao-pessoa"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T15:43:37.987087+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
   "id": "ad4b152c3d",
   "grupo": "d4b152c3d45e",
   "e": "N",
@@ -7391,100 +7464,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-05T23:38:59.321720+00:00"
- },
- {
-  "id": "af2d695efd",
-  "grupo": "f2d695efd895",
-  "e": "P",
-  "img": "f-esplanada-cc0",
-  "iso": "2026-11-05T15:25:00+00:00",
-  "date": "5 nov 2026",
-  "h": "Márcia Lopes detalha campanha pelo Fim da Violência contra a Mulher",
-  "t": "Notícia publicada por Agência Brasil em 5 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Brasil",
-    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ministra-convoca-campanha-pelo-fim-da-violencia-contra-mulher"
-   ],
-   [
-    "Folha de Pernambuco",
-    "https://www.folhape.com.br/noticias/ministra-marcia-lopes-detalha-campanha-pelo-fim-da-violencia-contra-a/522607/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T18:01:34.206732+00:00"
- },
- {
-  "id": "a605a48b0f",
-  "grupo": "605a48b0f471",
-  "e": "L",
-  "img": "f-palacio-justica",
-  "iso": "2026-11-05T14:26:46+00:00",
-  "date": "5 nov 2026",
-  "h": "Russell Brand é considerado culpado de um estupro e três crimes de agressão sexual",
-  "t": "Notícia publicada por Marie Claire em 5 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Marie Claire",
-    "https://revistamarieclaire.globo.com/noticias/noticia/2026/11/russel-brand-e-considerado-culpado.ghtml"
-   ],
-   [
-    "O Sul",
-    "https://www.osul.com.br/russell-brand-e-considerado-culpado-por-estupro-e-agressao-sexual/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T18:01:34.206732+00:00"
- },
- {
-  "id": "ad4c65a3a5",
-  "grupo": "d4c65a3a55f6",
-  "e": "A",
-  "img": "escola-municipal-portao",
-  "iso": "2026-11-05T14:26:20+00:00",
-  "date": "5 nov 2026",
-  "h": "Vídeo: Senado atualiza ECA para assegurar educação básica dos 4 aos 17 anos",
-  "t": "Notícia publicada por Agência Senado em 5 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/videos/2026/11/senado-atualiza-eca-para-assegurar-educacao-basica-dos-4-aos-17-anos"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T23:38:59.321720+00:00"
- },
- {
-  "id": "ac2df7228f",
-  "grupo": "c2df7228f5ba",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-11-05T14:08:05+00:00",
-  "date": "5 nov 2026",
-  "h": "Prisão de médico suspeito de abuso sexual contra pacientes em Caaporã é convertida em preventiva",
-  "t": "Notícia publicada por Jornal da Paraíba em 5 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/policial/medico-caapora-prisao.html"
-   ],
-   [
-    "Jornal da Paraíba",
-    "https://jornaldaparaiba.com.br/cotidiano/prisao-de-medico-suspeito-de-abuso-sexual-contra-pacientes-em-caapora-e-convertida-em-preventiva"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T18:01:34.206732+00:00",
-  "uf": [
-   "PB"
-  ]
  }
 ]
