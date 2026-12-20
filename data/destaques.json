@@ -1,5 +1,29 @@
 [
  {
+  "id": "a7f5919807",
+  "grupo": "7f5919807949",
+  "e": "A",
+  "img": "balanco-ninho",
+  "iso": "2026-12-20T20:19:57+00:00",
+  "date": "20 dez 2026",
+  "h": "Naufrágio no Solimões deixa 4 desaparecidos, 3 deles crianças",
+  "t": "Notícia publicada por Diário do Pará em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Diário do Pará",
+    "https://dol.com.br/noticias/brasil/971521/naufragio-no-solimoes-deixa-4-desaparecidos-3-deles-criancas"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T23:33:52.048772+00:00",
+  "uf": [
+   "AM",
+   "SP"
+  ]
+ },
+ {
   "id": "a3edd39301",
   "grupo": "3edd39301307",
   "e": "A",
@@ -47,6 +71,26 @@
   ]
  },
  {
+  "id": "aa2e9ddabb",
+  "grupo": "a2e9ddabbbc9",
+  "e": "S",
+  "img": "f-usp-reitoria",
+  "iso": "2026-12-20T18:21:34+00:00",
+  "date": "20 dez 2026",
+  "h": "Pimenta muda estratégia e pede PL da misoginia na pauta de 2ª feira",
+  "t": "Notícia publicada por Poder360 em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-congresso/pimenta-muda-estrategia-e-pede-pl-da-misoginia-na-pauta-de-2a-feira/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T23:33:52.048772+00:00"
+ },
+ {
   "id": "a9a342075c",
   "grupo": "9a342075ce89",
   "e": "S",
@@ -90,6 +134,33 @@
   "criado_em": "2026-12-20T15:43:37.987087+00:00",
   "uf": [
    "SP"
+  ]
+ },
+ {
+  "id": "a56ac9421b",
+  "grupo": "56ac9421bc65",
+  "e": "N",
+  "img": "r-sul",
+  "iso": "2026-12-20T13:55:42+00:00",
+  "date": "20 dez 2026",
+  "h": "Mulher é morta a facadas e ex- companheiro com histórico de violência é preso em SC",
+  "t": "Notícia publicada por NSC Total (SC) em 20 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/20/mulher-morta-facadas-calcada-ex-detido-herval-doeste.ghtml"
+   ],
+   [
+    "NSC Total (SC)",
+    "https://www.nsctotal.com.br/seguranca/mulher-e-morta-a-facadas-e-ex-companheiro-com-historico-de-violencia-e-preso-em-sc"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T23:33:52.048772+00:00",
+  "uf": [
+   "SC"
   ]
  },
  {
@@ -7467,29 +7538,6 @@
   "criado_em": "2026-11-06T06:42:06.649507+00:00",
   "uf": [
    "SP"
-  ]
- },
- {
-  "id": "a65cab0718",
-  "grupo": "65cab0718556",
-  "e": "L",
-  "img": "f-stf-palacio",
-  "iso": "2026-11-05T20:16:54+00:00",
-  "date": "5 nov 2026",
-  "h": "MPES obtém condenação de réu a 27 anos de reclusão por feminicídio em Vitória",
-  "t": "Notícia publicada por MPES – Ministério Público Espírito Santo em 5 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPES – Ministério Público Espírito Santo",
-    "https://mpes.mp.br/noticias/2026/11/05/mpes-obtem-condenacao-de-reu-a-27-anos-de-prisao-por-feminicidio-em-vitoria/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-06T06:42:06.649507+00:00",
-  "uf": [
-   "ES"
   ]
  }
 ]
