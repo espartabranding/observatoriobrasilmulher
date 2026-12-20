@@ -1,5 +1,28 @@
 [
  {
+  "id": "ad4b152c3d",
+  "grupo": "d4b152c3d45e",
+  "e": "N",
+  "img": "viaturas-policia-civil",
+  "iso": "2026-12-19T23:11:50+00:00",
+  "date": "19 dez 2026",
+  "h": "Feminicídios crescem 20% e atingem maior patamar desde 2017 no ES",
+  "t": "Notícia publicada por Folha Vitória (ES) em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha Vitória (ES)",
+    "https://www.folhavitoria.com.br/policia/feminicidios-crescem-20-e-atingem-maior-patamar-desde-2017-no-es/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T01:56:12.905214+00:00",
+  "uf": [
+   "ES"
+  ]
+ },
+ {
   "id": "a2b4382d3a",
   "grupo": "2b4382d3a01b",
   "e": "N",
@@ -66,6 +89,52 @@
   "criado_em": "2026-12-19T23:01:52.386048+00:00",
   "uf": [
    "AC"
+  ]
+ },
+ {
+  "id": "aa6b9ebf72",
+  "grupo": "a6b9ebf72265",
+  "e": "P",
+  "img": "tse",
+  "iso": "2026-12-19T17:16:30+00:00",
+  "date": "19 dez 2026",
+  "h": "Justiça autoriza vereador condenado por estupro de vulnerável a votar em eleição de Câmara no PI",
+  "t": "Notícia publicada por g1 em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pi/piaui/noticia/2026/12/19/justica-vereador-eleicao-camara.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T01:56:12.905214+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
+  "id": "aa8d906e4d",
+  "grupo": "a8d906e4da8e",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2026-12-19T16:42:21+00:00",
+  "date": "19 dez 2026",
+  "h": "Gilberto Gil conta que foi alvo de racismo de professor na infância",
+  "t": "Notícia publicada por O Dia (RJ) em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Dia (RJ)",
+    "https://odia.ig.com.br/diversao/celebridades/2026/12/7333311-gilberto-gil-conta-que-foi-alvo-de-racismo-de-professor-na-infancia.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T01:56:12.905214+00:00",
+  "uf": [
+   "BA"
   ]
  },
  {
@@ -7417,45 +7486,5 @@
   "uf": [
    "PB"
   ]
- },
- {
-  "id": "a3e3c9cf75",
-  "grupo": "3e3c9cf75f87",
-  "e": "L",
-  "img": "f-tjsp",
-  "iso": "2026-11-04T23:47:09+00:00",
-  "date": "4 nov 2026",
-  "h": "Áudio: Política de enfrentamento à violência contra a mulher avança no Senado",
-  "t": "Notícia publicada por Agência Senado em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/audios/2026/11/politica-de-enfrentamento-a-violencia-contra-a-mulher-avanca-no-senado"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T06:45:26.651428+00:00"
- },
- {
-  "id": "a4632f92cf",
-  "grupo": "4632f92cf5e8",
-  "e": "A",
-  "img": "parquinho-praca",
-  "iso": "2026-11-04T23:07:46+00:00",
-  "date": "4 nov 2026",
-  "h": "Áudio: Estatuto da Criança e do Adolescente será atualizado",
-  "t": "Notícia publicada por Agência Senado em 4 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/audios/2026/11/estatuto-da-crianca-e-do-adolescente-sera-atualizado"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T06:45:26.651428+00:00"
  }
 ]
