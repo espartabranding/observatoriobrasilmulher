@@ -1,5 +1,52 @@
 [
  {
+  "id": "a3edd39301",
+  "grupo": "3edd39301307",
+  "e": "A",
+  "img": "parquinho-praca",
+  "iso": "2026-12-20T20:00:58+00:00",
+  "date": "20 dez 2026",
+  "h": "Professor de capoeira é investigado por compartilhar mais de 2 mil arquivos de abuso infantil em Goiânia",
+  "t": "Notícia publicada por Jornal Opção (GO) em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Jornal Opção (GO)",
+    "https://www.jornalopcao.com.br/ultimas-noticias/professor-de-capoeira-e-investigado-por-compartilhar-mais-de-2-mil-arquivos-de-abuso-infantil-em-goiania-906818/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T20:04:23.186559+00:00",
+  "uf": [
+   "GO"
+  ]
+ },
+ {
+  "id": "ae94833621",
+  "grupo": "e94833621e95",
+  "e": "P",
+  "img": "politica",
+  "iso": "2026-12-20T19:52:22+00:00",
+  "date": "20 dez 2026",
+  "h": "Governo Lula articula votação do PL da Misoginia ainda neste ano",
+  "t": "Notícia publicada por Revista Fórum em 20 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Revista Fórum",
+    "https://revistaforum.com.br/politica/ula-pl-da-misoginia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T20:04:23.186559+00:00",
+  "uf": [
+   "PB",
+   "RS"
+  ]
+ },
+ {
   "id": "a9a342075c",
   "grupo": "9a342075ce89",
   "e": "S",
@@ -252,6 +299,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-19T15:29:03.172347+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "a83f0e9bb4",
+  "grupo": "83f0e9bb4e95",
+  "e": "L",
+  "img": "f-tjsp",
+  "iso": "2026-12-19T11:16:28+00:00",
+  "date": "19 dez 2026",
+  "h": "Ministério Público denuncia jogador Antony por violência psicológica e agressões contra ex no Brasil e na Inglaterra",
+  "t": "Notícia publicada por O Sul em 19 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Sul",
+    "https://www.osul.com.br/ministerio-publico-denuncia-jogador-antony-por-violencia-psicologica-e-agressoes-contra-ex-no-brasil-e-na-inglaterra/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-20T20:04:23.186559+00:00",
   "uf": [
    "SP"
   ]
@@ -7421,48 +7491,5 @@
   "uf": [
    "ES"
   ]
- },
- {
-  "id": "a48997bd81",
-  "grupo": "48997bd81012",
-  "e": "A",
-  "img": "balanco-ninho",
-  "iso": "2026-11-05T18:57:51+00:00",
-  "date": "5 nov 2026",
-  "h": "Áudio: CSP analisa confisco de bens usados em crimes sexuais e tráfico de crianças",
-  "t": "Notícia publicada por Agência Senado em 5 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/audios/2026/11/csp-analisa-confisco-de-bens-usados-em-crimes-sexuais-e-trafico-de-criancas"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T23:38:59.321720+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "aac0ba2409",
-  "grupo": "ac0ba240928e",
-  "e": "S",
-  "img": "f-recife-antigo",
-  "iso": "2026-11-05T18:32:30+00:00",
-  "date": "5 nov 2026",
-  "h": "MDHC recebe representantes de países nórdicos para diálogo sobre direitos humanos e igualdade de gênero",
-  "t": "Notícia publicada por MDHC – Notícias (Disque 100, crianças e adolescentes) em 5 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MDHC – Notícias (Disque 100, crianças e adolescentes)",
-    "https://www.gov.br/mdh/pt-br/assuntos/noticias/2026/novembro/mdhc-recebe-representantes-de-paises-nordicos-para-dialogo-sobre-direitos-humanos-e-igualdade-de-genero"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-05T23:38:59.321720+00:00"
  }
 ]
