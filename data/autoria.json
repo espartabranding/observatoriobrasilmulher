@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-22T17:36:32.647815+00:00",
+"gerado_em": "2026-12-22T23:06:58.332592+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30925,6 +30925,24 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
+"lido_em": "2026-12-22"
+},
+"2667468": {
+"sigla": "PL 6468/2026",
+"ementa": "Institui a Política Antirracista nas instituições de ensino superior, públicas e privadas, compreendendo universidades, institutos federais (IFs), centros federais de educação tecnológica (CEFETs) e faculdades, e estabelece diretrizes para a prevenção e o enfrentamento do racismo, a promoção da igualdade racial, o acolhimento das vítimas e a apuração de práticas discriminatórias no ambiente universitário.",
+"apresentacao": "2026-12-18",
+"situacao": "",
+"data_situacao": "2026-12-18",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+178987,
+204464
+],
+"principal": [
+204464
+],
 "lido_em": "2026-12-22"
 }
 },

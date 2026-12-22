@@ -1,5 +1,74 @@
 [
  {
+  "id": "a87b6c7ce3",
+  "grupo": "87b6c7ce3938",
+  "e": "H",
+  "img": "hmib-placa",
+  "iso": "2026-12-22T20:16:34+00:00",
+  "date": "22 dez 2026",
+  "h": "Bebês espancadas por PM recebem alta hospitalar; mãe segue internada no AC",
+  "t": "Notícia publicada por ac24horas em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/22/bebes-espancadas-por-pm-recebem-alta-hospitalar-mae-segue-internada-no-ac/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T23:05:15.995474+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "aba1640191",
+  "grupo": "ba1640191931",
+  "e": "N",
+  "img": "r-nordeste",
+  "iso": "2026-12-22T18:57:40+00:00",
+  "date": "22 dez 2026",
+  "h": "Suspeito de colaborar com tentativa de feminicídio é preso pela Polícia Civil no Crato",
+  "t": "Notícia publicada por Governo do Ceará – Notícias em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Ceará – Notícias",
+    "https://www.ce.gov.br/2026/12/22/suspeito-de-colaborar-com-tentativa-de-feminicidio-e-preso-pela-policia-civil-no-crato/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T23:05:15.995474+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "adaa282993",
+  "grupo": "daa282993fa2",
+  "e": "N",
+  "img": "delegacia-predio",
+  "iso": "2026-12-22T16:04:49+00:00",
+  "date": "22 dez 2026",
+  "h": "PF encontra material de abuso sexual infantojuvenil em celular de investigado em Patos",
+  "t": "Notícia publicada por g1 em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/22/pf-encontra-material-de-abuso-sexual-infantojuvenil-em-celular-de-investigado-em-patos.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T23:05:15.995474+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
   "id": "a21b0e2f1f",
   "grupo": "21b0e2f1f2f3",
   "e": "P",
@@ -7252,102 +7321,6 @@
   "criado_em": "2026-11-08T21:10:58.226245+00:00",
   "uf": [
    "BA"
-  ]
- },
- {
-  "id": "a37e65dd33",
-  "grupo": "37e65dd33ad3",
-  "e": "P",
-  "img": "f-planalto-reflexo",
-  "iso": "2026-11-07T20:22:52+00:00",
-  "date": "7 nov 2026",
-  "h": "Deputada Ana Elisa expõe ameaças de estupro e morte após ser criticada por andar com escolta policial",
-  "t": "Notícia publicada por g1 em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mg/centro-oeste/noticia/2026/11/07/deputada-ana-elisa-expoe-ameacas-de-estupro-e-morte-apos-ser-criticada-por-andar-com-escolta-policial.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T20:52:50.091412+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a0d8305732",
-  "grupo": "0d8305732ca9",
-  "e": "E",
-  "img": "sine-sala-computadores",
-  "iso": "2026-11-07T20:00:33+00:00",
-  "date": "7 nov 2026",
-  "h": "Nova lei reserva 30% das vagas em feiras para mulheres empreendedoras em Rio Branco; veja outras medidas",
-  "t": "Notícia publicada por A Gazeta do Acre em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/11/noticias/geral/nova-lei-reserva-30-das-vagas-em-feiras-para-mulheres-empreendedoras-em-rio-branco-veja-outras-medidas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T00:35:38.549904+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a055ceb581",
-  "grupo": "055ceb581ab9",
-  "e": "A",
-  "img": "r-nordeste",
-  "iso": "2026-11-07T19:34:56+00:00",
-  "date": "7 nov 2026",
-  "h": "Morre idosa atropelada por adolescente de moto no 2° turno das eleições no MA; marido da vítima morreu no mesmo acidente",
-  "t": "Notícia publicada por g1 em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/ma/maranhao/noticia/2026/11/07/morre-idosa-atropelada-por-adolescente-de-moto-no-2-turno-das-eleicoes-no-ma-marido-da-vitima-morreu-no-mesmo-acidente.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T07:19:17.615364+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "ad09bc944e",
-  "grupo": "d09bc944e248",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-11-07T19:07:12+00:00",
-  "date": "7 nov 2026",
-  "h": "Vídeo flagra menino de 4 anos pedindo ajuda a porteiro após mãe ser morta pelo companheiro",
-  "t": "Notícia publicada por Gazeta de Alagoas em 7 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "BNews",
-    "https://www.bnews.com.br/noticias/policia/video-mostra-menino-de-4-anos-pedindo-ajuda-porteiro-apos-mae-ser-morta-facadas-pro-companheiro.html"
-   ],
-   [
-    "Gazeta de Alagoas",
-    "https://www.gazetaweb.com/noticias/brasil/video-flagra-menino-de-4-anos-pedindo-ajuda-a-porteiro-apos-mae-ser-morta-pelo-companheiro-947941"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T16:40:29.670830+00:00",
-  "uf": [
-   "SP"
   ]
  }
 ]
