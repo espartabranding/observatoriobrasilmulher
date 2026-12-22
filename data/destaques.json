@@ -1,5 +1,71 @@
 [
  {
+  "id": "a21b0e2f1f",
+  "grupo": "21b0e2f1f2f3",
+  "e": "P",
+  "img": "f-esplanada-cc0",
+  "iso": "2026-12-22T13:06:55+00:00",
+  "date": "22 dez 2026",
+  "h": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
+  "t": "Notícia publicada por Agência Senado em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T17:33:54.200616+00:00"
+ },
+ {
+  "id": "a2323e8b39",
+  "grupo": "2323e8b394f7",
+  "e": "A",
+  "img": "escola-municipal-portao",
+  "iso": "2026-12-22T12:48:41+00:00",
+  "date": "22 dez 2026",
+  "h": "Magno Malta relembra CPI da Pedofilia e destaca mudanças na legislação",
+  "t": "Notícia publicada por Agência Senado em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/22/magno-malta-relembra-cpi-da-pedofilia-e-destaca-mudancas-na-legislacao"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T17:33:54.200616+00:00",
+  "uf": [
+   "ES"
+  ]
+ },
+ {
+  "id": "aa1561678c",
+  "grupo": "a1561678c506",
+  "e": "I",
+  "img": "cmb-sala-audiencias",
+  "iso": "2026-12-22T11:40:00+00:00",
+  "date": "22 dez 2026",
+  "h": "Pela 1ª vez, auxílio-aluguel do Estado abre caminho para recomeço a mais de 11,3 mil mulheres vítimas de violência",
+  "t": "Notícia publicada por Agência SP em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/auxilio-aluguel-do-estado-abre-caminho-para-recomeco-a-mais-de-11-mil-mulheres-vitimas-de-violencia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T17:33:54.200616+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "adad9d4405",
   "grupo": "dad9d440579c",
   "e": "N",
@@ -7282,102 +7348,6 @@
   "criado_em": "2026-11-08T16:40:29.670830+00:00",
   "uf": [
    "SP"
-  ]
- },
- {
-  "id": "a54a3b007f",
-  "grupo": "54a3b007f074",
-  "e": "H",
-  "img": "f-hc-instituto-central",
-  "iso": "2026-11-07T15:43:03+00:00",
-  "date": "7 nov 2026",
-  "h": "Mulher perde consciência após ser agredida com garrafa em Vila Velha",
-  "t": "Notícia publicada por Folha Vitória (ES) em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha Vitória (ES)",
-    "https://www.folhavitoria.com.br/policia/mulher-perde-consciencia-apos-ser-agredida-com-garrafa-em-vila-velha/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T00:35:38.549904+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "a172df3fdf",
-  "grupo": "172df3fdf08b",
-  "e": "A",
-  "img": "r-norte",
-  "iso": "2026-11-07T14:13:31+00:00",
-  "date": "7 nov 2026",
-  "h": "Polícia Civil pede colaboração da população para localizar criança desaparecida",
-  "t": "Notícia publicada por Diário do Amapá em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Amapá",
-    "https://www.diariodoamapa.com.br/cadernos/policia/policia-civil-pede-colaboracao-da-populacao-para-localizar-crianca-desaparecida/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T20:52:50.091412+00:00",
-  "uf": [
-   "AP"
-  ]
- },
- {
-  "id": "ab8be1baed",
-  "grupo": "b8be1baed4f2",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-11-07T12:57:00+00:00",
-  "date": "7 nov 2026",
-  "h": "Lutador de jiu-jitsu é preso por tentativa de feminicídio no Rio",
-  "t": "Notícia publicada por Agência Brasil em 7 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Brasil",
-    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/lutador-de-jiu-jitsu-e-preso-por-tentativa-de-feminicidio-no-rio"
-   ],
-   [
-    "CartaCapital",
-    "https://www.cartacapital.com.br/radar-carta/lutador-de-jiu-jitsu-e-preso-no-rio-de-janeiro-por-tentativa-de-feminicidio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T16:26:32.638527+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a62f72a2bb",
-  "grupo": "62f72a2bb2fd",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-11-07T11:32:37+00:00",
-  "date": "7 nov 2026",
-  "h": "PM flagra abatedouros clandestinos e maus-tratos a bovinos durante fiscalização em Joaquim Gomes",
-  "t": "Notícia publicada por Gazeta de Alagoas em 7 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Gazeta de Alagoas",
-    "https://www.gazetaweb.com/noticias/interior/pm-flagra-abatedouros-clandestinos-e-maus-tratos-a-bovinos-durante-fiscalizacao-em-joaquim-gomes-947901"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T16:26:32.638527+00:00",
-  "uf": [
-   "AL"
   ]
  }
 ]
