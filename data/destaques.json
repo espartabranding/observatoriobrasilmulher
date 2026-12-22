@@ -1,5 +1,51 @@
 [
  {
+  "id": "adad9d4405",
+  "grupo": "dad9d440579c",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-12-21T23:22:04+00:00",
+  "date": "21 dez 2026",
+  "h": "Mulher agredida por PM é sobrinha da subchefe da Casa Militar da governadora Mailza",
+  "t": "Notícia publicada por ac24horas em 21 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/21/mulher-agredida-por-pm-e-sobrinha-da-subchefe-da-casa-militar-da-governadora-mailza/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T02:09:57.181018+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "a2ae586359",
+  "grupo": "2ae586359f29",
+  "e": "L",
+  "img": "f-palacio-justica",
+  "iso": "2026-12-21T22:10:00+00:00",
+  "date": "21 dez 2026",
+  "h": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
+  "t": "Notícia publicada por Agência Brasil em 21 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T02:09:57.181018+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
   "id": "acfcafc44a",
   "grupo": "cfcafc44a63f",
   "e": "P",
@@ -22,6 +68,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-21T19:50:41.143774+00:00"
+ },
+ {
+  "id": "a559f20cff",
+  "grupo": "559f20cff414",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2026-12-21T13:05:45+00:00",
+  "date": "21 dez 2026",
+  "h": "MP recomenda que escolas de Jucás e Cariús comuniquem casos de violência contra crianças e adolescentes em unidades públicas e privadas",
+  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 21 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPCE – Ministério Público Ceará",
+    "https://mpce.mp.br/mp-recomenda-que-escolas-de-jucas-e-carius-comuniquem-casos-de-violencia-contra-criancas-e-adolescentes-em-unidades-publicas-e-privadas/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-22T02:09:57.181018+00:00",
+  "uf": [
+   "CE"
+  ]
  },
  {
   "id": "a5f2685e88",
@@ -7309,95 +7378,6 @@
   "criado_em": "2026-11-07T16:26:32.638527+00:00",
   "uf": [
    "AL"
-  ]
- },
- {
-  "id": "af2cfc351e",
-  "grupo": "f2cfc351e056",
-  "e": "A",
-  "img": "r-nordeste",
-  "iso": "2026-11-06T23:07:57.151624+00:00",
-  "date": "6 nov 2026",
-  "h": "Ação do Governo do Estado orienta famílias e fortalece a proteção de crianças e adolescentes na Flica",
-  "t": "Notícia publicada por Secom Bahia em 6 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Secom Bahia",
-    "http://www.ba.gov.br/comunicacao/noticias/2026-11/385262/acao-do-governo-do-estado-orienta-familias-e-fortalece-protecao-de-criancas"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T02:47:51.023257+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "aa0351b562",
-  "grupo": "a0351b562b6b",
-  "e": "L",
-  "img": "cmb-sala-audiencias",
-  "iso": "2026-11-06T23:07:57.151624+00:00",
-  "date": "6 nov 2026",
-  "h": "CNMP debate o enfrentamento ao feminicídio no Tribunal do Júri",
-  "t": "Notícia publicada por CNMP – Conselho Nacional do Ministério Público em 6 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CNMP – Conselho Nacional do Ministério Público",
-    "https://www.cnmp.mp.br/portal/todas-as-noticias/19866-cnmp-debate-o-enfrentamento-ao-feminicidio-no-tribunal-do-juri"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T07:19:17.615364+00:00"
- },
- {
-  "id": "a5f91157c0",
-  "grupo": "5f91157c0e01",
-  "e": "P",
-  "img": "r-co",
-  "iso": "2026-11-06T22:44:04+00:00",
-  "date": "6 nov 2026",
-  "h": "Após denúncias de abuso sexual, igreja de Goiânia diz que acompanha caso ‘de perto’",
-  "t": "Notícia publicada por Mais Goiás em 6 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/cidades/goiania/apos-denuncias-de-abuso-sexual-igreja-de-goiania-diz-que-acompanha-caso-de-perto/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-07T02:47:51.023257+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "aced5589ee",
-  "grupo": "ced5589eeab7",
-  "e": "L",
-  "img": "f-stf-lateral",
-  "iso": "2026-11-06T20:30:07+00:00",
-  "date": "6 nov 2026",
-  "h": "21/10/2026 – Workshop “Papo de Homem”: Contribuir com o enfrentamento à violência contra a mulher",
-  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 6 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJBA – Tribunal de Justiça do Bahia",
-    "https://www.tjba.jus.br/portal/21-10-2026-workshop-papo-de-homem-contribuir-com-o-enfrentamento-a-violencia-contra-a-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-06T23:07:58.212518+00:00",
-  "uf": [
-   "BA"
   ]
  }
 ]
