@@ -1,5 +1,75 @@
 [
  {
+  "id": "ace3046de6",
+  "grupo": "ce3046de6843",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-12-23T01:01:38+00:00",
+  "date": "22 dez 2026",
+  "h": "Mulheres vão às ruas em defesa de vítimas mortas e espancadas no Acre: “queremos punição”",
+  "t": "Notícia publicada por ac24horas em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/22/mulheres-vao-as-ruas-em-defesa-de-vitimas-mortas-e-espancadas-no-acre-queremos-punicao/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T03:20:07.856638+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "a7250f62c1",
+  "grupo": "7250f62c14f7",
+  "e": "S",
+  "img": "f-ufmg-reitoria",
+  "iso": "2026-12-22T23:00:00+00:00",
+  "date": "22 dez 2026",
+  "h": "Campanha alerta para violência de gênero durante festas de fim de ano",
+  "t": "Notícia publicada por Roraima em Tempo em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Roraima em Tempo",
+    "https://roraimaemtempo.com.br/seguranca/campanha-alerta-para-violencia-de-genero-durante-festas-de-fim-de-ano/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T03:20:07.856638+00:00",
+  "uf": [
+   "RR"
+  ]
+ },
+ {
+  "id": "a614867e7c",
+  "grupo": "614867e7c358",
+  "e": "A",
+  "img": "r-sul",
+  "iso": "2026-12-22T22:05:30+00:00",
+  "date": "22 dez 2026",
+  "h": "Adolescente de 14 anos e namorado de 19 são suspeitos de planejar morte da mãe e fugir com carro da vítima para SC",
+  "t": "Notícia publicada por NSC Total (SC) em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "NSC Total (SC)",
+    "https://www.nsctotal.com.br/seguranca/adolescente-de-14-anos-e-namorado-de-19-sao-suspeitos-de-planejar-morte-da-mae-e-fugir-com-carro-da-vitima-para-sc"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T03:20:07.856638+00:00",
+  "uf": [
+   "PR",
+   "SC"
+  ]
+ },
+ {
   "id": "a87b6c7ce3",
   "grupo": "87b6c7ce3938",
   "e": "H",
