@@ -1,5 +1,51 @@
 [
  {
+  "id": "aecfa1040b",
+  "grupo": "ecfa1040bf21",
+  "e": "P",
+  "img": "r-co",
+  "iso": "2026-12-23T15:32:04+00:00",
+  "date": "23 dez 2026",
+  "h": "Áudio: Igualdade salarial no esporte é tema de projeto no Senado",
+  "t": "Notícia publicada por Agência Senado em 23 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/igualdade-salarial-no-esporte-e-tema-de-projeto-no-senado"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T17:16:03.928687+00:00",
+  "uf": [
+   "MS"
+  ]
+ },
+ {
+  "id": "a657e0501e",
+  "grupo": "657e0501e645",
+  "e": "A",
+  "img": "creche-brinquedos",
+  "iso": "2026-12-23T13:39:55+00:00",
+  "date": "23 dez 2026",
+  "h": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+  "t": "Notícia publicada por Agência Senado em 23 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T17:16:03.928687+00:00",
+  "uf": [
+   "AP"
+  ]
+ },
+ {
   "id": "ace3046de6",
   "grupo": "ce3046de6843",
   "e": "N",
@@ -20,6 +66,29 @@
   "criado_em": "2026-12-23T03:20:07.856638+00:00",
   "uf": [
    "AC"
+  ]
+ },
+ {
+  "id": "a8d1ec45d6",
+  "grupo": "8d1ec45d6f7b",
+  "e": "I",
+  "img": "cmb-copa",
+  "iso": "2026-12-23T00:02:00+00:00",
+  "date": "22 dez 2026",
+  "h": "Brasil inaugura primeira Casa da Mulher Brasileira de Fronteira em Foz do Iguaçu (PR)",
+  "t": "Notícia publicada por Agência Gov em 22 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Gov",
+    "https://agenciagov.ebc.com.br/noticias/202612/brasil-inaugura-primeira-casa-da-mulher-brasileira-de-fronteira-em-foz-do-iguacu"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-23T17:16:03.928687+00:00",
+  "uf": [
+   "PR"
   ]
  },
  {
@@ -7219,178 +7288,6 @@
   "criado_em": "2026-11-09T07:59:04.740606+00:00",
   "uf": [
    "SP"
-  ]
- },
- {
-  "id": "a2ae78ebf8",
-  "grupo": "2ae78ebf864b",
-  "e": "S",
-  "img": "biblioteca-mario-andrade",
-  "iso": "2026-11-08T16:34:08+00:00",
-  "date": "8 nov 2026",
-  "h": "Ministra britânica diz que indústria da mídia ainda enfrenta problemas de abuso sexual",
-  "t": "Notícia publicada por UOL Notícias em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "UOL Notícias",
-    "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/08/ministra-britanica-diz-que-industria-da-midia-ainda-enfrenta-problemas-de-abuso-sexual.htm"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T07:59:04.740606+00:00"
- },
- {
-  "id": "a3c7e8adf2",
-  "grupo": "3c7e8adf23d7",
-  "e": "N",
-  "img": "r-norte",
-  "iso": "2026-11-08T16:08:24+00:00",
-  "date": "8 nov 2026",
-  "h": "Homem é baleado após ameaçar policiais com terçado em ocorrência de violência doméstica",
-  "t": "Notícia publicada por ac24horas em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ac24horas",
-    "https://ac24horas.com/2026/11/08/homem-e-baleado-apos-ameacar-policiais-com-tercado-em-ocorrencia-de-violencia-domestica/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T16:40:29.670830+00:00",
-  "uf": [
-   "AC",
-   "AP"
-  ]
- },
- {
-  "id": "ad12c9062b",
-  "grupo": "d12c9062b249",
-  "e": "A",
-  "img": "creche-brinquedos",
-  "iso": "2026-11-08T16:03:11+00:00",
-  "date": "8 nov 2026",
-  "h": "Menina de 3 anos morre após ser baleada pela irmã de 5 em Guaratiba, na Zona Oeste do Rio",
-  "t": "Notícia publicada por g1 em 8 nov 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha Vitória (ES)",
-    "https://www.folhavitoria.com.br/policia/menina-de-3-anos-morre-apos-ser-baleada-pela-irma-de-5-anos-no-rj/"
-   ],
-   [
-    "A Tarde",
-    "https://atarde.com.br/policia/menina-de-3-anos-morre-apos-ser-baleada-pela-irma-de-5-com-arma-do-pai-1408777"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/08/menina-morre-apos-ser-baleada-em-guaratiba.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T21:10:58.226245+00:00",
-  "uf": [
-   "MS",
-   "RJ"
-  ]
- },
- {
-  "id": "a8274e60b7",
-  "grupo": "8274e60b7c57",
-  "e": "P",
-  "img": "f-senado-cupula",
-  "iso": "2026-11-08T14:27:25+00:00",
-  "date": "8 nov 2026",
-  "h": "Ana Elisa expõe ameaças de estupro e morte após críticas por usar escolta",
-  "t": "Notícia publicada por CNN Brasil em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/politica/ana-elisa-expoe-ameacas-de-estupro-e-morte-apos-criticas-por-usar-escolta/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T16:40:29.670830+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a8db08a668",
-  "grupo": "8db08a668df3",
-  "e": "P",
-  "img": "f-senado-plenario",
-  "iso": "2026-11-08T14:00:54+00:00",
-  "date": "8 nov 2026",
-  "h": "Em carta aberta, Iwlly Cavalcante denuncia violência política de gênero dentro do PT/AC",
-  "t": "Notícia publicada por A Gazeta do Acre em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/11/destaques/4o-destaque/em-carta-aberta-iwlly-cavalcante-denuncia-violencia-politica-de-genero-dentro-do-pt-ac/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T21:10:58.226245+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "aed866479d",
-  "grupo": "ed866479df97",
-  "e": "A",
-  "img": "cmb-brinquedoteca",
-  "iso": "2026-11-08T11:39:31+00:00",
-  "date": "8 nov 2026",
-  "h": "Menino de 4 anos pede ajuda após mãe ser morta pelo companheiro em SP",
-  "t": "Notícia publicada por Diário do Pará em 8 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/sao-paulo/menino-de-4-anos-pediu-ajuda-de-porteiro-apos-ver-mae-morta-por-companheiro"
-   ],
-   [
-    "Diário do Pará",
-    "http://dol.com.br/noticias/brasil/967724/menino-de-4-anos-pede-ajuda-apos-mae-ser-morta-pelo-companheiro-em-sp"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T07:59:04.740606+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a9b7d62c1c",
-  "grupo": "9b7d62c1c71a",
-  "e": "S",
-  "img": "r-nordeste",
-  "iso": "2026-11-08T07:30:00+00:00",
-  "date": "8 nov 2026",
-  "h": "'Pink pill': conheça as irmãs que combatem a misoginia com esquetes de humor ácido",
-  "t": "Notícia publicada por O Globo em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Globo",
-    "https://oglobo.globo.com/ela/gente/noticia/2026/11/08/pink-pill-conheca-as-irmas-que-combatem-a-misoginia-com-esquetes-de-humor-acido.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-08T21:10:58.226245+00:00",
-  "uf": [
-   "BA"
   ]
  }
 ]

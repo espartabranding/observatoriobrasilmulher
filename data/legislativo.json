@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T03:21:29.690556+00:00",
+ "gerado_em": "2026-12-23T17:17:23.066978+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -1059,6 +1059,38 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099438"
   },
   {
+   "id": 2609003,
+   "sigla": "PL 750/2026",
+   "ementa": "Institui, no âmbito do Programa Antes Que Aconteça, o Programa Nacional de Monitoramento de Agressores com Uso de Tecnologia por Inteligência Artificial (PNM-IA), com a finalidade de prevenir a violência doméstica, assegurar a efetividade das medidas protetivas de urgência, ampliar a proteção das vítimas por meio do uso de tecnologias digitais e de inteligência artificial, e subsidiar a atuação preventiva e repressiva dos órgãos de segurança pública, do Ministério Público e do Poder Judiciário.",
+   "apresentacao": "2026-03-13",
+   "situacao": "Aguardando Parecer",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-23",
+   "andamento": "Parecer recebido para publicação.",
+   "regime": "Prioridade (Art. 151, II, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+   "enquete": "https://www.camara.leg.br/enquetes/2609003",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097819"
+  },
+  {
+   "id": 2608924,
+   "sigla": "PL 1161/2026",
+   "ementa": "Dispõe sobre a vedação de homenagens públicas a pessoas condenadas por crimes violentos contra a mulher e estabelece diretrizes para revisão de denominações e honrarias incompatíveis com esta Lei.",
+   "apresentacao": "2026-03-13",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCJC",
+   "data_situacao": "2026-12-23",
+   "andamento": "Recebimento pelo(a) CCJC.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608924",
+   "enquete": "https://www.camara.leg.br/enquetes/2608924",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097593"
+  },
+  {
    "id": 2643364,
    "sigla": "PL 5046/2026",
    "ementa": "Altera a Lei nº 11.340, de 07 de agosto de 2006, e a Lei nº 14.344, de 24 de maio de 2022, para estabelecer avaliação obrigatória de risco e proteção imediata de crianças e adolescentes em contexto de violência doméstica e familiar, e dá outras providências.",
@@ -1155,6 +1187,22 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3110471"
   },
   {
+   "id": 2600643,
+   "sigla": "PL 224/2026",
+   "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente) para dispor sobre a prevenção e combate à exploração sexual infantil no ambiente digital.",
+   "apresentacao": "2026-02-03",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCP",
+   "data_situacao": "2026-12-23",
+   "andamento": "Parecer recebido para publicação.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600643",
+   "enquete": "https://www.camara.leg.br/enquetes/2600643",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078167"
+  },
+  {
    "id": 2640969,
    "sigla": "PL 4288/2026",
    "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), para explicitar o reconhecimento jurídico e econômico do trabalho doméstico e de cuidado exercido no âmbito familiar para fins de alimentos, apuração do esforço comum e análise dos efeitos patrimoniais decorrentes da dissolução da sociedade conjugal e da união estável.",
@@ -1249,22 +1297,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630755",
    "enquete": "https://www.camara.leg.br/enquetes/2630755",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143651"
-  },
-  {
-   "id": 2609003,
-   "sigla": "PL 750/2026",
-   "ementa": "Institui, no âmbito do Programa Antes Que Aconteça, o Programa Nacional de Monitoramento de Agressores com Uso de Tecnologia por Inteligência Artificial (PNM-IA), com a finalidade de prevenir a violência doméstica, assegurar a efetividade das medidas protetivas de urgência, ampliar a proteção das vítimas por meio do uso de tecnologias digitais e de inteligência artificial, e subsidiar a atuação preventiva e repressiva dos órgãos de segurança pública, do Ministério Público e do Poder Judiciário.",
-   "apresentacao": "2026-03-13",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-12-22",
-   "andamento": "Designada Relatora, Dep. Fernanda Melchionna (PSOL-RS).",
-   "regime": "Prioridade (Art. 151, II, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
-   "enquete": "https://www.camara.leg.br/enquetes/2609003",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097819"
   },
   {
    "id": 2602591,
@@ -1395,22 +1427,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181110"
   },
   {
-   "id": 2600319,
-   "sigla": "PL 139/2026",
-   "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
-   "apresentacao": "2026-02-02",
-   "situacao": "",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-22",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Constituição e Justiça e de Cidadania Publicado em avulso e no DCD de 23/12/2026, Letra B.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600319",
-   "enquete": "https://www.camara.leg.br/enquetes/2600319",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077553"
-  },
-  {
    "id": 2564317,
    "sigla": "PL 4754/2025",
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990, que dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências, para dispor sobre a proibição da exibição por menores de idade, de nomes ou logotipos de produtos ou serviços considerados impróprios para este público em uniformes de equipes esportivas.",
@@ -1425,22 +1441,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564317",
    "enquete": "https://www.camara.leg.br/enquetes/2564317",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3007225"
-  },
-  {
-   "id": 2459320,
-   "sigla": "PL 3724/2024",
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, de forma a vedar que crianças e adolescentes divulguem em plataforma online de compartilhamento de vídeos, ou outro meio audiovisual, produtos que lhe sejam proibidos o consumo",
-   "apresentacao": "2024-09-26",
-   "situacao": "",
-   "orgao": "CCP",
-   "data_situacao": "2026-12-22",
-   "andamento": "Encaminhada à publicação. Parecer da Comissão de Constituição e Justiça e de Cidadania Publicado em avulso e no DCD de 23/12/2026, Letra B.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459320",
-   "enquete": "https://www.camara.leg.br/enquetes/2459320",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479950"
   },
   {
    "id": 2619790,
@@ -1635,22 +1635,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102659"
   },
   {
-   "id": 2608924,
-   "sigla": "PL 1161/2026",
-   "ementa": "Dispõe sobre a vedação de homenagens públicas a pessoas condenadas por crimes violentos contra a mulher e estabelece diretrizes para revisão de denominações e honrarias incompatíveis com esta Lei.",
-   "apresentacao": "2026-03-13",
-   "situacao": "Aguardando Encaminhamento",
-   "orgao": "CMULHER",
-   "data_situacao": "2026-12-15",
-   "andamento": "Aprovado o Parecer com Complementação de Voto.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608924",
-   "enquete": "https://www.camara.leg.br/enquetes/2608924",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097593"
-  },
-  {
    "id": 2589505,
    "sigla": "PL 6043/2025",
    "ementa": "ACRESCENTA DISPOSITIVOS À LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 (LEI MARIA DA PENHA), PARA INSTITUIR O MARCO LEGAL DAS RONDAS MARIA DA PENHA, DESTINADAS À FISCALIZAÇÃO DO CUMPRIMENTO DAS MEDIDAS PROTETIVAS DE URGÊNCIA E À PREVENÇÃO DA VIOLÊNCIA DOMÉSTICA E FAMILIAR CONTRA A MULHER.",
@@ -1713,22 +1697,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488609",
    "enquete": "https://www.camara.leg.br/enquetes/2488609",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2871174"
-  },
-  {
-   "id": 2600643,
-   "sigla": "PL 224/2026",
-   "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente) para dispor sobre a prevenção e combate à exploração sexual infantil no ambiente digital.",
-   "apresentacao": "2026-02-03",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CPASF",
-   "data_situacao": "2026-12-15",
-   "andamento": "Recebimento pelo(a) CPASF.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600643",
-   "enquete": "https://www.camara.leg.br/enquetes/2600643",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078167"
   },
   {
    "id": 2646828,
@@ -7281,6 +7249,38 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610970",
    "enquete": "https://www.camara.leg.br/enquetes/2610970",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102080"
+  },
+  {
+   "id": 2600319,
+   "sigla": "PL 139/2026",
+   "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
+   "apresentacao": "2026-02-02",
+   "situacao": "Aguardando Recurso",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-23",
+   "andamento": "Prazo para apresentação de recurso, nos termos do § 1º do art. 58 combinado com o § 2º do art. 132 do RICD (5 sessões a partir de 28/12/2026).",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600319",
+   "enquete": "https://www.camara.leg.br/enquetes/2600319",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077553"
+  },
+  {
+   "id": 2459320,
+   "sigla": "PL 3724/2024",
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, de forma a vedar que crianças e adolescentes divulguem em plataforma online de compartilhamento de vídeos, ou outro meio audiovisual, produtos que lhe sejam proibidos o consumo",
+   "apresentacao": "2024-09-26",
+   "situacao": "Aguardando Recurso",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-23",
+   "andamento": "Prazo para apresentação de recurso, nos termos do § 1º do art. 58 combinado com o § 2º do art. 132 do RICD (5 sessões a partir de 28/12/2026).",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459320",
+   "enquete": "https://www.camara.leg.br/enquetes/2459320",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479950"
   },
   {
    "id": 2626137,
