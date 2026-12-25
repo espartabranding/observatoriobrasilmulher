@@ -1,5 +1,80 @@
 [
  {
+  "id": "a270db733d",
+  "grupo": "270db733db2d",
+  "e": "L",
+  "img": "f-stf-palacio",
+  "iso": "2026-12-25T21:58:23.045779+00:00",
+  "date": "25 dez 2026",
+  "h": "STJ cumpre meta do CNJ para julgamento de casos de violência contra a mulher",
+  "t": "Notícia publicada por STJ – Superior Tribunal de Justiça em 25 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "STJ – Superior Tribunal de Justiça",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/25122026-STJ-cumpre-meta-do-CNJ-para-julgamento-de-casos-de-violencia-contra-a-mulher.aspx"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-25T21:58:25.758031+00:00"
+ },
+ {
+  "id": "a86c638a40",
+  "grupo": "86c638a407fa",
+  "e": "I",
+  "img": "r-sul",
+  "iso": "2026-12-25T17:25:00+00:00",
+  "date": "25 dez 2026",
+  "h": "Tríplice fronteira recebe unidade da Casa da Mulher Brasileira",
+  "t": "Notícia publicada por Agência Brasil em 25 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira"
+   ],
+   [
+    "O Dia (RJ)",
+    "https://odia.ig.com.br/brasil/2026/12/7334719-triplice-fronteira-inaugura-unidade-da-casa-da-mulher-brasileira.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-25T21:58:25.758031+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
+  "id": "ad0e3956c9",
+  "grupo": "d0e3956c9d83",
+  "e": "A",
+  "img": "creche-bercario",
+  "iso": "2026-12-24T01:50:25+00:00",
+  "date": "23 dez 2026",
+  "h": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+  "t": "Notícia publicada por ac24horas em 23 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Rondoniagora",
+    "https://www.rondoniagora.com/nacional/congresso-suspende-resolucao-que-orienta-abortos-a-menores-vitimas-de-estupro"
+   ],
+   [
+    "Portal O Dia",
+    "https://portalodia.com/noticias/brasil/resolucao-que-orienta-abortos-a-vitimas-de-estupro-e-suspensa-pelo-congresso-600005135.html"
+   ],
+   [
+    "ac24horas",
+    "https://ac24horas.com/2026/12/23/congresso-suspende-resolucao-que-orienta-abortos-a-vitimas-de-estupro/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-25T21:58:25.758031+00:00"
+ },
+ {
   "id": "aecfa1040b",
   "grupo": "ecfa1040bf21",
   "e": "P",
@@ -6853,439 +6928,6 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-11T06:16:00.406606+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a67190fc3b",
-  "grupo": "67190fc3be1f",
-  "e": "I",
-  "img": "cmb-copa",
-  "iso": "2026-11-10T21:10:24+00:00",
-  "date": "10 nov 2026",
-  "h": "Ônibus SP Por Todas leva acolhimento e orientação às mulheres durante corrida noturna em Ribeirão Preto",
-  "t": "Notícia publicada por Agência SP em 10 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/politicas-para-mulheres/onibus-sp-por-td/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T06:16:00.406606+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a43088c202",
-  "grupo": "43088c20237e",
-  "e": "L",
-  "img": "tjpr-sede",
-  "iso": "2026-11-10T20:46:23+00:00",
-  "date": "10 nov 2026",
-  "h": "Senador propõe inelegibilidade para condenados por violência contra a mulher",
-  "t": "Notícia publicada por Amazonas Atual em 10 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Dia (RJ)",
-    "https://odia.ig.com.br/brasil/2026/11/7321118-renan-calheiros-propoe-inelegibilidade-para-condenados-por-violencia-contra-a-mulher.html"
-   ],
-   [
-    "Amazonas Atual",
-    "https://amazonasatual.com.br/senador-propoe-inelegibilidade-para-condenados-por-violencia-contra-a-mulher/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T23:19:58.168035+00:00",
-  "uf": [
-   "AL",
-   "AM"
-  ]
- },
- {
-  "id": "a393ca2ea9",
-  "grupo": "393ca2ea906c",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-11-10T18:29:37+00:00",
-  "date": "10 nov 2026",
-  "h": "Em Natal, Procuradores-Gerais de Justiça do Nordeste assinam pacto pelo fim do feminicídio",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 10 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPB – Ministério Público Paraíba",
-    "http://www.mppb.mp.br/index.php?view=article&id=27931"
-   ],
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/em-natal-procuradores-gerais-de-justica-do-nordeste-assinam-pacto-pelo-fim-do-feminicidio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T23:19:58.168035+00:00",
-  "uf": [
-   "CE",
-   "RN"
-  ]
- },
- {
-  "id": "a27597ca1f",
-  "grupo": "27597ca1fe09",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-11-10T17:31:52+00:00",
-  "date": "10 nov 2026",
-  "h": "Em Canindé, PMCE prende suspeito de tentativa de feminicídio e estupro ocorrido em Santa Quitéria",
-  "t": "Notícia publicada por Governo do Ceará – Notícias em 10 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo do Ceará – Notícias",
-    "https://www.ce.gov.br/2026/11/10/em-caninde-pmce-prende-suspeito-de-tentativa-de-feminicidio-e-estupro-ocorrido-em-santa-quiteria/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T17:50:15.033993+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "af2cfdef14",
-  "grupo": "f2cfdef1471b",
-  "e": "E",
-  "img": "sine-sala-atendimento",
-  "iso": "2026-11-10T16:50:39+00:00",
-  "date": "10 nov 2026",
-  "h": "Operação Hesychia: força-tarefa resgata trabalhadores em fábricas clandestinas de cigarro e combate tráfico de pessoas em SP e MS",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 10 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/operacao-hesychia-forca-tarefa-resgata-trabalhadores-em-fabricas-clandestinas-de-cigarro-e-combate-trafico-de-pessoas-em-sp-e-ms"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T17:50:15.033993+00:00"
- },
- {
-  "id": "aff8dd8082",
-  "grupo": "ff8dd808225a",
-  "e": "L",
-  "img": "forum-fachada-letreiro",
-  "iso": "2026-11-10T11:31:36+00:00",
-  "date": "10 nov 2026",
-  "h": "IMPERATRIZ – MPMA destina mais de R$ 15 mil para a rede de proteção à infância",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 10 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/imperatriz-mpma-destina-mais-de-r-15-mil-para-a-rede-de-protecao-a-infancia/"
-   ],
-   [
-    "O Imparcial",
-    "https://oimparcial.com.br/imperatriz/cidades/2026/11/mpma-destina-mais-de-r-15-mil-para-a-rede-de-protecao-a-infancia-em-imperatriz/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T17:50:15.033993+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "a0d50a3a59",
-  "grupo": "0d50a3a599d0",
-  "e": "I",
-  "img": "r-norte",
-  "iso": "2026-11-09T22:33:46+00:00",
-  "date": "9 nov 2026",
-  "h": "Ouvidoria da Mulher do STF compartilha experiências de acolhimento e proteção em encontro nacional de ouvidorias",
-  "t": "Notícia publicada por STF – Supremo Tribunal Federal em 9 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "STF – Supremo Tribunal Federal",
-    "https://noticias.stf.jus.br/postsnoticias/ouvidoria-da-mulher-do-stf-compartilha-experiencias-de-acolhimento-e-protecao-em-encontro-nacional-de-ouvidorias/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T03:34:52.902394+00:00",
-  "uf": [
-   "AP"
-  ]
- },
- {
-  "id": "a26a702756",
-  "grupo": "26a7027564c2",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-11-09T21:50:59+00:00",
-  "date": "9 nov 2026",
-  "h": "Pai de Rony, do Santos, é morto a facadas no Pará; mulher é presa em flagrante",
-  "t": "Notícia publicada por Agora RN em 9 nov 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Mais Goiás",
-    "https://www.maisgoias.com.br/esportes/futebol/campeonato-brasileiro/pai-do-atacante-rony-do-santos-e-morto-a-facadas-no-para-mulher-e-presa/"
-   ],
-   [
-    "Portal SelesNafes",
-    "https://selesnafes.com/2026/11/pai-do-jogador-rony-do-santos-sp-e-morto-a-facadas-no-para-mulher-e-presa-pelo-crime/"
-   ],
-   [
-    "Agora RN",
-    "https://agorarn.com.br/esporte/pai-atacante-rony-morto-facadas-para/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T03:34:52.902394+00:00",
-  "uf": [
-   "PA",
-   "RN"
-  ]
- },
- {
-  "id": "a2b7b81a1e",
-  "grupo": "2b7b81a1ec84",
-  "e": "I",
-  "img": "cmb-recepcao",
-  "iso": "2026-11-09T21:12:00+00:00",
-  "date": "9 nov 2026",
-  "h": "MPT-PE capacita profissionais para atendimento a vítimas de trabalho escravo e tráfico de pessoas",
-  "t": "Notícia publicada por Folha de Pernambuco em 9 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/mpt-pe-capacita-profissionais-do-sertao-para-atendimento-a-vitimas-de-trabalho-escravo-e-trafico-de-pessoas"
-   ],
-   [
-    "Folha de Pernambuco",
-    "https://www.folhape.com.br/noticias/mpt-pe-capacita-profissionais-para-atendimento-a-vitimas-de-trabalho/523268/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T03:34:52.902394+00:00",
-  "uf": [
-   "PE"
-  ]
- },
- {
-  "id": "a261ff2f0d",
-  "grupo": "261ff2f0db27",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-11-09T19:46:24+00:00",
-  "date": "9 nov 2026",
-  "h": "TJCE sedia reunião do Colégio de Coordenadores da Mulher em Situação de Violência Doméstica e Familiar do Judiciário Brasileiro",
-  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 9 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJCE – Tribunal de Justiça do Ceará",
-    "https://www.tjce.jus.br/noticias/tjce-sedia-reuniao-do-colegio-de-coordenadores-da-mulher-em-situacao-de-violencia-domestica-e-familiar-do-judiciario-brasileiro/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T20:45:10.060019+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a2d0ebdc69",
-  "grupo": "2d0ebdc69a9c",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-11-09T15:33:30+00:00",
-  "date": "9 nov 2026",
-  "h": "Comediante Russell Brand é condenado a mais de 10 anos de prisão por estupro e agressão sexual",
-  "t": "Notícia publicada por A Gazeta (ES) em 9 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/11/colunistas/guia-gazeta/8o-guia-gazeta/russell-brand-e-condenado-a-10-anos-de-prisao-por-estupro-e-agressao-sexual/"
-   ],
-   [
-    "A Gazeta (ES)",
-    "https://www.agazeta.com.br/mundo/comediante-russell-brand-e-condenado-a-mais-de-10-anos-de-prisao-por-estupro-e-agressao-sexual-1126"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T20:45:10.060019+00:00"
- },
- {
-  "id": "a29709c2cd",
-  "grupo": "29709c2cdabe",
-  "e": "A",
-  "img": "conselho-tutelar-casarao",
-  "iso": "2026-11-09T14:23:41+00:00",
-  "date": "9 nov 2026",
-  "h": "PF resgata sete mulheres vítimas de exploração sexual no Pará",
-  "t": "Notícia publicada por Diário do Pará em 9 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Crítica (AM)",
-    "https://www.acritica.com/policia/sete-mulheres-sao-resgatadas-de-exploracao-sexual-no-para/"
-   ],
-   [
-    "Diário do Pará",
-    "http://dol.com.br/noticias/policia/967814/pf-resgata-sete-mulheres-vitimas-de-exploracao-sexual-no-para"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-10T23:19:58.168035+00:00",
-  "uf": [
-   "PA"
-  ]
- },
- {
-  "id": "a036483d60",
-  "grupo": "036483d60878",
-  "e": "L",
-  "img": "forum-sao-carlos",
-  "iso": "2026-11-09T13:37:28+00:00",
-  "date": "9 nov 2026",
-  "h": "IMPERATRIZ – Dois réus são condenados a 31 anos de prisão por estupro de vulnerável",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 9 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/imperatriz-dois-reus-sao-condenados-a-31-anos-de-prisao-por-estupro-de-vulneravel/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T20:45:10.060019+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "aec375b774",
-  "grupo": "ec375b7746e7",
-  "e": "P",
-  "img": "f-alepe-sergipe",
-  "iso": "2026-11-08T21:17:23+00:00",
-  "date": "8 nov 2026",
-  "h": "Após ameaças de morte e estupro, PF busca identificar autores de mensagens divulgadas contra deputada Ana Elisa",
-  "t": "Notícia publicada por ND+ (SC) em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ND+ (SC)",
-    "https://ndmais.com.br/seguranca/apos-ameacas-contra-ana-elisa-pf-busca-autores/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T00:54:42.502641+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a98f07dea2",
-  "grupo": "98f07dea21ab",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-11-08T20:12:44+00:00",
-  "date": "8 nov 2026",
-  "h": "PF investiga ameaças de morte e estupro contra Ana Elisa, deputada federal eleita por Minas",
-  "t": "Notícia publicada por O Globo em 8 nov 2026 e repercutida por mais 4 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Sul",
-    "https://www.osul.com.br/policia-federal-investiga-ameacas-de-morte-e-estupro-contra-a-deputada-federal-ana-elisa-eleita-por-minas-gerais/"
-   ],
-   [
-    "Valor Econômico",
-    "https://valor.globo.com/politica/noticia/2026/11/08/pf-investiga-ameaas-contra-a-deputada-federal-eleita-ana-elisa-pt-mg.ghtml"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/08/pf-diz-que-investiga-ameacas-contra-deputada-eleita-ana-elisa.ghtml"
-   ],
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/politica/pf-investiga-ameacas-de-morte-e-estupro-contra-a-deputada-eleita-ana-elisa/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T00:54:42.502641+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "aef4f984db",
-  "grupo": "ef4f984db3d2",
-  "e": "G",
-  "img": "lencois-maranhenses",
-  "iso": "2026-11-08T19:41:00+00:00",
-  "date": "8 nov 2026",
-  "h": "Enem 2026 tem questões sobre mulheres, Lei Rouanet, povos indígenas e memória",
-  "t": "Notícia publicada por Folha de S.Paulo em 8 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha de S.Paulo",
-    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/enem-2026-tem-questoes-sobre-mulheres-lei-rouanet-povos-indigenas-e-memoria.shtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T00:54:42.502641+00:00"
- },
- {
-  "id": "a3add49e5a",
-  "grupo": "3add49e5a948",
-  "e": "A",
-  "img": "creche-bercario",
-  "iso": "2026-11-08T17:30:23+00:00",
-  "date": "8 nov 2026",
-  "h": "VÍDEO: Menino de 4 anos sai sozinho de apartamento e pede ajuda após mãe ser morta em SP",
-  "t": "Notícia publicada por Em Tempo em 8 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Terra – Nós",
-    "https://www.terra.com.br/nos/menino-de-4-anos-sai-sozinho-de-apartamento-e-pede-ajuda-a-porteiro-apos-mae-ser-morta-por-companheiro,5085f23936ec7ce1f99c77c39f982c05r01kadgw.html"
-   ],
-   [
-    "Em Tempo",
-    "https://emtempo.com.br/611748/policia/menino-pede-ajuda-porteiro-mae-morta-companheiro-sao-vicente/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-09T07:59:04.740606+00:00",
   "uf": [
    "SP"
   ]
