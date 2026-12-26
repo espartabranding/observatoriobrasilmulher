@@ -47,6 +47,76 @@
   ]
  },
  {
+  "id": "a179d37b0b",
+  "grupo": "179d37b0ba2e",
+  "e": "I",
+  "img": "cmb-recepcao",
+  "iso": "2026-12-25T13:10:00+00:00",
+  "date": "25 dez 2026",
+  "h": "Políticas para mulheres, idosos e igualdade racial levam o Paraná a destaque no Brasil em proteção social",
+  "t": "Notícia publicada por Agência Estadual de Notícias – PR em 25 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Estadual de Notícias – PR",
+    "https://www.parana.pr.gov.br/aen/Noticia/Politicas-para-mulheres-idosos-e-igualdade-racial-levam-o-Parana-destaque-no-Brasil-em"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T02:21:02.299355+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
+  "id": "aa3c3a9cfb",
+  "grupo": "a3c3a9cfb67a",
+  "e": "L",
+  "img": "f-stf-lateral",
+  "iso": "2026-12-24T14:41:51+00:00",
+  "date": "24 dez 2026",
+  "h": "STJ julga 2.056 casos de feminicídio e violência contra a mulher em 2026",
+  "t": "Notícia publicada por Brasil de Fato em 24 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Revista Fórum",
+    "https://revistaforum.com.br/brasil/stj-julga-2-mil-casos-feminicidio-violencia-mulher/"
+   ],
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/2026/12/24/stj-julga-2056-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T02:21:02.299355+00:00"
+ },
+ {
+  "id": "ac50d71abf",
+  "grupo": "c50d71abfb00",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2026-12-24T14:00:53+00:00",
+  "date": "24 dez 2026",
+  "h": "MPPB amplia ações de proteção à infância e adolescência e fortalece o acolhimento familiar em 2026",
+  "t": "Notícia publicada por MPPB – Ministério Público Paraíba em 24 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPPB – Ministério Público Paraíba",
+    "http://www.mppb.mp.br/index.php?view=article&id=28039"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T02:21:02.299355+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
   "id": "ad0e3956c9",
   "grupo": "d0e3956c9d83",
   "e": "A",
@@ -6907,29 +6977,6 @@
   "criado_em": "2026-11-11T06:16:00.406606+00:00",
   "uf": [
    "PE"
-  ]
- },
- {
-  "id": "aacb88a800",
-  "grupo": "acb88a800ba0",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-11-10T23:12:29+00:00",
-  "date": "10 nov 2026",
-  "h": "Polícia de SP prende suspeito de feminicídio em Sorocaba",
-  "t": "Notícia publicada por Agência SP em 10 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência SP",
-    "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-de-sp-prende-suspeito-de-feminicidio-em-sorocaba/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T06:16:00.406606+00:00",
-  "uf": [
-   "SP"
   ]
  }
 ]

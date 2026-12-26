@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T21:59:38.547293+00:00",
+ "gerado_em": "2026-12-26T02:22:18.494182+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -929,22 +929,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599554",
    "enquete": "https://www.camara.leg.br/enquetes/2599554",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072471"
-  },
-  {
-   "id": 2570847,
-   "sigla": "PL 5110/2025",
-   "ementa": "Altera o art. 61 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para prever como agravante penal os crimes dolosos que resultem em lesões, mutilações ou agressões dirigidas a face, pescoço, cabeça, seios e genitália ou que acarrete traumas faciais em crimes de violência contra as mulheres.",
-   "apresentacao": "2025-10-13",
-   "situacao": "Pronta para Pauta",
-   "orgao": "MESA",
-   "data_situacao": "2026-08-27",
-   "andamento": "Apresentação do REQ n. 4121/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelas Deputada Laura Carneiro (PSD/RJ) e outros, que \"Requeiro nos termos do art. 155, do Regimento Interno da Câmara dos Deputados, Regime de Urgência para a apreciação do Projeto de Lei nº 5.110 de 2025 de autoria da D",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Pronto para votação na comissão",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570847",
-   "enquete": "https://www.camara.leg.br/enquetes/2570847",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3020073"
   },
   {
    "id": 2651340,
