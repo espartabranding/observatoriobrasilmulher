@@ -1,5 +1,78 @@
 [
  {
+  "id": "a18e83d6ea",
+  "grupo": "18e83d6ea49b",
+  "e": "N",
+  "img": "delegacia-viatura",
+  "iso": "2026-12-26T15:49:26+00:00",
+  "date": "26 dez 2026",
+  "h": "PM atira durante confusão com três mulheres na Rua Augusta; elas denunciam racismo e homofobia",
+  "t": "Notícia publicada por g1 em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/pm-atira-durante-confusao-com-tres-mulheres-na-rua-augusta-elas-denunciam-racismo-e-homofobia.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T16:23:29.328602+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "a492164dc5",
+  "grupo": "492164dc5a45",
+  "e": "N",
+  "img": "f-paulista-noite",
+  "iso": "2026-12-26T15:43:52+00:00",
+  "date": "26 dez 2026",
+  "h": "Homem é preso no dia de Natal suspeito de estuprar adolescente de 13 anos no extremo sul da Bahia",
+  "t": "Notícia publicada por g1 em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/26/homem-preso-na-bahia.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T16:23:29.328602+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "af456e833c",
+  "grupo": "f456e833c831",
+  "e": "P",
+  "img": "r-nordeste",
+  "iso": "2026-12-26T15:04:20+00:00",
+  "date": "26 dez 2026",
+  "h": "Lula confirma Kassab e anuncia Fátima Bezerra no Ministério das Mulheres",
+  "t": "Notícia publicada por Valor Econômico em 26 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Poder360",
+    "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/"
+   ],
+   [
+    "Valor Econômico",
+    "https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T16:23:29.328602+00:00",
+  "uf": [
+   "RN"
+  ]
+ },
+ {
   "id": "a270db733d",
   "grupo": "270db733db2d",
   "e": "L",
@@ -6880,103 +6953,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-11T17:54:49.052741+00:00"
- },
- {
-  "id": "abfb41e8e2",
-  "grupo": "bfb41e8e2e75",
-  "e": "P",
-  "img": "f-esplanada-noite",
-  "iso": "2026-11-11T16:20:51+00:00",
-  "date": "11 nov 2026",
-  "h": "Avança projeto que reforça punição à violência sexual no âmbito militar",
-  "t": "Notícia publicada por Agência Senado em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/materias/2026/11/11/avanca-projeto-que-reforca-punicao-a-violencia-sexual-no-ambito-militar"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T17:54:49.052741+00:00",
-  "uf": [
-   "DF",
-   "RJ"
-  ]
- },
- {
-  "id": "ad00cc992e",
-  "grupo": "d00cc992e613",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-11-11T14:05:00+00:00",
-  "date": "11 nov 2026",
-  "h": "Homem condenado por estupro de sobrinha de 8 anos é preso em Teresina",
-  "t": "Notícia publicada por Cidade Verde (PI) em 11 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pi/piaui/noticia/2026/11/11/condenado-estupro-teresina.ghtml"
-   ],
-   [
-    "Cidade Verde (PI)",
-    "https://cidadeverde.com/geral/466232/homem-condenado-por-estupro-de-sobrinha-de-8-anos-e-preso-em-teresina"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T00:43:02.100630+00:00",
-  "uf": [
-   "PI"
-  ]
- },
- {
-  "id": "abef05893e",
-  "grupo": "bef05893eedf",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-11-11T13:21:17+00:00",
-  "date": "11 nov 2026",
-  "h": "NATAL (RN) – MPMA assina Pacto pelo Fim do Feminicídio",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/natal-rn-mpma-assina-pacto-pelo-fim-do-feminicidio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T08:19:42.378717+00:00",
-  "uf": [
-   "MA",
-   "RN"
-  ]
- },
- {
-  "id": "a3276bef6a",
-  "grupo": "3276bef6a495",
-  "e": "G",
-  "img": "f-amazonia-aerea",
-  "iso": "2026-11-11T04:00:01+00:00",
-  "date": "11 nov 2026",
-  "h": "UFPE denuncia à PF pichações com ameaças de estupro, insultos racistas e ataques a Marielle Franco e vítimas da Covid-19",
-  "t": "Notícia publicada por g1 em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/pe/pernambuco/noticia/2026/11/11/ufpe-denuncia-a-pf-pichacoes-com-ameacas-de-estupro-insultos-racistas-e-ataques-a-marielle-franco-e-vitimas-da-covid-19.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T06:16:00.406606+00:00",
-  "uf": [
-   "PE"
-  ]
  }
 ]
