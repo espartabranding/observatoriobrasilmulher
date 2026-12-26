@@ -1,5 +1,53 @@
 [
  {
+  "id": "a5829f0438",
+  "grupo": "5829f043844a",
+  "e": "P",
+  "img": "f-esplanada-noite",
+  "iso": "2026-12-26T20:03:54+00:00",
+  "date": "26 dez 2026",
+  "h": "VÍDEO: Emocionada, Fátima Bezerra comemora anúncio de Lula para Ministério das Mulheres",
+  "t": "Notícia publicada por Tribuna do Norte (RN) em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Tribuna do Norte (RN)",
+    "https://tribunadonorte.com.br/politica/video-emocionada-fatima-bezerra-comemora-anuncio-de-lula-para-ministerio-das-mulheres/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T20:53:08.591629+00:00",
+  "uf": [
+   "RN"
+  ]
+ },
+ {
+  "id": "a27671199b",
+  "grupo": "27671199b6df",
+  "e": "P",
+  "img": "f-ministerios-fachadas",
+  "iso": "2026-12-26T18:33:14+00:00",
+  "date": "26 dez 2026",
+  "h": "Lula anuncia paraibana para assumir Ministério das Mulheres",
+  "t": "Notícia publicada por Portal Correio em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Portal Correio",
+    "https://portalcorreio.com.br/lula-anuncia-paraibana-para-assumir-ministerio-das-mulheres/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T20:53:08.591629+00:00",
+  "uf": [
+   "MG",
+   "PB",
+   "RN"
+  ]
+ },
+ {
   "id": "a18e83d6ea",
   "grupo": "18e83d6ea49b",
   "e": "N",
@@ -70,6 +118,33 @@
   "criado_em": "2026-12-26T16:23:29.328602+00:00",
   "uf": [
    "RN"
+  ]
+ },
+ {
+  "id": "a973e3d178",
+  "grupo": "973e3d178784",
+  "e": "N",
+  "img": "f-metro-vila-mariana",
+  "iso": "2026-12-26T12:30:33+00:00",
+  "date": "26 dez 2026",
+  "h": "Imagens mostram suspeito de feminicídio na Ponta Verde deixando BMW em Mangabeiras",
+  "t": "Notícia publicada por Gazeta de Alagoas em 26 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "TNH1",
+    "https://www.tnh1.com.br/noticia/nid/imagens-mostram-suspeito-chegando-e-deixando-predio-apos-feminicidio-na-ponta-verde/"
+   ],
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/policia/imagens-mostram-suspeito-de-feminicidio-na-ponta-verde-deixando-bmw-em-mangabeiras-967691"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-26T20:53:08.591629+00:00",
+  "uf": [
+   "AL"
   ]
  },
  {
@@ -6864,94 +6939,5 @@
   "uf": [
    "CE"
   ]
- },
- {
-  "id": "a3d65797d0",
-  "grupo": "3d65797d0bbd",
-  "e": "L",
-  "img": "mpba-sede",
-  "iso": "2026-11-11T20:17:09+00:00",
-  "date": "11 nov 2026",
-  "h": "Em Alto Santo, Tribunal do Júri acata teses do MP e condena homem por tentar assassinar ex-companheira e namorado dela",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/em-alto-santo-tribunal-do-juri-acata-teses-do-mp-e-condena-homem-por-tentar-assassinar-ex-companheira-e-namorado-dela/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T00:43:02.100630+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "afd7f56e1d",
-  "grupo": "fd7f56e1d044",
-  "e": "L",
-  "img": "mpmg-sede",
-  "iso": "2026-11-11T20:00:00+00:00",
-  "date": "11 nov 2026",
-  "h": "Vitória da Conquista recebe Mutirão Maria da Penha em Foco com 76 audiências programadas",
-  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJBA – Tribunal de Justiça do Bahia",
-    "https://www.tjba.jus.br/portal/vitoria-da-conquista-recebe-mutirao-maria-da-penha-em-foco-com-76-audiencias-programadas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T08:19:42.378717+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a29c0db048",
-  "grupo": "29c0db048463",
-  "e": "L",
-  "img": "r-sul",
-  "iso": "2026-11-11T17:19:38+00:00",
-  "date": "11 nov 2026",
-  "h": "Vai ao Plenário proposta de mobilização de 21 dias pelos direitos das mulheres",
-  "t": "Notícia publicada por Agência Senado em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/materias/2026/11/11/vai-ao-plenario-proposta-de-mobilizacao-de-21-dias-pelos-direitos-das-mulheres"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T17:54:49.052741+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a9fb712a9a",
-  "grupo": "9fb712a9a14a",
-  "e": "N",
-  "img": "delegacia-geral",
-  "iso": "2026-11-11T16:52:46+00:00",
-  "date": "11 nov 2026",
-  "h": "Projeto que amplia proteção emergencial a mulheres avança",
-  "t": "Notícia publicada por Agência Senado em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Senado",
-    "https://www12.senado.leg.br/noticias/materias/2026/11/11/projeto-que-amplia-protecao-emergencial-a-mulheres-avanca"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-11T17:54:49.052741+00:00"
  }
 ]
