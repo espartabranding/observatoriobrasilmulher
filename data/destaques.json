@@ -1,5 +1,74 @@
 [
  {
+  "id": "acb28321e4",
+  "grupo": "cb28321e40cc",
+  "e": "A",
+  "img": "r-co",
+  "iso": "2026-12-26T23:33:00+00:00",
+  "date": "26 dez 2026",
+  "h": "Suspeito de feminicídio procurou ajuda de vizinhos após matar adolescente",
+  "t": "Notícia publicada por Campo Grande News (MS) em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Campo Grande News (MS)",
+    "https://www.campograndenews.com.br/cidades/interior/suspeito-de-feminicidio-procurou-ajuda-de-vizinhos-apos-matar-adolescente"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T00:47:19.850848+00:00",
+  "uf": [
+   "MS"
+  ]
+ },
+ {
+  "id": "ace7b9ea57",
+  "grupo": "ce7b9ea57702",
+  "e": "A",
+  "img": "cmb-brinquedoteca",
+  "iso": "2026-12-26T21:40:51+00:00",
+  "date": "26 dez 2026",
+  "h": "Testemunha relata colisão que matou bebê e fuga de motorista em rodovia de SP: 'O carro nem parou, acelerou e foi embora'",
+  "t": "Notícia publicada por g1 em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/26/testemunha-relata-colisao-que-matou-bebe-e-fuga-de-motorista-em-rodovia-de-sp-o-carro-nem-parou-acelerou-e-foi-embora.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T00:47:19.850848+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "a4f29c61fe",
+  "grupo": "4f29c61fea13",
+  "e": "L",
+  "img": "r-nordeste",
+  "iso": "2026-12-26T21:28:00+00:00",
+  "date": "26 dez 2026",
+  "h": "Érika Hilton comemora escolha de Fátima Bezerra para Lula 4: \"Uma lésbica no Ministério das Mulheres\"",
+  "t": "Notícia publicada por BNews em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "BNews",
+    "https://www.bnews.com.br/noticias/politica/erika-hilton-comemora-escolha-de-fatima-bezerra-para-lula-4-uma-lesbica-no-ministerio-das-mulheres.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T00:47:19.850848+00:00",
+  "uf": [
+   "RN"
+  ]
+ },
+ {
   "id": "a5829f0438",
   "grupo": "5829f043844a",
   "e": "P",
@@ -6881,63 +6950,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-13T07:56:52.084611+00:00"
- },
- {
-  "id": "a9288668fa",
-  "grupo": "9288668fac0e",
-  "e": "A",
-  "img": "conselho-tutelar-sede",
-  "iso": "2026-11-11T23:42:09+00:00",
-  "date": "11 nov 2026",
-  "h": "Polícia e Conselho Tutelar apuram caso de criança que foi à creche com hematomas em Osvaldo Cruz",
-  "t": "Notícia publicada por g1 em 11 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/11/investiga-hematoma-crianca-osvaldo-cruz.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T08:19:42.378717+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "acca30778a",
-  "grupo": "cca30778abb4",
-  "e": "P",
-  "img": "r-nordeste",
-  "iso": "2026-11-11T23:20:29+00:00",
-  "date": "11 nov 2026",
-  "h": "Câmara aprova tornar crime hediondo os maus-tratos a animais que resultarem em morte",
-  "t": "Notícia publicada por CartaCapital em 11 nov 2026 e repercutida por mais 3 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/sao-paulo/camara-aprova-projeto-que-torna-maus-tratos-a-animais-crime-hediondo"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/brasil/noticia/2026/11/11/camara-aprova-projeto-que-torna-crime-hediondo-o-crime-de-maus-tratos-a-animais.ghtml"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/politica/noticia/2026/11/11/camara-aprova-projeto-que-torna-hediondos-maus-tratos-que-resultarem-em-morte-de-animal.ghtml"
-   ],
-   [
-    "CartaCapital",
-    "https://www.cartacapital.com.br/cartaexpressa/camara-aprova-tornar-crime-hediondo-os-maus-tratos-a-animais-que-resultarem-em-morte/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T00:43:02.100630+00:00",
-  "uf": [
-   "CE"
-  ]
  }
 ]
