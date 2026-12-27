@@ -69,6 +69,29 @@
   ]
  },
  {
+  "id": "a880f847e3",
+  "grupo": "880f847e3972",
+  "e": "G",
+  "img": "aldeia-aerea",
+  "iso": "2026-12-26T20:31:23+00:00",
+  "date": "26 dez 2026",
+  "h": "No ministério, Fátima terá papel fundamental contra o feminicídio, afirma Divaneide",
+  "t": "Notícia publicada por Agora RN em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agora RN",
+    "https://agorarn.com.br/politica/divaneide-fatima-ministra-feminicidio/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T07:13:41.308068+00:00",
+  "uf": [
+   "RN"
+  ]
+ },
+ {
   "id": "a5829f0438",
   "grupo": "5829f043844a",
   "e": "P",
@@ -90,6 +113,30 @@
   "uf": [
    "RN"
   ]
+ },
+ {
+  "id": "a5dd589cfa",
+  "grupo": "5dd589cfaac3",
+  "e": "A",
+  "img": "conselho-tutelar-casarao",
+  "iso": "2026-12-26T19:47:00+00:00",
+  "date": "26 dez 2026",
+  "h": "Ataques israelenses deixam 11 mortos em Gaza, incluindo uma criança",
+  "t": "Notícia publicada por Folha de Pernambuco em 26 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Globo",
+    "https://oglobo.globo.com/mundo/noticia/2026/12/26/ataques-israelenses-deixam-11-mortos-em-gaza-incluindo-um-dirigente-do-hamas.ghtml"
+   ],
+   [
+    "Folha de Pernambuco",
+    "https://www.folhape.com.br/noticias/ataques-israelenses-deixam-11-mortos-em-gaza-incluindo-uma-crianca/531694/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T07:13:41.308068+00:00"
  },
  {
   "id": "a27671199b",
@@ -114,6 +161,30 @@
    "MG",
    "PB",
    "RN"
+  ]
+ },
+ {
+  "id": "a83ad97d73",
+  "grupo": "83ad97d73060",
+  "e": "S",
+  "img": "f-recife-antigo",
+  "iso": "2026-12-26T17:01:42+00:00",
+  "date": "26 dez 2026",
+  "h": "Da misoginia à cristofobia",
+  "t": "Notícia publicada por Brasil de Fato em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/colunista/ana-carolina-marsicano/2026/12/26/da-misoginia-a-cristofobia/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T07:13:41.308068+00:00",
+  "uf": [
+   "CE",
+   "RJ"
   ]
  },
  {
