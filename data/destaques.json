@@ -1,5 +1,32 @@
 [
  {
+  "id": "a861735f07",
+  "grupo": "861735f0767a",
+  "e": "N",
+  "img": "deam-viatura-df",
+  "iso": "2026-12-27T13:38:53+00:00",
+  "date": "27 dez 2026",
+  "h": "Jovem é morto por padrasto após tentar defender a mãe de agressões",
+  "t": "Notícia publicada por Gazeta de Alagoas em 27 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Metrópoles",
+    "https://www.metropoles.com/sao-paulo/jovem-e-morto-por-padrasto-apos-tentar-defender-a-mae-de-agressoes-em-sp"
+   ],
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/brasil/jovem-e-morto-por-padrasto-apos-tentar-defender-a-mae-de-agressoes-967792"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T16:58:39.984176+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "acb28321e4",
   "grupo": "cb28321e40cc",
   "e": "A",
@@ -20,6 +47,33 @@
   "criado_em": "2026-12-27T00:47:19.850848+00:00",
   "uf": [
    "MS"
+  ]
+ },
+ {
+  "id": "a8a06addc5",
+  "grupo": "8a06addc5209",
+  "e": "N",
+  "img": "viaturas-policia-civil",
+  "iso": "2026-12-26T21:47:00+00:00",
+  "date": "26 dez 2026",
+  "h": "Mulher é morta a golpes de garrafa de vidro durante briga generalizada na Bahia; suspeita foi presa",
+  "t": "Notícia publicada por g1 em 26 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/policia/mulher-e-morta-com-golpes-de-garrafa-durante-briga-na-bahia-1413956"
+   ],
+   [
+    "g1",
+    "https://g1.globo.com/ba/bahia/noticia/2026/12/26/mulher-morre-na-bahia.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T16:58:39.984176+00:00",
+  "uf": [
+   "BA"
   ]
  },
  {
@@ -162,6 +216,30 @@
    "PB",
    "RN"
   ]
+ },
+ {
+  "id": "a686ceab55",
+  "grupo": "686ceab55549",
+  "e": "P",
+  "img": "esplanada-ministerio-bloco",
+  "iso": "2026-12-26T17:38:30+00:00",
+  "date": "26 dez 2026",
+  "h": "Lula confirma Gilberto Kassab no Ministério das Cidades a partir de janeiro; Fátima Bezerra assumirá Ministério das Mulheres",
+  "t": "Notícia publicada por Jornal Opção (GO) em 26 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta do Acre",
+    "https://agazetadoacre.com/2026/12/noticias/politica/lula-confirma-kassab-no-ministerio-das-cidades-e-fatima-bezerra-no-ministerio-das-mulheres/"
+   ],
+   [
+    "Jornal Opção (GO)",
+    "https://www.jornalopcao.com.br/ultimas-noticias/lula-confirma-gilberto-kassab-no-ministerio-das-cidades-a-partir-de-janeiro-fatima-bezerra-assumira-ministerio-das-mulheres-908055/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-27T16:58:39.984176+00:00"
  },
  {
   "id": "a83ad97d73",
@@ -6905,121 +6983,5 @@
   "uf": [
    "PB"
   ]
- },
- {
-  "id": "ad20556a5a",
-  "grupo": "d20556a5afb5",
-  "e": "A",
-  "img": "r-norte",
-  "iso": "2026-11-12T14:44:50+00:00",
-  "date": "12 nov 2026",
-  "h": "Governo de RO entrega sede própria do Conselho Tutelar de Rolim de Moura pelo Programa Criança Protegida",
-  "t": "Notícia publicada por Governo de RO – Notícias em 12 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo de RO – Notícias",
-    "https://rondonia.ro.gov.br/governo-de-ro-entrega-sede-propria-do-conselho-tutelar-de-rolim-de-moura-pelo-programa-crianca-protegida/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T18:20:01.971608+00:00",
-  "uf": [
-   "RO"
-  ]
- },
- {
-  "id": "a8fd274b8a",
-  "grupo": "8fd274b8a794",
-  "e": "T",
-  "img": "pcb",
-  "iso": "2026-11-12T14:26:24+00:00",
-  "date": "12 nov 2026",
-  "h": "Violência digital de gênero: Geledés integra a programação do Coda.Br",
-  "t": "Notícia publicada por Geledés – Instituto da Mulher Negra em 12 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Geledés – Instituto da Mulher Negra",
-    "https://www.geledes.org.br/violencia-digital-de-genero-geledes-integra-a-programacao-do-coda-br/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T00:22:42.999921+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a269808141",
-  "grupo": "269808141bcc",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-11-12T13:04:12+00:00",
-  "date": "12 nov 2026",
-  "h": "Caminhada na Beira-Mar de Fortaleza mobiliza sistema de Justiça e sociedade pelo fim do feminicídio durante o XVIII Fonavid",
-  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 12 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJCE – Tribunal de Justiça do Ceará",
-    "https://www.tjce.jus.br/noticias/caminhada-na-beira-mar-de-fortaleza-mobiliza-sistema-de-justica-e-sociedade-pelo-fim-do-feminicidio-durante-o-xviii-fonavid/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-12T18:20:01.971608+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a1276871f7",
-  "grupo": "1276871f710d",
-  "e": "L",
-  "img": "f-stj-ipes",
-  "iso": "2026-11-12T11:00:00+00:00",
-  "date": "12 nov 2026",
-  "h": "Perspectiva de gênero fortalece a igualdade nos julgamentos do TJBA",
-  "t": "Notícia publicada por TJBA – Tribunal de Justiça do Bahia em 12 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJBA – Tribunal de Justiça do Bahia",
-    "https://www.tjba.jus.br/portal/perspectiva-de-genero-fortalece-a-igualdade-nos-julgamentos-do-tjba/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T07:56:52.084611+00:00",
-  "uf": [
-   "BA"
-  ]
- },
- {
-  "id": "a8fdd1afcb",
-  "grupo": "8fdd1afcb683",
-  "e": "P",
-  "img": "esplanada-ministerio-bloco",
-  "iso": "2026-11-12T10:50:17+00:00",
-  "date": "12 nov 2026",
-  "h": "Crime de maus-tratos contra animais pode se tornar hediondo; entenda projeto",
-  "t": "Notícia publicada por Jornal da Paraíba em 12 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Pará",
-    "http://dol.com.br/noticias/brasil/968175/projeto-de-lei-quer-tornar-maus-tratos-a-animais-em-crime-hediondo"
-   ],
-   [
-    "Jornal da Paraíba",
-    "https://jornaldaparaiba.com.br/bichos/maus-tratos-contra-animais-podem-se-tornar-crime-hediondo"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T07:56:52.084611+00:00"
  }
 ]
