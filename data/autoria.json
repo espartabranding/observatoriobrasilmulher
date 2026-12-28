@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-27T21:29:49.778660+00:00",
+"gerado_em": "2026-12-28T02:11:12.146787+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30195,7 +30195,7 @@
 "principal": [
 204504
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2652027": {
 "sigla": "PL 5806/2026",
@@ -30212,7 +30212,7 @@
 "principal": [
 178887
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2652736": {
 "sigla": "PL 5819/2026",
@@ -30246,7 +30246,7 @@
 "principal": [
 204372
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2655015": {
 "sigla": "PL 5891/2026",
@@ -30263,7 +30263,7 @@
 "principal": [
 220645
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2655025": {
 "sigla": "PL 5893/2026",
@@ -30280,7 +30280,7 @@
 "principal": [
 204534
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2655412": {
 "sigla": "PL 5898/2026",
@@ -30433,13 +30433,13 @@
 "principal": [
 220569
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2660014": {
 "sigla": "PL 5977/2026",
 "ementa": "Institui a Política Nacional de Proteção Previdenciária e Assistencial à Mulher Vítima de Violência Doméstica e Familiar, disciplina o Benefício de Afastamento Preventivo e altera as Leis nº 8.213, de 24 de julho de 1991, nº 8.742, de 7 de dezembro de 1993, e nº 11.340, de 7 de agosto de 2006.",
 "apresentacao": "2026-11-25",
-"situacao": "Aguardando Autorização do Despacho",
+"situacao": "Aguardando Chancela e Publicação do Despacho",
 "data_situacao": "2026-11-25",
 "orgao": "MESA",
 "lei": false,
@@ -30450,7 +30450,7 @@
 "principal": [
 153423
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2660539": {
 "sigla": "PL 6015/2026",
@@ -30746,7 +30746,7 @@
 "principal": [
 198197
 ],
-"lido_em": "2026-12-20"
+"lido_em": "2026-12-28"
 },
 "2664815": {
 "sigla": "PL 6253/2026",
@@ -30978,6 +30978,23 @@
 220715
 ],
 "lido_em": "2026-12-26"
+},
+"2667893": {
+"sigla": "PL 6594/2026",
+"ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para elevar a fração e ampliar as hipóteses de aumento de pena do crime de violência política de gênero.",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-28"
 }
 },
 "deputados": {

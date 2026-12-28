@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T21:29:17.708510+00:00",
+ "gerado_em": "2026-12-28T02:10:33.610367+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -177,6 +177,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603138",
    "enquete": "https://www.camara.leg.br/enquetes/2603138",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3084204"
+  },
+  {
+   "id": 2304190,
+   "sigla": "PL 3734/2021",
+   "ementa": "Institui a Política Nacional de Prevenção aos Crimes contra a Dignidade Sexual; altera a Lei nº 8.069, de 13 de julho de 1990; altera a Lei nº 13.675, de 11 de junho de 2018, e dá outras providências.",
+   "apresentacao": "2021-10-26",
+   "situacao": "Pronta para Pauta",
+   "orgao": "CMULHER",
+   "data_situacao": "2026-12-15",
+   "andamento": "Retirado de pauta, por acordo.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Pronto para votação na comissão",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304190",
+   "enquete": "https://www.camara.leg.br/enquetes/2304190",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2094742"
   },
   {
    "id": 2457862,
@@ -8049,6 +8065,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653948",
    "enquete": "https://www.camara.leg.br/enquetes/2653948",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195960"
+  },
+  {
+   "id": 2660539,
+   "sigla": "PL 6015/2026",
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para assegurar ao Conselho Tutelar o ingresso imediato no local e o apoio policial prioritário nos casos de maus-tratos ou tortura contra criança ou adolescente.",
+   "apresentacao": "2026-11-30",
+   "situacao": "",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-16",
+   "andamento": "Às Comissões deSegurança Pública e Combate ao Crime Organizado;Previdência, Assistência Social, Infância, Adolescência e Família;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ord",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660539",
+   "enquete": "https://www.camara.leg.br/enquetes/2660539",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206898"
   },
   {
    "id": 2658972,

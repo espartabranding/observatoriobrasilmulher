@@ -23,6 +23,52 @@
   ]
  },
  {
+  "id": "a98ea5711f",
+  "grupo": "98ea5711fd1a",
+  "e": "A",
+  "img": "conselho-tutelar-sede",
+  "iso": "2026-12-27T19:07:09+00:00",
+  "date": "27 dez 2026",
+  "h": "Bombeiro de folga é investigado por acidente que matou casal e feriu bebê em rodovia de Itu",
+  "t": "Notícia publicada por g1 em 27 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/bombeiro-e-investigado-por-acidente-que-matou-casal-e-feriu-bebe-em-rodovia-de-itu.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T02:09:11.019962+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
+  "id": "acae90c79b",
+  "grupo": "cae90c79b619",
+  "e": "A",
+  "img": "parquinho-praca",
+  "iso": "2026-12-27T17:15:00+00:00",
+  "date": "27 dez 2026",
+  "h": "Nova lei em Pernambuco multa em até R$ 20 mil quem usar bebê reborn para pegar fila ou assento preferencial",
+  "t": "Notícia publicada por Folha de S.Paulo em 27 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha de S.Paulo",
+    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nova-lei-em-pernambuco-multa-em-ate-r-20-mil-quem-usar-bebe-reborn-para-pegar-fila-ou-assento-preferencial.shtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T02:09:11.019962+00:00",
+  "uf": [
+   "PE"
+  ]
+ },
+ {
   "id": "aa6b8d9b1d",
   "grupo": "a6b8d9b1d7a1",
   "e": "P",
@@ -144,6 +190,26 @@
   "uf": [
    "SP"
   ]
+ },
+ {
+  "id": "a4001ec41c",
+  "grupo": "4001ec41c47a",
+  "e": "S",
+  "img": "biblioteca-mario-andrade",
+  "iso": "2026-12-26T21:37:43+00:00",
+  "date": "26 dez 2026",
+  "h": "Mulher de 62 anos morre após ser atingida por árvore e número de vítimas do temporal sobe no RS",
+  "t": "Notícia publicada por Jornal NH em 26 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Jornal NH",
+    "https://www.abcmais.com/brasil/rio-grande-do-sul/mulher-de-62-anos-morre-apos-ser-atingida-por-arvore-e-numero-de-vitimas-do-temporal-sobe-no-rs/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T02:09:11.019962+00:00"
  },
  {
   "id": "a4f29c61fe",
@@ -6929,56 +6995,6 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-13T23:32:40.002021+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "af2c320142",
-  "grupo": "f2c3201427eb",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-11-12T22:12:23+00:00",
-  "date": "12 nov 2026",
-  "h": "Mulher salta de carro em movimento para escapar de agressões do marido em Nova Odessa",
-  "t": "Notícia publicada por g1 em 12 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Tarde",
-    "https://atarde.com.br/policia/mulher-salta-de-carro-em-movimento-para-escapar-de-agressoes-do-marido-1409414"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/11/12/mulher-salta-de-carro-em-movimento-para-escapar-de-agressoes-do-marido-em-nova-odessa.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T16:37:15.043911+00:00",
-  "uf": [
-   "SP"
-  ]
- },
- {
-  "id": "a4ee692a81",
-  "grupo": "4ee692a81d92",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-11-12T21:48:08+00:00",
-  "date": "12 nov 2026",
-  "h": "Após pedido do MP, Justiça decreta prisão preventiva de homem acusado de tentativa de feminicídio em Santa Quitéria",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 12 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/apos-pedido-do-mp-justica-decreta-prisao-preventiva-de-homem-acusado-de-tentativa-de-feminicidio-em-santa-quiteria/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T07:56:52.084611+00:00",
   "uf": [
    "CE"
   ]
