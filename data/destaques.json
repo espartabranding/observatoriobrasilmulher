@@ -1,5 +1,74 @@
 [
  {
+  "id": "a7801e7a7b",
+  "grupo": "7801e7a7b2b5",
+  "e": "N",
+  "img": "r-norte",
+  "iso": "2026-12-28T18:45:55+00:00",
+  "date": "28 dez 2026",
+  "h": "Mulher é assassinada a tiros ao atender clientes em bar no TO, diz PM",
+  "t": "Notícia publicada por g1 em 28 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/to/tocantins/noticia/2026/12/28/mulher-e-assassinada-a-tiros-ao-atender-clientes-em-bar-no-to-diz-pm.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T20:50:36.295485+00:00",
+  "uf": [
+   "TO"
+  ]
+ },
+ {
+  "id": "a6be5f5104",
+  "grupo": "6be5f5104cf5",
+  "e": "I",
+  "img": "cmb-alojamento",
+  "iso": "2026-12-28T14:00:04+00:00",
+  "date": "28 dez 2026",
+  "h": "MPPB atuou para ampliar ações de prevenção e fortalecimento da rede de proteção às mulheres na PB, em 2026",
+  "t": "Notícia publicada por MPPB – Ministério Público Paraíba em 28 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "MPPB – Ministério Público Paraíba",
+    "http://www.mppb.mp.br/index.php?view=article&id=28033"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T20:50:36.295485+00:00",
+  "uf": [
+   "PB"
+  ]
+ },
+ {
+  "id": "a4b178f9d2",
+  "grupo": "4b178f9d2821",
+  "e": "A",
+  "img": "r-sul",
+  "iso": "2026-12-28T12:58:06+00:00",
+  "date": "28 dez 2026",
+  "h": "Após atuação da DPE, em regime de plantão, criança de 5 anos é desacolhida e passa Natal com a sua família",
+  "t": "Notícia publicada por Defensoria Pública – Paraná em 28 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Defensoria Pública – Paraná",
+    "https://www.defensoriapublica.pr.def.br/Noticia/Apos-atuacao-da-DPE-em-regime-de-plantao-crianca-de-5-anos-e-desacolhida-e-passa-Natal-com"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-28T20:50:36.295485+00:00",
+  "uf": [
+   "PR"
+  ]
+ },
+ {
   "id": "a195519636",
   "grupo": "195519636d6e",
   "e": "N",
@@ -6789,214 +6858,6 @@
    "DF",
    "MA",
    "RR"
-  ]
- },
- {
-  "id": "a26019ac88",
-  "grupo": "26019ac8898e",
-  "e": "P",
-  "img": "planalto-arcos",
-  "iso": "2026-11-13T20:34:00+00:00",
-  "date": "13 nov 2026",
-  "h": "Comissão aprova proposta que transforma em lei a Política para a Primeira Infância",
-  "t": "Notícia publicada por Agência Câmara de Notícias em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agência Câmara de Notícias",
-    "https://www.camara.leg.br/noticias/1319429-comissao-aprova-proposta-que-transforma-em-lei-a-politica-para-a-primeira-infancia"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T06:21:05.466352+00:00"
- },
- {
-  "id": "a224590f2d",
-  "grupo": "224590f2d525",
-  "e": "P",
-  "img": "congresso",
-  "iso": "2026-11-13T19:48:08+00:00",
-  "date": "13 nov 2026",
-  "h": "Governo do Amapá e Câmara dos Deputados discutem estratégias de prevenção e combate à violência sexual infantojuvenil",
-  "t": "Notícia publicada por Diário do Amapá em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Diário do Amapá",
-    "https://www.diariodoamapa.com.br/cadernos/politica/governo-do-amapa-e-camara-dos-deputados-discutem-estrategias-de-prevencao-e-combate-a-violencia-sexual-infantojuvenil/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T21:29:42.477135+00:00",
-  "uf": [
-   "AP"
-  ]
- },
- {
-  "id": "ade765c07c",
-  "grupo": "de765c07cd28",
-  "e": "N",
-  "img": "r-sul",
-  "iso": "2026-11-13T16:36:07+00:00",
-  "date": "13 nov 2026",
-  "h": "Ação social da Polícia Civil proporciona tarde no circo para crianças acolhidas na Capital",
-  "t": "Notícia publicada por Governo de SC – Notícias em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Governo de SC – Notícias",
-    "https://noticias.sc.gov.br/acao-social-da-policia-civil-proporciona-tarde-no-circo-para-criancas-acolhidas-na-capital/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T17:45:22.654919+00:00",
-  "uf": [
-   "SC"
-  ]
- },
- {
-  "id": "a1d8c99f6a",
-  "grupo": "1d8c99f6af56",
-  "e": "A",
-  "img": "balanco-ninho",
-  "iso": "2026-11-13T16:18:15+00:00",
-  "date": "13 nov 2026",
-  "h": "MPPB fiscaliza cumprimento de medidas de proteção às mulheres e alunas nas escolas de João Pessoa",
-  "t": "Notícia publicada por MPPB – Ministério Público Paraíba em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPPB – Ministério Público Paraíba",
-    "http://www.mppb.mp.br/index.php?view=article&id=27941"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T17:45:22.654919+00:00",
-  "uf": [
-   "PB"
-  ]
- },
- {
-  "id": "add9e1ebfa",
-  "grupo": "dd9e1ebfa6e3",
-  "e": "L",
-  "img": "f-tjdft",
-  "iso": "2026-11-13T13:47:03+00:00",
-  "date": "13 nov 2026",
-  "h": "Fiocruz e MPRJ inauguram espaço voltado à garantia dos direitos das mulheres e ao acesso à Justiça",
-  "t": "Notícia publicada por Fiocruz – Agência Fiocruz de Notícias em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Fiocruz – Agência Fiocruz de Notícias",
-    "https://agencia.fiocruz.br/fiocruz-e-mprj-inauguram-espaco-voltado-garantia-dos-direitos-das-mulheres-e-ao-acesso-justica"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T17:45:22.654919+00:00",
-  "uf": [
-   "RJ"
-  ]
- },
- {
-  "id": "a915331e7e",
-  "grupo": "915331e7e528",
-  "e": "A",
-  "img": "escola-municipal-portao",
-  "iso": "2026-11-13T13:45:41+00:00",
-  "date": "13 nov 2026",
-  "h": "Feirões da Aprendizagem mobilizam TRTs de todo país para ampliar oportunidades e combater trabalho infantil",
-  "t": "Notícia publicada por MPT – Ministério Público do Trabalho em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPT – Ministério Público do Trabalho",
-    "https://mpt.mp.br/pgt/noticias/feiroes-da-aprendizagem-mobilizam-trts-de-todo-pais-para-ampliar-oportunidades-e-combater-trabalho-infantil"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T06:21:05.466352+00:00",
-  "uf": [
-   "DF"
-  ]
- },
- {
-  "id": "aad65e5776",
-  "grupo": "ad65e5776313",
-  "e": "H",
-  "img": "r-nordeste",
-  "iso": "2026-11-13T13:26:17+00:00",
-  "date": "13 nov 2026",
-  "h": "Aborto legal: Defensoria Pública realiza visita técnica ao Hospital Santa Izabel",
-  "t": "Notícia publicada por Defensoria Pública – Sergipe em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Defensoria Pública – Sergipe",
-    "https://www.defensoria.se.def.br/?p=53019"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T16:37:15.043911+00:00",
-  "uf": [
-   "SE"
-  ]
- },
- {
-  "id": "affa8cb5cd",
-  "grupo": "ffa8cb5cda1b",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-11-13T12:34:24+00:00",
-  "date": "13 nov 2026",
-  "h": "IMPERATRIZ – Combate à violência sexual infantojuvenil é tema de debate",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 13 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/imperatriz-combate-a-violencia-sexual-infantojuvenil-e-tema-de-debate/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T06:21:05.466352+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "a1f6af1a04",
-  "grupo": "1f6af1a04876",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-11-13T06:00:01+00:00",
-  "date": "13 nov 2026",
-  "h": "Médico torturou namorada durante agressão: 'Arranca seu olho ou eu arranco os dois'",
-  "t": "Notícia publicada por g1 em 13 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/medico-e-preso-por-suspeita-de-torturar-namorada-ou-voce-arranca-seu-olho-ou-eu-arranco-os-dois/"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/ce/ceara/noticia/2026/11/13/medico-torturou-namorada-durante-agressao-arranca-seu-olho-ou-eu-arranco-os-dois.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-13T23:32:40.002021+00:00",
-  "uf": [
-   "CE"
   ]
  }
 ]

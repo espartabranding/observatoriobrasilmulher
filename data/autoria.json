@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-28T02:11:12.146787+00:00",
+"gerado_em": "2026-12-28T20:52:37.598155+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30995,6 +30995,57 @@
 220715
 ],
 "lido_em": "2026-12-28"
+},
+"2667868": {
+"sigla": "PL 6571/2026",
+"ementa": "Institui a Política Nacional de Acolhimento Humanizado em Segurança Pública e Perícia Técnica para Mulheres e Meninas Vítimas de Violência (Política Salas Lilás), estabelece diretrizes para a criação de espaços especializados nas delegacias de polícia e unidades periciais, e dá outras providências.",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-28"
+},
+"2667722": {
+"sigla": "PL 6486/2026",
+"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a extensão obrigatória das medidas protetivas de urgência aos filhos e dependentes da mulher em situação de violência doméstica e familiar, independentemente da idade, e a avaliação do risco de violência vicária.",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+204353
+],
+"principal": [
+204353
+],
+"lido_em": "2026-12-28"
+},
+"2667615": {
+"sigla": "PL 6473/2026",
+"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para disciplinar a aplicação das medidas protetivas de urgência às hipóteses de violência contra a mulher baseada no gênero praticada fora dos âmbitos doméstico, familiar ou de relação íntima de afeto, e dá outras providências.",
+"apresentacao": "2026-12-18",
+"situacao": "",
+"data_situacao": "2026-12-18",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220599
+],
+"principal": [
+220599
+],
+"lido_em": "2026-12-28"
 }
 },
 "deputados": {
@@ -38724,6 +38775,23 @@
 "Administradora"
 ],
 "lido_em": "2026-12-12"
+},
+"204353": {
+"nome": "Aline Gurgel",
+"nome_civil": "ALINE PARANHOS VARONIL GURGEL",
+"partido": "UNIÃO",
+"uf": "AP",
+"foto": "https://www.camara.leg.br/internet/deputado/bandep/204353.jpg",
+"situacao": "Exercício",
+"sexo": "F",
+"nascimento": "1980-11-25",
+"naturalidade": "Macapá - AP",
+"escolaridade": "Superior",
+"email": "dep.alinegurgel@camara.leg.br",
+"profissoes": [
+"Advogada"
+],
+"lido_em": "2026-12-28"
 }
 }
 }
