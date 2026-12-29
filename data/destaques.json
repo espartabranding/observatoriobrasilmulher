@@ -1,5 +1,72 @@
 [
  {
+  "id": "a719d0a37c",
+  "grupo": "719d0a37c316",
+  "e": "A",
+  "img": "escola-entrada",
+  "iso": "2026-12-29T22:53:24+00:00",
+  "date": "29 dez 2026",
+  "h": "MP investiga supostos maus-tratos contra crianças brasileiras na Bolívia",
+  "t": "Notícia publicada por g1 em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/ac/acre/noticia/2026/12/29/mp-investiga-supostos-maus-tratos-contra-criancas-brasileiras-na-bolivia.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T23:37:09.231376+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "aedf7af06b",
+  "grupo": "edf7af06b42f",
+  "e": "N",
+  "img": "delegacia-predio",
+  "iso": "2026-12-29T19:53:48+00:00",
+  "date": "29 dez 2026",
+  "h": "Homem é preso por descumprir medidas protetivas contra ex-mulher e por esfaquear ex-sogra, na PB",
+  "t": "Notícia publicada por Jornal da Paraíba em 29 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/homem-e-preso-por-descumprir-medidas-protetivas-contra-ex-mulher-e-por-esfaquear-ex-sogra-no-sertao-da-pb.ghtml"
+   ],
+   [
+    "Jornal da Paraíba",
+    "https://jornaldaparaiba.com.br/cotidiano/homem-e-preso-por-descumprir-medidas-protetivas-contra-ex-mulher-e-por-esfaquear-ex-sogra-na-pb"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T23:37:09.231376+00:00"
+ },
+ {
+  "id": "acce5a55a3",
+  "grupo": "cce5a55a3b5b",
+  "e": "N",
+  "img": "delegacia-viatura",
+  "iso": "2026-12-29T18:34:49+00:00",
+  "date": "29 dez 2026",
+  "h": "Áudio: Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
+  "t": "Notícia publicada por Agência Senado em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Senado",
+    "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-debater-proposta-de-porte-de-arma-para-mulheres-sob-medida-protetiva"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T23:37:09.231376+00:00"
+ },
+ {
   "id": "ac17f07396",
   "grupo": "c17f07396b14",
   "e": "P",
@@ -6838,98 +6905,6 @@
   "criado_em": "2026-11-15T01:55:52.901964+00:00",
   "uf": [
    "MA"
-  ]
- },
- {
-  "id": "aa24032547",
-  "grupo": "a24032547f25",
-  "e": "A",
-  "img": "r-sul",
-  "iso": "2026-11-14T23:02:22+00:00",
-  "date": "14 nov 2026",
-  "h": "Pai é condenado a 20 anos de prisão por estupro de criança no Noroeste gaúcho",
-  "t": "Notícia publicada por O Sul em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Sul",
-    "https://www.osul.com.br/pai-e-condenado-a-20-anos-de-prisao-por-estupro-de-crianca-no-noroeste-gaucho/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T01:55:52.901964+00:00",
-  "uf": [
-   "RS"
-  ]
- },
- {
-  "id": "a3e65a6dfe",
-  "grupo": "3e65a6dfeb80",
-  "e": "N",
-  "img": "r-nordeste",
-  "iso": "2026-11-14T22:38:16+00:00",
-  "date": "14 nov 2026",
-  "h": "MP do Ceará leva para Arena Castelão, em Fortaleza, campanha de conscientização e prevenção à violência doméstica e ao feminicídio",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/mp-do-ceara-leva-para-arena-castelao-em-fortaleza-campanha-de-conscientizacao-e-prevencao-a-violencia-domestica-e-ao-feminicidio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T01:55:52.901964+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a151599130",
-  "grupo": "15159913085a",
-  "e": "N",
-  "img": "delegacia-viatura",
-  "iso": "2026-11-14T21:16:22+00:00",
-  "date": "14 nov 2026",
-  "h": "Deputada Erika Hilton cobra justiça por mulher trans espancada em parque no Acre; VÍDEO",
-  "t": "Notícia publicada por g1 em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/ac/acre/noticia/2026/11/14/deputada-erika-hilton-cobra-justica-por-mulher-trans-espancada-em-parque-no-acre-video.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T21:29:42.477135+00:00",
-  "uf": [
-   "AC"
-  ]
- },
- {
-  "id": "a9a4df0f26",
-  "grupo": "9a4df0f26316",
-  "e": "A",
-  "img": "escola-entrada",
-  "iso": "2026-11-14T20:56:03+00:00",
-  "date": "14 nov 2026",
-  "h": "Casal dono de bar em Rorainópolis é investigado por exploração sexual de adolescente",
-  "t": "Notícia publicada por g1 em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/rr/roraima/noticia/2026/11/14/casal-dono-de-bar-em-rorainopolis-e-investigado-por-exploracao-sexual-de-adolescente.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T21:29:42.477135+00:00",
-  "uf": [
-   "RR"
   ]
  }
 ]

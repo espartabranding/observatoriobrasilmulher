@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-29T18:02:35.078612+00:00",
+"gerado_em": "2026-12-29T23:38:57.490361+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -31046,6 +31046,74 @@
 220599
 ],
 "lido_em": "2026-12-28"
+},
+"2668532": {
+"sigla": "PL 6922/2026",
+"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para aperfeiçoar os procedimentos de atendimento, apuração e preservação de provas nos casos de violência doméstica e familiar contra a mulher, proteger a comunicação de boa-fé de fatos de violência e estabelecer salvaguardas contra a presunção indevida de má-fé da ofendida.",
+"apresentacao": "2026-12-22",
+"situacao": "",
+"data_situacao": "2026-12-22",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-29"
+},
+"2668492": {
+"sigla": "PL 6884/2026",
+"ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para dispor sobre as obrigações de indisponibilização de conteúdo por provedores de aplicações de internet e estabelecer salvaguardas contra a violência baseada em tecnologias de informação e inteligência artificial.",
+"apresentacao": "2026-12-22",
+"situacao": "",
+"data_situacao": "2026-12-22",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-29"
+},
+"2668544": {
+"sigla": "PL 6931/2026",
+"ementa": "Dispõe sobre o apoio ao empreendedorismo feminino e à inclusão financeira por meio de programas e dotações orçamentárias existentes, destinado ao financiamento, capacitação e apoio tecnológico a mulheres empreendedoras, e dá outras providências.",
+"apresentacao": "2026-12-22",
+"situacao": "",
+"data_situacao": "2026-12-22",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-29"
+},
+"2668524": {
+"sigla": "PL 6915/2026",
+"ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para determinar a obrigatoriedade de exibição de avisos de advertência sobre riscos à saúde mental em plataformas de redes sociais que utilizem recursos de engajamento viciante voltados a crianças e adolescentes.",
+"apresentacao": "2026-12-22",
+"situacao": "",
+"data_situacao": "2026-12-22",
+"orgao": "MESA",
+"lei": false,
+"tema": "criancas",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-29"
 }
 },
 "deputados": {
