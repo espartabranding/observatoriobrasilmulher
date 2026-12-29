@@ -1,5 +1,82 @@
 [
  {
+  "id": "ac17f07396",
+  "grupo": "c17f07396b14",
+  "e": "P",
+  "img": "r-nordeste",
+  "iso": "2026-12-29T18:00:05.850677+00:00",
+  "date": "29 dez 2026",
+  "h": "Bahia amplia investimentos em igualdade racial e fortalece a proteção e a autonomia das mulheres",
+  "t": "Notícia publicada por Secom Bahia em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Secom Bahia",
+    "http://www.ba.gov.br/comunicacao/noticias/2026-12/386822/bahia-amplia-investimentos-em-igualdade-racial-e-fortalece-protecao-e"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T18:00:08.931541+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "a986a6c42a",
+  "grupo": "986a6c42a5af",
+  "e": "L",
+  "img": "leis",
+  "iso": "2026-12-29T17:53:30+00:00",
+  "date": "29 dez 2026",
+  "h": "Major da PM é condenado por assédio sexual contra tenente em Minas Gerais",
+  "t": "Notícia publicada por g1 em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/29/major-da-pm-e-condenado-por-assedio-sexual-contra-tenente-em-minas-gerais.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T18:00:08.931541+00:00",
+  "uf": [
+   "MG"
+  ]
+ },
+ {
+  "id": "aab5037c63",
+  "grupo": "ab5037c63f5d",
+  "e": "P",
+  "img": "esplanada-ministerio-letreiro",
+  "iso": "2026-12-29T12:04:00+00:00",
+  "date": "29 dez 2026",
+  "h": "Anielle Franco aciona PF e Câmara após ameaça de morte e estupro contra ela e filha de seis anos",
+  "t": "Notícia publicada por O Globo em 29 dez 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "NSC Total (SC)",
+    "https://www.nsctotal.com.br/politica/anielle-franco-aciona-pf-apos-receber-ameacas-de-morte-e-estupro-contra-ela-e-filha"
+   ],
+   [
+    "CNN Brasil",
+    "https://www.cnnbrasil.com.br/politica/anielle-aciona-pf-e-camara-apos-receber-ameaca-de-estupro-e-morte-contra-ela-e-filha/"
+   ],
+   [
+    "O Globo",
+    "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/anielle-franco-aciona-pf-e-camara-apos-ameaca-de-morte-e-estupro-contra-ela-e-filha-de-seis-anos.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-29T18:00:08.931541+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
   "id": "a7801e7a7b",
   "grupo": "7801e7a7b2b5",
   "e": "N",
@@ -6853,29 +6930,6 @@
   "criado_em": "2026-11-14T21:29:42.477135+00:00",
   "uf": [
    "RR"
-  ]
- },
- {
-  "id": "abd2ce6c2e",
-  "grupo": "bd2ce6c2e69c",
-  "e": "H",
-  "img": "r-norte",
-  "iso": "2026-11-14T15:53:18+00:00",
-  "date": "14 nov 2026",
-  "h": "Filho denuncia negligência após morte da mãe em hospital no Acre: “Constrangimento e humilhação”; Sesacre apura caso",
-  "t": "Notícia publicada por A Gazeta do Acre em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "A Gazeta do Acre",
-    "https://agazetadoacre.com/2026/11/destaques/2o-destaque/filho-denuncia-negligencia-apos-morte-da-mae-em-hospital-no-acre-constrangimento-e-humilhacao-sesacre-apura-caso/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-14T16:37:15.043911+00:00",
-  "uf": [
-   "AC"
   ]
  }
 ]
