@@ -1,5 +1,51 @@
 [
  {
+  "id": "a9994f1fab",
+  "grupo": "9994f1fab76d",
+  "e": "N",
+  "img": "r-sul",
+  "iso": "2026-12-30T22:58:56+00:00",
+  "date": "30 dez 2026",
+  "h": "Procuradoria-Geral de Santa Catarina se pronuncia após fechamento de delegacia da mulher em Florianópolis",
+  "t": "Notícia publicada por SCC10 em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "SCC10",
+    "https://scc10.com.br/cotidiano/seguranca/procuradoria-de-sc-explica-fechamento-de-delegacia-da-mulher/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T23:39:18.453464+00:00",
+  "uf": [
+   "SC"
+  ]
+ },
+ {
+  "id": "a93e2d3e0a",
+  "grupo": "93e2d3e0a53c",
+  "e": "I",
+  "img": "cmb-copa",
+  "iso": "2026-12-30T17:49:00+00:00",
+  "date": "30 dez 2026",
+  "h": "Ligue 180: orientações contra violência mais que dobram em dezembro",
+  "t": "Notícia publicada por Agência Brasil em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência Brasil",
+    "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T23:39:18.453464+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "aec715a422",
   "grupo": "ec715a422b6c",
   "e": "A",
@@ -41,6 +87,30 @@
   "uf": [
    "RJ"
   ]
+ },
+ {
+  "id": "ad78f2bf7d",
+  "grupo": "d78f2bf7de2d",
+  "e": "N",
+  "img": "delegacia-geral",
+  "iso": "2026-12-30T12:32:47+00:00",
+  "date": "30 dez 2026",
+  "h": "Corpo de goleiro do Santos é encontrado após acidente que matou mãe, filho e babá em Búzios",
+  "t": "Notícia publicada por Jornal Opção (GO) em 30 dez 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Rondoniagora",
+    "https://www.rondoniagora.com/nacional/encontrado-corpo-do-goleiro-do-santos-apos-acidente-de-lancha-que-tambem-matou-mae-filho-e-baba"
+   ],
+   [
+    "Jornal Opção (GO)",
+    "https://www.jornalopcao.com.br/ultimas-noticias/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-que-matou-mae-filho-e-baba-em-buzios-908752/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T23:39:18.453464+00:00"
  },
  {
   "id": "ac852378f4",
@@ -6807,77 +6877,5 @@
   "uf": [
    "CE"
   ]
- },
- {
-  "id": "a50929f1e3",
-  "grupo": "50929f1e3651",
-  "e": "A",
-  "img": "creche-refeitorio",
-  "iso": "2026-11-15T22:55:03+00:00",
-  "date": "15 nov 2026",
-  "h": "Menina de 5 anos é baleada na cabeça dentro de casa em São Gonçalo",
-  "t": "Notícia publicada por g1 em 15 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Dia (RJ)",
-    "https://odia.ig.com.br/rio-de-janeiro/2026/11/7322727-menina-de-5-anos-e-baleada-na-cabeca-em-sao-goncalo.html"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/15/menina-de-5-anos-e-baleada-na-cabeca-dentro-de-casa-em-sao-goncalo.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-16T02:05:29.586982+00:00"
- },
- {
-  "id": "ac0bcc7c80",
-  "grupo": "c0bcc7c80892",
-  "e": "N",
-  "img": "f-metro-vila-mariana",
-  "iso": "2026-11-15T21:03:30+00:00",
-  "date": "15 nov 2026",
-  "h": "Mulher é morta a facadas em Santa Maria; companheiro é preso",
-  "t": "Notícia publicada por Metrópoles em 15 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal de Brasília",
-    "https://jornaldebrasilia.com.br/brasilia/mulher-e-morta-com-tres-facadas-nas-costas-em-santa-maria-companheiro-e-preso/"
-   ],
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/distrito-federal/na-mira/mulher-e-morta-a-facadas-em-santa-maria-companheiro-e-suspeito"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-16T02:05:29.586982+00:00"
- },
- {
-  "id": "a6221a59df",
-  "grupo": "6221a59df4f4",
-  "e": "N",
-  "img": "f-paulista-noite",
-  "iso": "2026-11-15T20:49:46+00:00",
-  "date": "15 nov 2026",
-  "h": "Homem suspeito de agredir mulher a pauladas é preso na Taquara: 'Vou te matar', teria dito ele à vítima",
-  "t": "Notícia publicada por O Globo em 15 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Extra",
-    "https://extra.globo.com/rio/casos-de-policia/noticia/2026/11/homem-suspeito-de-agredir-mulher-a-pauladas-e-preso-na-taquara.ghtml"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/rio/noticia/2026/11/15/homem-suspeito-de-agredir-mulher-a-pauladas-e-preso-na-taquara.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T21:48:26.360678+00:00"
  }
 ]
