@@ -23,6 +23,75 @@
   ]
  },
  {
+  "id": "a7fa848e27",
+  "grupo": "7fa848e27460",
+  "e": "A",
+  "img": "balanco-ninho",
+  "iso": "2026-12-29T22:28:37+00:00",
+  "date": "29 dez 2026",
+  "h": "Mãe e filho de Diógenes morrem em acidente; goleiro está desaparecido",
+  "t": "Notícia publicada por Gazeta de Alagoas em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/esportes/nacional/mae-e-filho-de-diogenes-morrem-em-acidente-goleiro-esta-desaparecido-968192"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T06:22:05.817037+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
+  "id": "ab4e14a7b6",
+  "grupo": "b4e14a7b6601",
+  "e": "L",
+  "img": "r-co",
+  "iso": "2026-12-29T22:10:48+00:00",
+  "date": "29 dez 2026",
+  "h": "Lei promulgada em Goiânia dá a mulheres direito de ganhar spray de defesa pessoal grátis",
+  "t": "Notícia publicada por Mais Goiás em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Mais Goiás",
+    "https://www.maisgoias.com.br/cidades/goiania/lei-promulgada-em-goiania-da-a-mulheres-direito-de-ganhar-spray-de-defesa-pessoal-gratis/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T06:22:05.817037+00:00",
+  "uf": [
+   "GO"
+  ]
+ },
+ {
+  "id": "a12639f27c",
+  "grupo": "12639f27cfe4",
+  "e": "N",
+  "img": "r-sul",
+  "iso": "2026-12-29T22:08:00+00:00",
+  "date": "29 dez 2026",
+  "h": "SC registra 60 feminicídios e delegacias especializadas entram em recesso",
+  "t": "Notícia publicada por ND+ (SC) em 29 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "ND+ (SC)",
+    "https://ndmais.com.br/video/sc-registra-60-feminicidios-e-delegacias-especializadas-entram-em-recesso/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T06:22:05.817037+00:00",
+  "uf": [
+   "SC"
+  ]
+ },
+ {
   "id": "aedf7af06b",
   "grupo": "edf7af06b42f",
   "e": "N",
@@ -6882,29 +6951,6 @@
   "criado_em": "2026-11-15T17:09:49.889354+00:00",
   "uf": [
    "MG"
-  ]
- },
- {
-  "id": "a36d0f415b",
-  "grupo": "36d0f415b3b0",
-  "e": "P",
-  "img": "politica",
-  "iso": "2026-11-14T23:47:22+00:00",
-  "date": "14 nov 2026",
-  "h": "Comissão do Senado discute federalização do caso das crianças desaparecidas no MA",
-  "t": "Notícia publicada por g1 em 14 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/ma/maranhao/noticia/2026/11/14/comissao-senado-discute-federalizacao-caso-irmaos-desaparecidos-bacabal-maranhao.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T01:55:52.901964+00:00",
-  "uf": [
-   "MA"
   ]
  }
 ]

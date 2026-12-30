@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T23:38:22.085290+00:00",
+ "gerado_em": "2026-12-30T06:23:48.782361+00:00",
  "fonte": "Câmara dos Deputados, API de Dados Abertos",
  "projetos": [
   {
@@ -465,6 +465,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318550",
    "enquete": "https://www.camara.leg.br/enquetes/2318550",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2151756"
+  },
+  {
+   "id": 2620128,
+   "sigla": "PL 2091/2026",
+   "ementa": "Altera o Código Penal e a Lei nº 8.072, de 25 de julho de 1990, para tornar imprescritível o crime de feminicídio e estabelecer proteção penal permanente à vida da mulher em razão de sua condição de sexo feminino.",
+   "apresentacao": "2026-04-29",
+   "situacao": "Pronta para Pauta",
+   "orgao": "CMULHER",
+   "data_situacao": "2026-12-01",
+   "andamento": "Parecer da Relatora, Dep. Silvye Alves (UNIÃO-GO), pela aprovação.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Pronto para votação na comissão",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620128",
+   "enquete": "https://www.camara.leg.br/enquetes/2620128",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120881"
   },
   {
    "id": 2416460,
@@ -993,6 +1009,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589505",
    "enquete": "https://www.camara.leg.br/enquetes/2589505",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055063"
+  },
+  {
+   "id": 2604351,
+   "sigla": "PL 733/2026",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas do crime de estupro de vulnerável e instituir causas de aumento específicas; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para reforçar o tratamento penal do estupro de vulnerável; e altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para prever tratamento hormonal inibidor da libido (castração química), mediante controle judicial e avaliação médica, e monitoramento eletrônico obrigatório como condição na execução penal e no período de egresso, em crimes sexuais contra crianças e adolescentes.",
+   "apresentacao": "2026-02-24",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CPASF",
+   "data_situacao": "2026-12-28",
+   "andamento": "Recebimento pelo(a) CPASF.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604351",
+   "enquete": "https://www.camara.leg.br/enquetes/2604351",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087359"
   },
   {
    "id": 2651340,
@@ -1665,6 +1697,22 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611069",
    "enquete": "https://www.camara.leg.br/enquetes/2611069",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102221"
+  },
+  {
+   "id": 2482875,
+   "sigla": "PL 255/2025",
+   "ementa": "Altera o art. 24 da Lei nº 11.340, de 7 de agosto de 2006, para incluir novas medidas protetivas patrimoniais em casos de violência doméstica e familiar.",
+   "apresentacao": "2025-02-04",
+   "situacao": "Aguardando Designação de Relator(a)",
+   "orgao": "CCJC",
+   "data_situacao": "2026-12-18",
+   "andamento": "Recebimento pelo(a) CCJC, com as proposições PL-471/2025, PL-4532/2025 apensadas.",
+   "regime": "Ordinário (Art. 151, III, RICD)",
+   "etapa": "Em análise nas comissões",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482875",
+   "enquete": "https://www.camara.leg.br/enquetes/2482875",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850988"
   },
   {
    "id": 2418339,
@@ -7891,70 +7939,6 @@
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2901721"
   },
   {
-   "id": 2441483,
-   "sigla": "PL 2435/2024",
-   "ementa": "Altera a Lei nº 12.830, de 20 de junho de 2013, para dispor sobre a capacidade postulatória do delegado de polícia.",
-   "apresentacao": "2024-06-18",
-   "situacao": "Aguardando Designação de Relator(a)",
-   "orgao": "CCJC",
-   "data_situacao": "2026-08-31",
-   "andamento": "O Relator, Dep. Delegado Marcelo Freitas, deixou de ser membro da Comissão",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441483",
-   "enquete": "https://www.camara.leg.br/enquetes/2441483",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438772"
-  },
-  {
-   "id": 2570512,
-   "sigla": "PL 5074/2025",
-   "ementa": "Dispõe sobre a convivência entre irmãos sujeitos à adoção ou adotados.",
-   "apresentacao": "2025-10-09",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CPASF",
-   "data_situacao": "2026-08-31",
-   "andamento": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 14/07/2026 a 31/08/2026). Não foram apresentadas emendas.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570512",
-   "enquete": "https://www.camara.leg.br/enquetes/2570512",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3019111"
-  },
-  {
-   "id": 2565665,
-   "sigla": "PL 4842/2025",
-   "ementa": "Altera o art. 19 da Lei nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente, a fim de explicitar que o direito da criança e do adolescente de ser criado e educado no seio de sua família inclui a família extensa.",
-   "apresentacao": "2025-09-30",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CPASF",
-   "data_situacao": "2026-08-31",
-   "andamento": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 14/07/2026 a 31/08/2026). Não foram apresentadas emendas.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565665",
-   "enquete": "https://www.camara.leg.br/enquetes/2565665",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009852"
-  },
-  {
-   "id": 2562163,
-   "sigla": "PL 4649/2025",
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente, para proibir a utilização de mecanismos de sorteio ou recompensa aleatória em jogos eletrônicos destinados ao público infantil.",
-   "apresentacao": "2025-09-17",
-   "situacao": "Aguardando Parecer",
-   "orgao": "CPASF",
-   "data_situacao": "2026-08-31",
-   "andamento": "Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 14/07/2026 a 31/08/2026). Não foram apresentadas emendas.",
-   "regime": "Ordinário (Art. 151, III, RICD)",
-   "etapa": "Em análise nas comissões",
-   "tema": "criancas",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562163",
-   "enquete": "https://www.camara.leg.br/enquetes/2562163",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3002302"
-  },
-  {
    "id": 2600319,
    "sigla": "PL 139/2026",
    "ementa": "Altera o art. 147 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para dispor sobre a competência territorial para o julgamento de ações relativas a interesses de crianças e adolescentes.",
@@ -8289,6 +8273,70 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605328",
    "enquete": "https://www.camara.leg.br/enquetes/2605328",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3089584"
+  },
+  {
+   "id": 2660934,
+   "sigla": "PL 6038/2026",
+   "ementa": "Institui a Lei de Combate ao Extremismo e de Defesa da Dignidade e da Liberdade da Mulher, reafirma a supremacia da Constituição Federal diante de práticas religiosas, doutrinárias ou culturais que violem direitos fundamentais, estabelece mecanismos de enfrentamento à imposição coercitiva de vestimentas, disciplina a utilização da burca, do niqab e de outras vestimentas que impeçam a identificação facial e dá outras providências.",
+   "apresentacao": "2026-12-01",
+   "situacao": "Ag. Análise de Inconstitucionalidade",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-01",
+   "andamento": "Apresentação do PL n. 6038/2026 (Projeto de Lei), pelo Deputado Marcelo Álvaro Antônio (PL/MG), que \"Institui a Lei de Combate ao Extremismo e de Defesa da Dignidade e da Liberdade da Mulher, reafirma a supremacia da Constituição Federal diante de práticas religiosas, doutrinárias ou culturais que v",
+   "regime": ".",
+   "etapa": "Em tramitação",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660934",
+   "enquete": "https://www.camara.leg.br/enquetes/2660934",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207785"
+  },
+  {
+   "id": 2660877,
+   "sigla": "PL 6032/2026",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para tipificar o crime autônomo de controle coercitivo e estabelecer medidas cautelares, protetivas e de execução específicas.",
+   "apresentacao": "2026-12-01",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-01",
+   "andamento": "Apresentação do PL n. 6032/2026 (Projeto de Lei), pelo Deputado Mauricio Neves (PP/SP), que \"Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para ti",
+   "regime": ".",
+   "etapa": "Em tramitação",
+   "tema": "mulheres",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660877",
+   "enquete": "https://www.camara.leg.br/enquetes/2660877",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207689"
+  },
+  {
+   "id": 2661003,
+   "sigla": "PL 6050/2026",
+   "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima para o casamento e suprimir a possibilidade de casamento de adolescentes mediante autorização dos pais ou representantes legais ou suprimento judicial.",
+   "apresentacao": "2026-12-01",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-01",
+   "andamento": "Apresentação do PL n. 6050/2026 (Projeto de Lei), pela Deputada Duda Salabert (PSOL/MG -Fdr PSOL-REDE), que \"Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima par",
+   "regime": ".",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661003",
+   "enquete": "https://www.camara.leg.br/enquetes/2661003",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208077"
+  },
+  {
+   "id": 2660945,
+   "sigla": "PL 6039/2026",
+   "ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
+   "apresentacao": "2026-12-01",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
+   "orgao": "MESA",
+   "data_situacao": "2026-12-01",
+   "andamento": "Apresentação do PL n. 6039/2026 (Projeto de Lei), pelo Deputado Marcelo Álvaro Antônio (PL/MG), que \"Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjug",
+   "regime": ".",
+   "etapa": "Em tramitação",
+   "tema": "criancas",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660945",
+   "enquete": "https://www.camara.leg.br/enquetes/2660945",
+   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207941"
   },
   {
    "id": 2660014,
@@ -9041,22 +9089,6 @@
    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230530",
    "enquete": "https://www.camara.leg.br/enquetes/2230530",
    "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1837230"
-  },
-  {
-   "id": 2355883,
-   "sigla": "PL 1828/2023",
-   "ementa": "Autoriza a instalação, em todo o território nacional, de câmeras de reconhecimento facial nas estações ferroviárias e rodoviárias, no interior dos vagões das composições, em vias públicas e repartições públicas; e dá outras providências.",
-   "apresentacao": "2023-04-12",
-   "situacao": "Aguardando Apreciação pelo Senado Federal",
-   "orgao": "MESA",
-   "data_situacao": "2026-08-31",
-   "andamento": "Remessa ao Senado Federal por meio do Of. nº 199/2026/SGM-P.",
-   "regime": "Urgência (Art. 155, RICD)",
-   "etapa": "Em tramitação",
-   "tema": "mulheres",
-   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355883",
-   "enquete": "https://www.camara.leg.br/enquetes/2355883",
-   "teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257911"
   }
  ]
 }
