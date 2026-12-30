@@ -1,5 +1,71 @@
 [
  {
+  "id": "aec715a422",
+  "grupo": "ec715a422b6c",
+  "e": "A",
+  "img": "creche-sala-atividades",
+  "iso": "2026-12-30T17:32:22+00:00",
+  "date": "30 dez 2026",
+  "h": "Empresário é preso por suspeita de aliciar adolescentes e investigação aponta 29 vítimas",
+  "t": "Notícia publicada por Folha BV em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Folha BV",
+    "https://www.folhabv.com.br/policia/empresario-e-preso-por-suspeita-de-aliciar-adolescentes-e-investigacao-aponta-29-vitimas/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T17:41:38.152595+00:00"
+ },
+ {
+  "id": "ae46d25888",
+  "grupo": "e46d2588883f",
+  "e": "H",
+  "img": "hospital-materno-infantil-portao",
+  "iso": "2026-12-30T12:48:30+00:00",
+  "date": "30 dez 2026",
+  "h": "Esposa de Diógenes recebe alta hospitalar após acidente que matou goleiro",
+  "t": "Notícia publicada por Gazeta de Alagoas em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/esportes/nacional/esposa-de-diogenes-recebe-alta-hospitalar-apos-acidente-que-matou-goleiro-968320"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T17:41:38.152595+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
+  "id": "ac852378f4",
+  "grupo": "c852378f4afd",
+  "e": "I",
+  "img": "r-nordeste",
+  "iso": "2026-12-30T10:28:20+00:00",
+  "date": "30 dez 2026",
+  "h": "Piauí registra redução de 52,9% nos feminicídios e amplia rede de proteção às mulheres entre 2023 e 2026",
+  "t": "Notícia publicada por Governo do Piauí – Notícias em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Piauí – Notícias",
+    "https://www.pi.gov.br/piaui-registra-reducao-de-529-nos-feminicidios-e-amplia-rede-de-protecao-as-mulheres-entre-2023-e-2026/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-30T17:41:38.152595+00:00",
+  "uf": [
+   "PI"
+  ]
+ },
+ {
   "id": "a719d0a37c",
   "grupo": "719d0a37c316",
   "e": "A",
@@ -6813,144 +6879,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-15T21:48:26.360678+00:00"
- },
- {
-  "id": "a901fe300b",
-  "grupo": "901fe300b588",
-  "e": "H",
-  "img": "f-sirio-libanes",
-  "iso": "2026-11-15T16:20:45+00:00",
-  "date": "15 nov 2026",
-  "h": "'Se esse menino tivesse sumido, eu não sei nem o que eu ia fazer', diz mãe de bebê após tentativa de sequestro em maternidade de BH",
-  "t": "Notícia publicada por g1 em 15 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/15/se-esse-menino-tivesse-sumido-eu-nao-sei-nem-o-que-eu-ia-fazer-diz-mae-de-bebe-apos-tentativa-de-sequestro-em-maternidade-de-bh.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T17:09:49.889354+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a1f50acb1f",
-  "grupo": "1f50acb1f5f7",
-  "e": "S",
-  "img": "sociedade",
-  "iso": "2026-11-15T16:00:05+00:00",
-  "date": "15 nov 2026",
-  "h": "16 Dias de Ativismo: entenda a campanha da ONU contra a violência de gênero",
-  "t": "Notícia publicada por Capricho em 15 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Capricho",
-    "https://capricho.abril.com.br/sociedade/16-dias-de-ativismo-entenda-a-campanha-da-onu-contra-a-violencia-de-genero/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-16T02:05:29.586982+00:00"
- },
- {
-  "id": "a5e8d15300",
-  "grupo": "5e8d15300520",
-  "e": "I",
-  "img": "r-co",
-  "iso": "2026-11-15T15:58:54+00:00",
-  "date": "15 nov 2026",
-  "h": "Grupo de 20 pessoas espanca suspeito de estupro em Planaltina de Goiás",
-  "t": "Notícia publicada por Jornal Opção (GO) em 15 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Jornal Opção (GO)",
-    "https://www.jornalopcao.com.br/ultimas-noticias/grupo-de-20-pessoas-espanca-homem-acusado-de-estupro-em-planaltina-de-goias-888959/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T17:09:49.889354+00:00",
-  "uf": [
-   "GO"
-  ]
- },
- {
-  "id": "a495413c25",
-  "grupo": "495413c25c0d",
-  "e": "A",
-  "img": "r-sul",
-  "iso": "2026-11-15T15:44:19+00:00",
-  "date": "15 nov 2026",
-  "h": "Paraná registra tragédias na estrada; casal, duas crianças e caminhoneiros foram as vítimas",
-  "t": "Notícia publicada por Bem Paraná em 15 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Bem Paraná",
-    "https://www.bemparana.com.br/noticias/parana/parana-registra-tragedias-na-estrada-casal-duas-criancas-e-caminhoneiros-foram-as-vitimas/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T21:48:26.360678+00:00",
-  "uf": [
-   "PR"
-  ]
- },
- {
-  "id": "a5c87074bc",
-  "grupo": "5c87074bc088",
-  "e": "A",
-  "img": "creche-sala-atividades",
-  "iso": "2026-11-15T14:14:52+00:00",
-  "date": "15 nov 2026",
-  "h": "Menino de 6 anos é sequestrado pelo ex-companheiro da mãe na saída da escola no ES",
-  "t": "Notícia publicada por g1 em 15 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "g1",
-    "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/11/15/menino-de-6-anos-e-sequestrado-pelo-ex-companheiro-da-mae-na-saida-da-escola-no-es.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T21:48:26.360678+00:00",
-  "uf": [
-   "ES"
-  ]
- },
- {
-  "id": "a54c98e95b",
-  "grupo": "54c98e95bb75",
-  "e": "N",
-  "img": "delegacia-geral",
-  "iso": "2026-11-15T12:42:58+00:00",
-  "date": "15 nov 2026",
-  "h": "Mulher tenta sequestrar recém-nascido na Santa Casa",
-  "t": "Notícia publicada por Gazeta de Alagoas em 15 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Metrópoles",
-    "https://www.metropoles.com/minas-gerais/mulher-tenta-sequestrar-recem-nascido-na-santa-casa-de-belo-horizonte"
-   ],
-   [
-    "Gazeta de Alagoas",
-    "https://www.gazetaweb.com/noticias/brasil/mulher-tenta-sequestrar-recem-nascido-na-santa-casa-949468"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-15T17:09:49.889354+00:00",
-  "uf": [
-   "MG"
-  ]
  }
 ]

@@ -1,5 +1,5 @@
 {
-"gerado_em": "2026-12-30T06:25:40.911211+00:00",
+"gerado_em": "2026-12-30T17:43:33.067087+00:00",
 "desde": "2023-02-01",
 "fonte": "Câmara dos Deputados, API de Dados Abertos",
 "projetos": {
@@ -30925,7 +30925,7 @@
 "tema": "mulheres",
 "autores": [],
 "principal": [],
-"lido_em": "2026-12-22"
+"lido_em": "2026-12-30"
 },
 "2667468": {
 "sigla": "PL 6468/2026",
@@ -30943,7 +30943,7 @@
 "principal": [
 204464
 ],
-"lido_em": "2026-12-22"
+"lido_em": "2026-12-30"
 },
 "2667290": {
 "sigla": "PL 6424/2026",
@@ -31114,6 +31114,57 @@
 220715
 ],
 "lido_em": "2026-12-29"
+},
+"2667812": {
+"sigla": "PL 6519/2026",
+"ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer parâmetros específicos para a valoração das circunstâncias judiciais na primeira fase da dosimetria da pena quando o crime for praticado contra mulher no contexto de violência doméstica e familiar.",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-30"
+},
+"2667809": {
+"sigla": "PL 6516/2026",
+"ementa": "Altera a Lei nº 14.541, de 3 de abril de 2023, para determinar a implementação de canal digital padronizado de atendimento, denúncia e pedido de socorro emergencial no âmbito das Delegacias Especializadas de Atendimento à Mulher",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-30"
+},
+"2667808": {
+"sigla": "PL 6515/2026",
+"ementa": "Altera a Lei nº 12.587, de 3 de janeiro de 2012, que institui as diretrizes da Política Nacional de Mobilidade Urbana, para incluir a segurança das mulheres nos sistemas de transporte coletivo e infraestrutura urbana.",
+"apresentacao": "2026-12-21",
+"situacao": "",
+"data_situacao": "2026-12-21",
+"orgao": "MESA",
+"lei": false,
+"tema": "mulheres",
+"autores": [
+220715
+],
+"principal": [
+220715
+],
+"lido_em": "2026-12-30"
 }
 },
 "deputados": {
