@@ -23,6 +23,75 @@
   ]
  },
  {
+  "id": "a0c0e014ae",
+  "grupo": "0c0e014aeae5",
+  "e": "I",
+  "img": "cmb-alojamento",
+  "iso": "2026-12-30T20:41:31+00:00",
+  "date": "30 dez 2026",
+  "h": "Virada Salvador 2027 terá posto de acolhimento a mulheres e crianças",
+  "t": "Notícia publicada por A Tarde em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/salvador/virada-salvador-2027-tera-posto-de-acolhimento-a-mulheres-e-criancas-1414445"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T06:17:56.417431+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
+  "id": "af4fc0a76b",
+  "grupo": "f4fc0a76b779",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2026-12-30T19:15:04+00:00",
+  "date": "30 dez 2026",
+  "h": "PMCE e CBMCE localizam criança desaparecida em área de mata em Tururu, após 11 horas de buscas",
+  "t": "Notícia publicada por Governo do Ceará – Notícias em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Governo do Ceará – Notícias",
+    "https://www.ce.gov.br/2026/12/30/pmce-e-cbmce-localizam-crianca-desaparecida-em-area-de-mata-em-tururu-apos-11-horas-de-buscas/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T06:17:56.417431+00:00",
+  "uf": [
+   "CE"
+  ]
+ },
+ {
+  "id": "a68576e460",
+  "grupo": "68576e460886",
+  "e": "T",
+  "img": "pcb",
+  "iso": "2026-12-30T18:28:46+00:00",
+  "date": "30 dez 2026",
+  "h": "Esposa de Diógenes se pronuncia após acidente de lancha com 4 mortos; leia",
+  "t": "Notícia publicada por Gazeta de Alagoas em 30 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Gazeta de Alagoas",
+    "https://www.gazetaweb.com/noticias/diversao-variedades/tv-e-celebridades/esposa-de-diogenes-se-pronuncia-apos-acidente-de-lancha-com-4-mortos-leia-968364"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T06:17:56.417431+00:00",
+  "uf": [
+   "RJ"
+  ]
+ },
+ {
   "id": "a93e2d3e0a",
   "grupo": "93e2d3e0a53c",
   "e": "I",
