@@ -1,5 +1,51 @@
 [
  {
+  "id": "a9e3f6752a",
+  "grupo": "9e3f6752a029",
+  "e": "A",
+  "img": "r-norte",
+  "iso": "2026-12-31T21:45:00+00:00",
+  "date": "31 dez 2026",
+  "h": "Mães que Acolhem entrega sacolões e brinquedos para 50 famílias atípicas no Acre",
+  "t": "Notícia publicada por A Gazeta do Acre em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Gazeta do Acre",
+    "https://agazetadoacre.com/2026/12/noticias/geral/maes-que-acolhem-entrega-sacoloes-e-brinquedos-para-50-familias-atipicas-no-acre/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T23:36:11.622946+00:00",
+  "uf": [
+   "AC"
+  ]
+ },
+ {
+  "id": "a3729a7615",
+  "grupo": "3729a7615650",
+  "e": "H",
+  "img": "r-nordeste",
+  "iso": "2026-12-31T21:18:09+00:00",
+  "date": "31 dez 2026",
+  "h": "Família denuncia possível negligência após morte de bebê na Bahia",
+  "t": "Notícia publicada por A Tarde em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "A Tarde",
+    "https://atarde.com.br/bahia/familia-denuncia-possivel-negligencia-apos-morte-de-bebe-na-bahia-1414557"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T23:36:11.622946+00:00",
+  "uf": [
+   "BA"
+  ]
+ },
+ {
   "id": "acdc62709d",
   "grupo": "cdc62709d0cf",
   "e": "T",
@@ -18,6 +64,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-12-31T17:55:00.226534+00:00"
+ },
+ {
+  "id": "a76e3ef9e7",
+  "grupo": "76e3ef9e74a5",
+  "e": "T",
+  "img": "cabo-fibra-monitor",
+  "iso": "2026-12-31T16:35:14+00:00",
+  "date": "31 dez 2026",
+  "h": "Viúva de goleiro do Santos homenageia vítimas em Búzios",
+  "t": "Notícia publicada por Diário do Pará em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Diário do Pará",
+    "https://dol.com.br/esporte/esporte-brasil/972303/viuva-de-goleiro-do-santos-homenageia-vitimas-em-buzios"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2026-12-31T23:36:11.622946+00:00",
+  "uf": [
+   "RJ"
+  ]
  },
  {
   "id": "a8ec526e07",
@@ -6858,130 +6927,6 @@
   "criado_em": "2026-11-17T19:11:50.855804+00:00",
   "uf": [
    "PR"
-  ]
- },
- {
-  "id": "a8e0620887",
-  "grupo": "8e06208874b2",
-  "e": "S",
-  "img": "universidade",
-  "iso": "2026-11-16T22:06:00+00:00",
-  "date": "16 nov 2026",
-  "h": "MP Militar faz levantamento para contabilizar casos de assédio a mulheres das Forças Armadas",
-  "t": "Notícia publicada por Folha de Pernambuco em 16 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "O Dia (RJ)",
-    "https://odia.ig.com.br/brasil/2026/11/7323067-mp-militar-levanta-casos-de-assedio-a-mulheres-das-forcas-armadas.html"
-   ],
-   [
-    "Folha de Pernambuco",
-    "https://www.folhape.com.br/noticias/mp-militar-faz-levantamento-para-contabilizar-casos-de-assedio-a/524603/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T03:53:04.641882+00:00"
- },
- {
-  "id": "a93edee599",
-  "grupo": "93edee59937d",
-  "e": "L",
-  "img": "f-palacio-justica",
-  "iso": "2026-11-16T21:15:59+00:00",
-  "date": "16 nov 2026",
-  "h": "TRE-CE forma maioria para manter condenação de Ciro Gomes por violência política de gênero",
-  "t": "Notícia publicada por Jornal do Commercio (PE) em 16 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "CNN Brasil",
-    "https://www.cnnbrasil.com.br/politica/tre-ce-tem-maioria-para-manter-condenacao-de-ciro-por-violencia-de-genero/"
-   ],
-   [
-    "Jornal do Commercio (PE)",
-    "https://jc.uol.com.br/politica/2026/11/16/tre-ce-forma-maioria-para-manter-condenacao-de-ciro-gomes-por-violencia-politica-de-genero.html"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T03:53:04.641882+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a54919638e",
-  "grupo": "54919638e3cf",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-11-16T19:29:57+00:00",
-  "date": "16 nov 2026",
-  "h": "Homem é condenado a 42 anos de prisão por feminicídio da companheira no Crato",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 16 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/homem-e-condenado-a-42-anos-de-prisao-por-feminicidio-da-companheira-no-crato/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-16T20:29:21.459178+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a04eca6b75",
-  "grupo": "04eca6b75f8d",
-  "e": "N",
-  "img": "deam-viatura-df",
-  "iso": "2026-11-16T19:19:11+00:00",
-  "date": "16 nov 2026",
-  "h": "Vice-prefeito de Taperoá, na PB, suspeito de violência doméstica é solto após audiência de custódia",
-  "t": "Notícia publicada por g1 em 16 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "ClickPB",
-    "https://www.clickpb.com.br/policial/vice-prefeito-taperoa-solto.html"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/pb/paraiba/noticia/2026/11/16/vice-prefeito-de-taperoa-na-pb-suspeito-de-violencia-domestica-solto-apos-audiencia.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T03:53:04.641882+00:00",
-  "uf": [
-   "PB"
-  ]
- },
- {
-  "id": "a679bfe4d1",
-  "grupo": "679bfe4d1425",
-  "e": "E",
-  "img": "r-co",
-  "iso": "2026-11-16T19:01:50+00:00",
-  "date": "16 nov 2026",
-  "h": "MPDFT garante ações para regularizar vagas de acolhimento para crianças e adolescentes",
-  "t": "Notícia publicada por MPDFT – Ministério Público Distrito Federal em 16 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPDFT – Ministério Público Distrito Federal",
-    "https://www.mpdft.mp.br/portal/index.php/comunicacao-menu/sala-de-imprensa/noticias/noticias-2026/18359-mpdft-garante-acoes-para-regularizar-vagas-de-acolhimento-para-criancas-e-adolescentes"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-16T20:29:21.459178+00:00",
-  "uf": [
-   "DF"
   ]
  }
 ]
