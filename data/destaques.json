@@ -1,5 +1,45 @@
 [
  {
+  "id": "a849962b97",
+  "grupo": "849962b97149",
+  "e": "P",
+  "img": "planalto-arcos",
+  "iso": "2027-01-01T22:51:39+00:00",
+  "date": "1 jan 2027",
+  "h": "Com recorde de feminicídios, Tarcísio dispõe para a Secretaria da Mulher menos de 0,01% do orçamento de 2027",
+  "t": "Notícia publicada por Revista Fórum em 1 jan 2027. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Revista Fórum",
+    "https://revistaforum.com.br/politica/com-recorde-de-feminicidios-tarcisio-dispoe-para-a-secretaria-da-mulher-menos-de-001-do-orcamento-de-2027/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T23:36:11.121450+00:00"
+ },
+ {
+  "id": "ad9d01fe05",
+  "grupo": "d9d01fe0561b",
+  "e": "E",
+  "img": "sine-sala-computadores",
+  "iso": "2027-01-01T18:03:43+00:00",
+  "date": "1 jan 2027",
+  "h": "Cão é resgatado em situação de maus-tratos durante fiscalização",
+  "t": "Notícia publicada por O Dia (RJ) em 1 jan 2027. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "O Dia (RJ)",
+    "https://odia.ig.com.br/angra-dos-reis/2027/01/7336344-cao-e-resgatado-em-situacao-de-maus-tratos-durante-fiscalizacao.html"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T23:36:11.121450+00:00"
+ },
+ {
   "id": "a377c0b86d",
   "grupo": "377c0b86d2c9",
   "e": "N",
@@ -205,6 +245,29 @@
   "criado_em": "2026-12-31T23:36:11.622946+00:00",
   "uf": [
    "RJ"
+  ]
+ },
+ {
+  "id": "a674b2cf99",
+  "grupo": "674b2cf99c0e",
+  "e": "L",
+  "img": "f-tjsp",
+  "iso": "2026-12-31T15:57:00+00:00",
+  "date": "31 dez 2026",
+  "h": "Viúva fala de ameaça antes de sul-mato-grossense ser arremessado de sacada em SC",
+  "t": "Notícia publicada por Campo Grande News (MS) em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Campo Grande News (MS)",
+    "https://www.campograndenews.com.br/brasil/cidades/viuva-fala-de-ameaca-antes-de-sul-mato-grossense-ser-arremessado-de-sacada-em-sc"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T23:36:11.121450+00:00",
+  "uf": [
+   "SC"
   ]
  },
  {
@@ -6870,59 +6933,5 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2026-11-18T18:52:07.018655+00:00"
- },
- {
-  "id": "af273fd8d3",
-  "grupo": "f273fd8d342a",
-  "e": "N",
-  "img": "delegacia-predio",
-  "iso": "2026-11-17T18:54:33+00:00",
-  "date": "17 nov 2026",
-  "h": "Justiça torna ré delegada esposa do empresário que matou gari em BH",
-  "t": "Notícia publicada por O Globo em 17 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Folha de S.Paulo",
-    "https://redir.folha.com.br/redir/online/cotidiano/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/justica-torna-re-delegada-esposa-de-empresario-reu-por-matar-gari-em-bh.shtml"
-   ],
-   [
-    "O Globo",
-    "https://oglobo.globo.com/brasil/noticia/2026/11/17/justica-torna-re-delegada-esposa-do-empresario-que-matou-gari-em-bh.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-18T01:37:31.841088+00:00",
-  "uf": [
-   "MG"
-  ]
- },
- {
-  "id": "a9056f1c58",
-  "grupo": "9056f1c5817f",
-  "e": "N",
-  "img": "delegacia-geral",
-  "iso": "2026-11-17T18:31:35+00:00",
-  "date": "17 nov 2026",
-  "h": "Homem suspeito de se passar por delegado para estuprar mulher em Barra do Piraí é preso na Via Dutra",
-  "t": "Notícia publicada por g1 em 17 nov 2026 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Extra",
-    "https://extra.globo.com/rio/casos-de-policia/noticia/2026/11/homem-e-preso-na-via-dutra-suspeito-de-fingir-ser-delegado-para-estuprar-mulher-em-barra-do-pirai.ghtml"
-   ],
-   [
-    "g1",
-    "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/17/homem-suspeito-de-se-passar-por-delegado-para-estuprar-mulher-em-barra-do-pirai-e-preso-na-via-dutra.ghtml"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-19T08:48:56.602727+00:00",
-  "uf": [
-   "RJ"
-  ]
  }
 ]
