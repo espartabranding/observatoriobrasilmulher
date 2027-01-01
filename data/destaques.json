@@ -1,5 +1,78 @@
 [
  {
+  "id": "a377c0b86d",
+  "grupo": "377c0b86d2c9",
+  "e": "N",
+  "img": "r-co",
+  "iso": "2027-01-01T17:15:00+00:00",
+  "date": "1 jan 2027",
+  "h": "PM da reserva algema mulher e ameaça queimá-la com maçarico no Ano-Novo",
+  "t": "Notícia publicada por Campo Grande News (MS) em 1 jan 2027. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Campo Grande News (MS)",
+    "https://www.campograndenews.com.br/cidades/capital/pm-da-reserva-algema-mulher-e-ameaca-queima-la-com-macarico-no-ano-novo"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T18:12:38.446948+00:00",
+  "uf": [
+   "MS"
+  ]
+ },
+ {
+  "id": "abe00a7e92",
+  "grupo": "be00a7e92004",
+  "e": "A",
+  "img": "creche-brinquedos",
+  "iso": "2027-01-01T15:09:40+00:00",
+  "date": "1 jan 2027",
+  "h": "Mãe tenta proteger filho de 15 anos de tiros e os dois são mortos em Vila Velha",
+  "t": "Notícia publicada por A Gazeta (ES) em 1 jan 2027 e repercutida por mais 1 veículo. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/es/espirito-santo/noticia/2027/01/01/mae-tenta-proteger-filho-de-15-anos-de-ataque-a-tiros-e-os-dois-sao-mortos-em-vila-velha.ghtml"
+   ],
+   [
+    "A Gazeta (ES)",
+    "https://www.agazeta.com.br/es/policia/mae-tenta-proteger-filho-de-15-anos-de-tiros-e-os-dois-sao-mortos-em-vila-velha-0127"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T18:12:38.446948+00:00",
+  "uf": [
+   "ES"
+  ]
+ },
+ {
+  "id": "a1a293721a",
+  "grupo": "1a293721aa91",
+  "e": "I",
+  "img": "crm-centro-referencia-mesa",
+  "iso": "2027-01-01T09:55:00+00:00",
+  "date": "1 jan 2027",
+  "h": "Prisões por violência doméstica aumentam 40,4% na capital e feminicídios caem 17,8%",
+  "t": "Notícia publicada por Agência SP em 1 jan 2027. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Agência SP",
+    "https://www.agenciasp.sp.gov.br/seguranca-publica/prisoes-por-violencia-domestica-aumentam-404-na-capital-e-feminicidios-caem-178/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-01T18:12:38.446948+00:00",
+  "uf": [
+   "SP"
+  ]
+ },
+ {
   "id": "ac1b2073d6",
   "grupo": "c1b2073d6426",
   "e": "N",
@@ -6850,149 +6923,6 @@
   "criado_em": "2026-11-19T08:48:56.602727+00:00",
   "uf": [
    "RJ"
-  ]
- },
- {
-  "id": "ae64d75dcb",
-  "grupo": "e64d75dcb633",
-  "e": "L",
-  "img": "r-nordeste",
-  "iso": "2026-11-17T17:51:51+00:00",
-  "date": "17 nov 2026",
-  "h": "MP do Ceará recomenda que Prefeitura de Itapipoca crie estrutura para acolhimento de animais abandonados e vítimas de maus-tratos",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 17 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/mp-do-ceara-recomenda-que-prefeitura-de-itapipoca-crie-estrutura-para-acolhimento-de-animais-abandonados-e-vitimas-de-maus-tratos/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-18T01:37:31.841088+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a606e2b3cf",
-  "grupo": "606e2b3cf050",
-  "e": "A",
-  "img": "creche-brinquedos",
-  "iso": "2026-11-17T17:48:57+00:00",
-  "date": "17 nov 2026",
-  "h": "Judiciário fortalece articulação com programas de proteção a crianças e adolescentes em situação de risco",
-  "t": "Notícia publicada por TJCE – Tribunal de Justiça do Ceará em 17 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "TJCE – Tribunal de Justiça do Ceará",
-    "https://www.tjce.jus.br/noticias/judiciario-fortalece-articulacao-com-programas-de-protecao-a-criancas-e-adolescentes-em-situacao-de-risco/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T19:11:50.855804+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a1440f735b",
-  "grupo": "1440f735b36f",
-  "e": "N",
-  "img": "viaturas-policia-civil",
-  "iso": "2026-11-17T16:51:21+00:00",
-  "date": "17 nov 2026",
-  "h": "Professor e ator é espancado após tentar defender mulher de agressão no Rio",
-  "t": "Notícia publicada por TNH1 em 17 nov 2026 e repercutida por mais 2 veículos. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Agora RN",
-    "https://agorarn.com.br/policia/professor-andre-luiz-espancado-grupo-rio-defender-mulher/"
-   ],
-   [
-    "Tribuna do Norte (RN)",
-    "https://tribunadonorte.com.br/policia/professor-espancado-apos-defender/"
-   ],
-   [
-    "TNH1",
-    "https://www.tnh1.com.br/noticia/nid/professor-e-ator-e-espancado-apos-tentar-defender-mulher-de-agressao-no-rio/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T19:11:50.855804+00:00"
- },
- {
-  "id": "ad09fa6d2e",
-  "grupo": "d09fa6d2e889",
-  "e": "L",
-  "img": "f-stf-palacio",
-  "iso": "2026-11-17T14:51:57+00:00",
-  "date": "17 nov 2026",
-  "h": "Decisões favoráveis obtidas pelo MP em Tribunais Superiores reforçam o combate ao tráfico de drogas, à receptação e ao estupro de vulnerável",
-  "t": "Notícia publicada por MPCE – Ministério Público Ceará em 17 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPCE – Ministério Público Ceará",
-    "https://mpce.mp.br/decisoes-favoraveis-obtidas-pelo-mp-em-tribunais-superiores-reforcam-o-combate-ao-trafico-de-drogas-a-receptacao-e-ao-estupro-de-vulneravel/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-18T01:37:31.841088+00:00",
-  "uf": [
-   "CE"
-  ]
- },
- {
-  "id": "a22cdba504",
-  "grupo": "22cdba5043b3",
-  "e": "L",
-  "img": "f-stf-lateral",
-  "iso": "2026-11-17T14:19:01+00:00",
-  "date": "17 nov 2026",
-  "h": "IMPERATRIZ – Homem denunciado pelo MPMA é condenado a 16 anos de reclusão por estupro de vulnerável",
-  "t": "Notícia publicada por MPMA – Ministério Público Maranhão em 17 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "MPMA – Ministério Público Maranhão",
-    "https://www.mpma.mp.br/imperatriz-homem-denunciado-pelo-mpma-e-condenado-a-16-anos-de-reclusao-por-estupro-de-vulneravel/"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-18T18:52:07.018655+00:00",
-  "uf": [
-   "MA"
-  ]
- },
- {
-  "id": "a81c4f7795",
-  "grupo": "81c4f7795f42",
-  "e": "I",
-  "img": "r-sul",
-  "iso": "2026-11-17T14:09:40+00:00",
-  "date": "17 nov 2026",
-  "h": "Defensoria lança cartilha com normativas para atendimento de mulheres indígenas em situação de violência",
-  "t": "Notícia publicada por Defensoria Pública – Paraná em 17 nov 2026. Leia a matéria completa na fonte.",
-  "w": "",
-  "s": [
-   [
-    "Defensoria Pública – Paraná",
-    "https://www.defensoriapublica.pr.def.br/Noticia/Defensoria-lanca-cartilha-com-normativas-para-atendimento-de-mulheres-indigenas-em-situacao"
-   ]
-  ],
-  "auto": 1,
-  "ia": 0,
-  "criado_em": "2026-11-17T19:11:50.855804+00:00",
-  "uf": [
-   "PR"
   ]
  }
 ]
