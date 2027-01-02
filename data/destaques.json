@@ -20,6 +20,29 @@
   "criado_em": "2027-01-01T23:36:11.121450+00:00"
  },
  {
+  "id": "a17c1520dc",
+  "grupo": "17c1520dc3b6",
+  "e": "A",
+  "img": "r-nordeste",
+  "iso": "2027-01-01T22:47:23+00:00",
+  "date": "1 jan 2027",
+  "h": "Vídeo mostra socorro de criança baleada durante contagem regressiva para ano novo em festa de condomínio",
+  "t": "Notícia publicada por g1 em 1 jan 2027. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "g1",
+    "https://g1.globo.com/pe/pernambuco/noticia/2027/01/01/video-mostra-socorro-de-crianca-baleada-em-festa-de-ano-novo-de-condominio.ghtml"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-02T06:08:40.659181+00:00",
+  "uf": [
+   "PE"
+  ]
+ },
+ {
   "id": "ad9d01fe05",
   "grupo": "d9d01fe0561b",
   "e": "E",
@@ -311,6 +334,29 @@
   "criado_em": "2026-12-31T17:55:00.226534+00:00"
  },
  {
+  "id": "a8f863155f",
+  "grupo": "8f863155f86f",
+  "e": "P",
+  "img": "r-sul",
+  "iso": "2026-12-31T13:57:01+00:00",
+  "date": "31 dez 2026",
+  "h": "Ciclone extratropical deixa duas mulheres mortas no RS, mais de 1 milhão de pontos sem luz e cancela Réveillon em Porto Alegre",
+  "t": "Notícia publicada por Brasil de Fato em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Brasil de Fato",
+    "https://www.brasildefato.com.br/2026/12/31/temporal-atinge-o-rs-e-deixa-duas-mulheres-mortas-e-mais-de-12-milhao-de-pontos-sem-luz-no-estado/"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-02T06:08:40.659181+00:00",
+  "uf": [
+   "RS"
+  ]
+ },
+ {
   "id": "a547cd7c02",
   "grupo": "547cd7c024ee",
   "e": "A",
@@ -329,6 +375,29 @@
   "auto": 1,
   "ia": 0,
   "criado_em": "2027-01-01T06:51:40.788777+00:00"
+ },
+ {
+  "id": "a76a8175e0",
+  "grupo": "76a8175e0948",
+  "e": "T",
+  "img": "tecnologia",
+  "iso": "2026-12-31T12:02:00+00:00",
+  "date": "31 dez 2026",
+  "h": "Viúva de Diógenes faz homenagem aos mortos na tragédia em Búzios",
+  "t": "Notícia publicada por Cidade Verde (PI) em 31 dez 2026. Leia a matéria completa na fonte.",
+  "w": "",
+  "s": [
+   [
+    "Cidade Verde (PI)",
+    "https://cidadeverde.com/ultimas/468847/viuva-de-diogenes-faz-homenagem-aos-mortos-na-tragedia-em-buzios"
+   ]
+  ],
+  "auto": 1,
+  "ia": 0,
+  "criado_em": "2027-01-02T06:08:40.659181+00:00",
+  "uf": [
+   "RJ"
+  ]
  },
  {
   "id": "a9994f1fab",
